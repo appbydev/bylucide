@@ -1777,6 +1777,15 @@ var icon_manifest_default = {
     "apple-icon": "apple",
     "app-window-icon": "app-window",
     "app-window-mac-icon": "app-window-mac",
+    "app-window-mac-minus-icon": "app-window-mac-minus",
+    "app-window-mac-plus-icon": "app-window-mac-plus",
+    "app-window-mac-x-icon": "app-window-mac-x",
+    "app-window-minus-icon": "app-window-minus",
+    "app-window-plus-icon": "app-window-plus",
+    "app-window-x-icon": "app-window-x",
+    "archive-arrow-down-icon": "archive-arrow-down",
+    "archive-arrow-up": "archive-restore",
+    "archive-arrow-up-icon": "archive-restore",
     "archive-icon": "archive",
     "archive-restore-icon": "archive-restore",
     "archive-x-icon": "archive-x",
@@ -1839,6 +1848,18 @@ var icon_manifest_default = {
     "arrow-right-square": "square-arrow-right",
     "arrow-right-square-icon": "square-arrow-right",
     "arrow-right-to-line-icon": "arrow-right-to-line",
+    "arrows-from-axis-dashed-horizontal": "unfold-vertical",
+    "arrows-from-axis-dashed-horizontal-icon": "unfold-vertical",
+    "arrows-from-axis-dashed-vertical": "unfold-horizontal",
+    "arrows-from-axis-dashed-vertical-icon": "unfold-horizontal",
+    "arrows-from-axis-horizontal-icon": "arrows-from-axis-horizontal",
+    "arrows-from-axis-vertical-icon": "arrows-from-axis-vertical",
+    "arrows-to-axis-dashed-horizontal": "fold-vertical",
+    "arrows-to-axis-dashed-horizontal-icon": "fold-vertical",
+    "arrows-to-axis-dashed-vertical": "fold-horizontal",
+    "arrows-to-axis-dashed-vertical-icon": "fold-horizontal",
+    "arrows-to-axis-horizontal-icon": "arrows-to-axis-horizontal",
+    "arrows-to-axis-vertical-icon": "arrows-to-axis-vertical",
     "arrows-up-from-line-icon": "arrows-up-from-line",
     "arrow-up-0-1-icon": "arrow-up-0-1",
     "arrow-up-1-0-icon": "arrow-up-1-0",
@@ -1872,6 +1893,7 @@ var icon_manifest_default = {
     "asterisk-icon": "asterisk",
     "asterisk-square": "square-asterisk",
     "asterisk-square-icon": "square-asterisk",
+    "asterism-icon": "asterism",
     "astroid-icon": "astroid",
     "atom-icon": "atom",
     "at-sign-icon": "at-sign",
@@ -1879,16 +1901,21 @@ var icon_manifest_default = {
     "audio-lines-off-icon": "audio-lines-off",
     "audio-lines-x-icon": "audio-lines-x",
     "audio-waveform-icon": "audio-waveform",
+    "avocado-icon": "avocado",
     "award-icon": "award",
     "axe-icon": "axe",
     "axis-3-d-icon": "axis-3d",
+    "azerbaijani-manat-icon": "azerbaijani-manat",
     "baby-icon": "baby",
     "backpack-icon": "backpack",
+    "bacon-icon": "bacon",
     "badge-alert-icon": "badge-alert",
     "badge-cent-icon": "badge-cent",
     "badge-check-icon": "badge-check",
     "badge-dollar-sign-icon": "badge-dollar-sign",
     "badge-euro-icon": "badge-euro",
+    "badge-exclamation-point": "badge-alert",
+    "badge-exclamation-point-icon": "badge-alert",
     "badge-help": "badge-question-mark",
     "badge-help-icon": "badge-question-mark",
     "badge-icon": "badge",
@@ -1905,7 +1932,9 @@ var icon_manifest_default = {
     "badge-turkish-lira-icon": "badge-turkish-lira",
     "badge-x-icon": "badge-x",
     "baggage-claim-icon": "baggage-claim",
+    "balcony-icon": "balcony",
     "balloon-icon": "balloon",
+    "ball-wave-icon": "ball-wave",
     "banana-icon": "banana",
     "bandage-icon": "bandage",
     "bangladeshi-taka-icon": "bangladeshi-taka",
@@ -1931,15 +1960,20 @@ var icon_manifest_default = {
     "bar-chart-icon": "chart-no-axes-column-increasing",
     "barcode-icon": "barcode",
     "barrel-icon": "barrel",
+    "baseball-icon": "baseball",
     "baseline-icon": "baseline",
+    "basketball-icon": "basketball",
     "bath-icon": "bath",
     "battery-charging-icon": "battery-charging",
+    "battery-exclamation-point": "battery-warning",
+    "battery-exclamation-point-icon": "battery-warning",
     "battery-full-icon": "battery-full",
     "battery-icon": "battery",
     "battery-low-icon": "battery-low",
     "battery-medium-icon": "battery-medium",
     "battery-plus-icon": "battery-plus",
     "battery-warning-icon": "battery-warning",
+    "beach-ball-icon": "beach-ball",
     "beaker-icon": "beaker",
     "bean-icon": "bean",
     "bean-off-icon": "bean-off",
@@ -1950,6 +1984,7 @@ var icon_manifest_default = {
     "beef-off-icon": "beef-off",
     "beer-icon": "beer",
     "beer-off-icon": "beer-off",
+    "belarusian-ruble-icon": "belarusian-ruble",
     "bell-check-icon": "bell-check",
     "bell-dot-icon": "bell-dot",
     "bell-electric-icon": "bell-electric",
@@ -1995,6 +2030,8 @@ var icon_manifest_default = {
     "book-copy-icon": "book-copy",
     "book-dashed-icon": "book-dashed",
     "book-down-icon": "book-down",
+    "book-exclamation-point": "book-alert",
+    "book-exclamation-point-icon": "book-alert",
     "book-headphones-icon": "book-headphones",
     "book-heart-icon": "book-heart",
     "book-icon": "book",
@@ -2024,20 +2061,31 @@ var icon_manifest_default = {
     "book-user-icon": "book-user",
     "book-x-icon": "book-x",
     "boom-box-icon": "boom-box",
+    "bot-check-icon": "bot-check",
     "bot-icon": "bot",
     "bot-message-square-icon": "bot-message-square",
+    "bot-minus-icon": "bot-minus",
     "bot-off-icon": "bot-off",
+    "bot-plus-icon": "bot-plus",
     "bottle-wine-icon": "bottle-wine",
+    "bot-x-icon": "bot-x",
     "bow-arrow-icon": "bow-arrow",
+    "bowl-chopsticks-icon": "bowl-chopsticks",
+    "bowling-icon": "bowling",
+    "box-dashed-icon": "box-dashed",
     "boxes-icon": "boxes",
+    "boxes-linked-icon": "boxes-linked",
     "box-icon": "box",
+    "boxing-glove-icon": "boxing-glove",
     "box-select": "square-dashed",
     "box-select-icon": "square-dashed",
     "braces-icon": "braces",
+    "braces-sigma-icon": "braces-sigma",
     "brackets-icon": "brackets",
     "brain-circuit-icon": "brain-circuit",
     "brain-cog-icon": "brain-cog",
     "brain-icon": "brain",
+    "brain-off-icon": "brain-off",
     "brick-wall-fire-icon": "brick-wall-fire",
     "brick-wall-icon": "brick-wall",
     "brick-wall-shield-icon": "brick-wall-shield",
@@ -2057,6 +2105,8 @@ var icon_manifest_default = {
     "bug-icon": "bug",
     "bug-off-icon": "bug-off",
     "bug-play-icon": "bug-play",
+    "bug-stop-icon": "bug-stop",
+    "bug-x-icon": "bug-x",
     "building-2": "building-complex",
     "building-2-icon": "building-complex",
     "building-complex-icon": "building-complex",
@@ -2071,9 +2121,12 @@ var icon_manifest_default = {
     "calculator-icon": "calculator",
     "calendar-1-icon": "calendar-1",
     "calendar-arrow-down-icon": "calendar-arrow-down",
+    "calendar-arrow-left-icon": "calendar-arrow-left",
+    "calendar-arrow-right-icon": "calendar-arrow-right",
     "calendar-arrow-up-icon": "calendar-arrow-up",
     "calendar-check-2-icon": "calendar-check-2",
     "calendar-check-icon": "calendar-check",
+    "calendar-chevrons-left-icon": "calendar-chevrons-left",
     "calendar-chevrons-right-icon": "calendar-chevrons-right",
     "calendar-clock-icon": "calendar-clock",
     "calendar-cog-icon": "calendar-cog",
@@ -2103,11 +2156,22 @@ var icon_manifest_default = {
     "cannabis-icon": "cannabis",
     "cannabis-off-icon": "cannabis-off",
     "can-soda-icon": "can-soda",
+    "cap-icon": "cap",
     "captions-icon": "captions",
     "captions-off-icon": "captions-off",
     "caravan-icon": "caravan",
     "car-battery-icon": "car-battery",
     "card-sim-icon": "card-sim",
+    "carets-from-axis-dashed-horizontal-icon": "carets-from-axis-dashed-horizontal",
+    "carets-from-axis-dashed-vertical-icon": "carets-from-axis-dashed-vertical",
+    "carets-from-axis-horizontal-icon": "carets-from-axis-horizontal",
+    "carets-from-axis-vertical-icon": "carets-from-axis-vertical",
+    "carets-to-axis-dashed-horizontal": "triangles-centerline-dashed-horizontal",
+    "carets-to-axis-dashed-horizontal-icon": "triangles-centerline-dashed-horizontal",
+    "carets-to-axis-dashed-vertical": "triangles-centerline-dashed-vertical",
+    "carets-to-axis-dashed-vertical-icon": "triangles-centerline-dashed-vertical",
+    "carets-to-axis-horizontal-icon": "carets-to-axis-horizontal",
+    "carets-to-axis-vertical-icon": "carets-to-axis-vertical",
     "car-front-icon": "car-front",
     "car-icon": "car",
     "carrot-icon": "carrot",
@@ -2123,12 +2187,14 @@ var icon_manifest_default = {
     "cat-icon": "cat",
     "cctv-icon": "cctv",
     "cctv-off-icon": "cctv-off",
+    "certificate-icon": "certificate",
     "chart-area-icon": "chart-area",
     "chart-bar-big-icon": "chart-bar-big",
     "chart-bar-decreasing-icon": "chart-bar-decreasing",
     "chart-bar-icon": "chart-bar",
     "chart-bar-increasing-icon": "chart-bar-increasing",
     "chart-bar-stacked-icon": "chart-bar-stacked",
+    "chart-bell-curve-icon": "chart-bell-curve",
     "chart-candlestick-icon": "chart-candlestick",
     "chart-column-big-icon": "chart-column-big",
     "chart-column-decreasing-icon": "chart-column-decreasing",
@@ -2144,6 +2210,8 @@ var icon_manifest_default = {
     "chart-no-axes-combined-icon": "chart-no-axes-combined",
     "chart-no-axes-gantt-icon": "chart-no-axes-gantt",
     "chart-pie-icon": "chart-pie",
+    "chart-quadrant-icon": "chart-quadrant",
+    "chart-radar-icon": "chart-radar",
     "chart-scatter-icon": "chart-scatter",
     "chart-spline-icon": "chart-spline",
     "check-check-icon": "check-check",
@@ -2157,6 +2225,7 @@ var icon_manifest_default = {
     "check-square-2": "square-check",
     "check-square-2-icon": "square-check",
     "check-square-icon": "square-check-big",
+    "cheese-icon": "cheese",
     "chef-hat-icon": "chef-hat",
     "cherry-icon": "cherry",
     "chess-bishop-icon": "chess-bishop",
@@ -2184,11 +2253,21 @@ var icon_manifest_default = {
     "chevron-right-square-icon": "square-chevron-right",
     "chevrons-down-icon": "chevrons-down",
     "chevrons-down-up-icon": "chevrons-down-up",
+    "chevrons-down-up-offset-icon": "chevrons-down-up-offset",
+    "chevrons-from-axis-dashed-horizontal-icon": "chevrons-from-axis-dashed-horizontal",
+    "chevrons-from-axis-dashed-vertical-icon": "chevrons-from-axis-dashed-vertical",
+    "chevrons-from-axis-horizontal-icon": "chevrons-from-axis-horizontal",
+    "chevrons-from-axis-vertical-icon": "chevrons-from-axis-vertical",
     "chevrons-left-icon": "chevrons-left",
     "chevrons-left-right-ellipsis-icon": "chevrons-left-right-ellipsis",
     "chevrons-left-right-icon": "chevrons-left-right",
     "chevrons-right-icon": "chevrons-right",
     "chevrons-right-left-icon": "chevrons-right-left",
+    "chevrons-right-left-offset-icon": "chevrons-right-left-offset",
+    "chevrons-to-axis-dashed-horizontal-icon": "chevrons-to-axis-dashed-horizontal",
+    "chevrons-to-axis-dashed-vertical-icon": "chevrons-to-axis-dashed-vertical",
+    "chevrons-to-axis-horizontal-icon": "chevrons-to-axis-horizontal",
+    "chevrons-to-axis-vertical-icon": "chevrons-to-axis-vertical",
     "chevrons-up-down-icon": "chevrons-up-down",
     "chevrons-up-icon": "chevrons-up",
     "chevron-up-circle": "circle-chevron-up",
@@ -2196,11 +2275,17 @@ var icon_manifest_default = {
     "chevron-up-icon": "chevron-up",
     "chevron-up-square": "square-chevron-up",
     "chevron-up-square-icon": "square-chevron-up",
+    "chocolate-bar-icon": "chocolate-bar",
     "church-icon": "church",
     "cigarette-icon": "cigarette",
     "cigarette-off-icon": "cigarette-off",
+    "cinema-icon": "cinema",
     "circle-alert-icon": "circle-alert",
     "circle-arrow-down-icon": "circle-arrow-down",
+    "circle-arrow-down-left-exit": "circle-arrow-out-down-left",
+    "circle-arrow-down-left-exit-icon": "circle-arrow-out-down-left",
+    "circle-arrow-down-right-exit": "circle-arrow-out-down-right",
+    "circle-arrow-down-right-exit-icon": "circle-arrow-out-down-right",
     "circle-arrow-left-icon": "circle-arrow-left",
     "circle-arrow-out-down-left-icon": "circle-arrow-out-down-left",
     "circle-arrow-out-down-right-icon": "circle-arrow-out-down-right",
@@ -2208,11 +2293,20 @@ var icon_manifest_default = {
     "circle-arrow-out-up-right-icon": "circle-arrow-out-up-right",
     "circle-arrow-right-icon": "circle-arrow-right",
     "circle-arrow-up-icon": "circle-arrow-up",
+    "circle-arrow-up-left-exit": "circle-arrow-out-up-left",
+    "circle-arrow-up-left-exit-icon": "circle-arrow-out-up-left",
+    "circle-arrow-up-right-exit": "circle-arrow-out-up-right",
+    "circle-arrow-up-right-exit-icon": "circle-arrow-out-up-right",
+    "circle-bounce-icon": "circle-bounce",
     "circle-check-big-icon": "circle-check-big",
     "circle-check-icon": "circle-check",
     "circle-chevron-down-icon": "circle-chevron-down",
     "circle-chevron-left-icon": "circle-chevron-left",
     "circle-chevron-right-icon": "circle-chevron-right",
+    "circle-chevrons-down-icon": "circle-chevrons-down",
+    "circle-chevrons-left-icon": "circle-chevrons-left",
+    "circle-chevrons-right-icon": "circle-chevrons-right",
+    "circle-chevrons-up-icon": "circle-chevrons-up",
     "circle-chevron-up-icon": "circle-chevron-up",
     "circle-dashed-check-icon": "circle-dashed-check",
     "circle-dashed-icon": "circle-dashed",
@@ -2223,17 +2317,53 @@ var icon_manifest_default = {
     "circle-ellipsis-icon": "circle-ellipsis",
     "circle-equal-icon": "circle-equal",
     "circle-euro-icon": "circle-euro",
+    "circle-exclamation-point": "circle-alert",
+    "circle-exclamation-point-icon": "circle-alert",
     "circle-fading-arrow-up-icon": "circle-fading-arrow-up",
+    "circle-fading-check-icon": "circle-fading-check",
+    "circle-fading-play-icon": "circle-fading-play",
     "circle-fading-plus-icon": "circle-fading-plus",
     "circle-gauge-icon": "circle-gauge",
     "circle-help-icon": "circle-help",
     "circle-icon": "circle",
+    "circle-letter-a-icon": "circle-letter-a",
+    "circle-letter-b-icon": "circle-letter-b",
+    "circle-letter-c": "copyright",
+    "circle-letter-c-icon": "copyright",
+    "circle-letter-d-icon": "circle-letter-d",
+    "circle-letter-e-icon": "circle-letter-e",
+    "circle-letter-f-icon": "circle-letter-f",
+    "circle-letter-g-icon": "circle-letter-g",
+    "circle-letter-h-icon": "circle-letter-h",
+    "circle-letter-i-icon": "circle-letter-i",
+    "circle-letter-j-icon": "circle-letter-j",
+    "circle-letter-k-icon": "circle-letter-k",
+    "circle-letter-l-icon": "circle-letter-l",
+    "circle-letter-m-icon": "circle-letter-m",
+    "circle-letter-n-icon": "circle-letter-n",
+    "circle-letter-o-icon": "circle-letter-o",
+    "circle-letter-p": "circle-parking",
+    "circle-letter-p-icon": "circle-parking",
+    "circle-letter-p-off": "circle-parking-off",
+    "circle-letter-p-off-icon": "circle-parking-off",
+    "circle-letter-q-icon": "circle-letter-q",
+    "circle-letter-r-icon": "circle-letter-r",
+    "circle-letter-s-icon": "circle-letter-s",
+    "circle-letter-t-icon": "circle-letter-t",
+    "circle-letter-u-icon": "circle-letter-u",
+    "circle-letter-v-icon": "circle-letter-v",
+    "circle-letter-w-icon": "circle-letter-w",
+    "circle-letter-x-icon": "circle-letter-x",
+    "circle-letter-y-icon": "circle-letter-y",
+    "circle-letter-z-icon": "circle-letter-z",
+    "circle-list-icon": "circle-list",
     "circle-minus-icon": "circle-minus",
     "circle-off-icon": "circle-off",
     "circle-parking-icon": "circle-parking",
     "circle-parking-off-icon": "circle-parking-off",
     "circle-pause-icon": "circle-pause",
     "circle-percent-icon": "circle-percent",
+    "circle-person-arms-spread-icon": "circle-person-arms-spread",
     "circle-pile-icon": "circle-pile",
     "circle-play-icon": "circle-play",
     "circle-plus-icon": "circle-plus",
@@ -2246,6 +2376,7 @@ var icon_manifest_default = {
     "circle-slashed-icon": "circle-slash-2",
     "circle-slash-icon": "circle-slash",
     "circle-small-icon": "circle-small",
+    "circle-speed-lines-icon": "circle-speed-lines",
     "circle-star-icon": "circle-star",
     "circle-stop-icon": "circle-stop",
     "circle-user-icon": "circle-user",
@@ -2294,6 +2425,8 @@ var icon_manifest_default = {
     "clock-arrow-right-icon": "clock-arrow-right",
     "clock-arrow-up-icon": "clock-arrow-up",
     "clock-check-icon": "clock-check",
+    "clock-exclamation-point": "clock-alert",
+    "clock-exclamation-point-icon": "clock-alert",
     "clock-fading-icon": "clock-fading",
     "clock-icon": "clock",
     "clock-plus-icon": "clock-plus",
@@ -2304,6 +2437,8 @@ var icon_manifest_default = {
     "cloud-cog-icon": "cloud-cog",
     "cloud-download-icon": "cloud-download",
     "cloud-drizzle-icon": "cloud-drizzle",
+    "cloud-exclamation-point": "cloud-alert",
+    "cloud-exclamation-point-icon": "cloud-alert",
     "cloud-fog-icon": "cloud-fog",
     "cloud-hail-icon": "cloud-hail",
     "cloud-icon": "cloud",
@@ -2332,6 +2467,8 @@ var icon_manifest_default = {
     "coins-icon": "coins",
     columns: "columns-2",
     "columns-2-icon": "columns-2",
+    "columns-2-plus-left-icon": "columns-2-plus-left",
+    "columns-2-plus-right-icon": "columns-2-plus-right",
     "columns-3-cog-icon": "columns-3-cog",
     "columns-3-icon": "columns-3",
     "columns-4-icon": "columns-4",
@@ -2370,6 +2507,7 @@ var icon_manifest_default = {
     "corner-right-up-icon": "corner-right-up",
     "corner-up-left-icon": "corner-up-left",
     "corner-up-right-icon": "corner-up-right",
+    "cpu-ai-icon": "cpu-ai",
     "cpu-icon": "cpu",
     "creative-commons-icon": "creative-commons",
     "credit-card-check-icon": "credit-card-check",
@@ -2395,6 +2533,7 @@ var icon_manifest_default = {
     "database-arrow-up-icon": "database-arrow-up",
     "database-backup-icon": "database-backup",
     "database-check-icon": "database-check",
+    "database-cog-icon": "database-cog",
     "database-icon": "database",
     "database-minus-icon": "database-minus",
     "database-plus-icon": "database-plus",
@@ -2405,6 +2544,9 @@ var icon_manifest_default = {
     "decimals-arrow-right-icon": "decimals-arrow-right",
     "delete-icon": "delete",
     "dessert-icon": "dessert",
+    "diagram-flow-horizontal-icon": "diagram-flow-horizontal",
+    "diagram-flow-vertical-icon": "diagram-flow-vertical",
+    "diagram-sankey-icon": "diagram-sankey",
     "diameter-icon": "diameter",
     "diamond-icon": "diamond",
     "diamond-minus-icon": "diamond-minus",
@@ -2422,6 +2564,7 @@ var icon_manifest_default = {
     "disc-3-icon": "disc-3",
     "disc-album-icon": "disc-album",
     "disc-icon": "disc",
+    "display-port-icon": "display-port",
     "divide-circle": "circle-divide",
     "divide-circle-icon": "circle-divide",
     "divide-icon": "divide",
@@ -2430,6 +2573,7 @@ var icon_manifest_default = {
     "dna-icon": "dna",
     "dna-off-icon": "dna-off",
     "dock-icon": "dock",
+    "doghouse-icon": "doghouse",
     "dog-icon": "dog",
     "dollar-sign-icon": "dollar-sign",
     "dome-icon": "dome",
@@ -2456,6 +2600,8 @@ var icon_manifest_default = {
     "drum-icon": "drum",
     "drumstick-icon": "drumstick",
     "dumbbell-icon": "dumbbell",
+    "earbuds-icon": "earbuds",
+    "earbuds-off-icon": "earbuds-off",
     "ear-icon": "ear",
     "ear-off-icon": "ear-off",
     "earth-icon": "earth",
@@ -2470,10 +2616,16 @@ var icon_manifest_default = {
     "egg-fried-icon": "egg-fried",
     "egg-icon": "egg",
     "egg-off-icon": "egg-off",
+    "eighth-note": "music-2",
+    "eighth-note-icon": "music-2",
+    "eighth-notes": "music",
+    "eighth-notes-icon": "music",
     "eject-icon": "eject",
+    "elevator-icon": "elevator",
     "ellipse-icon": "ellipse",
     "ellipsis-icon": "ellipsis",
     "ellipsis-vertical-icon": "ellipsis-vertical",
+    "emirati-dirham-icon": "emirati-dirham",
     "engine-icon": "engine",
     "equal-approximately-icon": "equal-approximately",
     "equal-approximately-not-icon": "equal-approximately-not",
@@ -2485,6 +2637,7 @@ var icon_manifest_default = {
     "ethernet-port-icon": "ethernet-port",
     "euro-icon": "euro",
     "ev-charger-icon": "ev-charger",
+    "exclamation-mark-icon": "exclamation-mark",
     "expand-icon": "expand",
     "external-link-icon": "external-link",
     "eye-closed-icon": "eye-closed",
@@ -2544,6 +2697,7 @@ var icon_manifest_default = {
     "file-cog-2": "file-cog",
     "file-cog-2-icon": "file-cog",
     "file-cog-icon": "file-cog",
+    "file-database-icon": "file-database",
     "file-diff-icon": "file-diff",
     "file-digit-icon": "file-digit",
     "file-down-icon": "file-down",
@@ -2600,6 +2754,7 @@ var icon_manifest_default = {
     "file-symlink-icon": "file-symlink",
     "file-terminal-icon": "file-terminal",
     "file-text-icon": "file-text",
+    "file-text-sparkles-icon": "file-text-sparkles",
     "file-type-2": "file-type-corner",
     "file-type-2-icon": "file-type-corner",
     "file-type-corner-icon": "file-type-corner",
@@ -2678,10 +2833,12 @@ var icon_manifest_default = {
     "folder-key-icon": "folder-key",
     "folder-lock-icon": "folder-lock",
     "folder-minus-icon": "folder-minus",
+    "folder-network-icon": "folder-network",
     "folder-open-dot-icon": "folder-open-dot",
     "folder-open-icon": "folder-open",
     "folder-output-icon": "folder-output",
     "folder-pen-icon": "folder-pen",
+    "folder-plus-corner-icon": "folder-plus-corner",
     "folder-plus-icon": "folder-plus",
     "folder-root-icon": "folder-root",
     "folder-search-2-icon": "folder-search-2",
@@ -2691,9 +2848,13 @@ var icon_manifest_default = {
     "folder-sync-icon": "folder-sync",
     "folder-tree-icon": "folder-tree",
     "folder-up-icon": "folder-up",
+    "folder-user-icon": "folder-user",
+    "folder-users-icon": "folder-users",
     "folder-x-icon": "folder-x",
     "fold-horizontal-icon": "fold-horizontal",
     "fold-vertical-icon": "fold-vertical",
+    "football-helmet-icon": "football-helmet",
+    "football-icon": "football",
     "footprints-icon": "footprints",
     "fork-knife": "utensils",
     "fork-knife-crossed": "utensils-crossed",
@@ -2761,18 +2922,26 @@ var icon_manifest_default = {
     "glass-water-icon": "glass-water",
     "globe-2": "earth",
     "globe-2-icon": "earth",
+    "globe-ban-icon": "globe-ban",
     "globe-check-icon": "globe-check",
+    "globe-clock-icon": "globe-clock",
     "globe-code-icon": "globe-code",
     "globe-icon": "globe",
     "globe-lock-icon": "globe-lock",
     "globe-off-icon": "globe-off",
+    "globe-plus-icon": "globe-plus",
     "globe-x-icon": "globe-x",
     "goal-icon": "goal",
+    "golf-ball-icon": "golf-ball",
     "gpu-icon": "gpu",
     grab: "hand-grab",
     "grab-icon": "hand-grab",
     "graduation-cap-icon": "graduation-cap",
     "grape-icon": "grape",
+    "graph-hub-icon": "graph-hub",
+    "graph-path-icon": "graph-path",
+    "graph-ring-icon": "graph-ring",
+    "graph-star-icon": "graph-star",
     grid: "grid-3-x-3",
     "grid-2-x2": "grid-2-x-2",
     "grid-2-x2-check": "grid-2-x-2-check",
@@ -2786,17 +2955,28 @@ var icon_manifest_default = {
     "grid-2-x2-x": "grid-2-x-2-x",
     "grid-2-x-2-x-icon": "grid-2-x-2-x",
     "grid-2-x2-x-icon": "grid-2-x-2-x",
+    "grid-3-x2": "grid-3-x-2",
     "grid-3-x-2-icon": "grid-3-x-2",
+    "grid-3-x2-icon": "grid-3-x-2",
     "grid-3-x3": "grid-3-x-3",
     "grid-3-x-3-icon": "grid-3-x-3",
     "grid-3-x3-icon": "grid-3-x-3",
+    "grid-3-x3-off": "grid-3-x-3-off",
+    "grid-3-x-3-off-icon": "grid-3-x-3-off",
+    "grid-3-x3-off-icon": "grid-3-x-3-off",
     "grid-icon": "grid-3-x-3",
+    "grid-lines-horizontal-icon": "grid-lines-horizontal",
+    "grid-lines-icon": "grid-lines",
+    "grid-lines-vertical-icon": "grid-lines-vertical",
     "grip-horizontal-icon": "grip-horizontal",
     "grip-icon": "grip",
     "grip-vertical-icon": "grip-vertical",
     "groceries-icon": "groceries",
     "group-icon": "group",
+    "guitar-electric-icon": "guitar-electric",
     "guitar-icon": "guitar",
+    "half-note": "music-3",
+    "half-note-icon": "music-3",
     "hamburger-icon": "hamburger",
     "ham-icon": "ham",
     "hammer-icon": "hammer",
@@ -2810,7 +2990,9 @@ var icon_manifest_default = {
     "handle-bottom-right-icon": "handle-bottom-right",
     "hand-metal-icon": "hand-metal",
     "hand-platter-icon": "hand-platter",
+    "hands-folded-icon": "hands-folded",
     "handshake-icon": "handshake",
+    "hand-truck-icon": "hand-truck",
     "hard-drive-download-icon": "hard-drive-download",
     "hard-drive-icon": "hard-drive",
     "hard-drive-upload-icon": "hard-drive-upload",
@@ -2848,18 +3030,24 @@ var icon_manifest_default = {
     "highlighter-icon": "highlighter",
     "hiking-stick-icon": "hiking-stick",
     "history-icon": "history",
+    "hockey-stick-icon": "hockey-stick",
+    "hole-icon": "hole",
     "home-icon": "home",
     "hop-icon": "hop",
     "hop-off-icon": "hop-off",
     "hospital-icon": "hospital",
+    "hot-air-balloon-icon": "hot-air-balloon",
     "hotel-icon": "hotel",
     "hourglass-cog-icon": "hourglass-cog",
     "hourglass-icon": "hourglass",
     house: "home",
+    "house-arrow-left-icon": "house-arrow-left",
+    "house-arrow-right-icon": "house-arrow-right",
     "house-cog-icon": "house-cog",
     "house-heart-icon": "house-heart",
     "house-icon": "home",
     "house-plug-icon": "house-plug",
+    "house-plus-center-icon": "house-plus-center",
     "house-plus-icon": "house-plus",
     "houses-icon": "houses",
     "house-wifi-icon": "house-wifi",
@@ -2869,6 +3057,9 @@ var icon_manifest_default = {
     "ice-cream-bowl-icon": "ice-cream-bowl",
     "ice-cream-cone-icon": "ice-cream-cone",
     "ice-cream-icon": "ice-cream-cone",
+    "ice-hockey": "hockey-stick",
+    "ice-hockey-icon": "hockey-stick",
+    "ice-skate-icon": "ice-skate",
     "id-card-icon": "id-card",
     "id-card-lanyard-icon": "id-card-lanyard",
     "image-down-icon": "image-down",
@@ -2878,6 +3069,7 @@ var icon_manifest_default = {
     "image-play-icon": "image-play",
     "image-plus-icon": "image-plus",
     "images-icon": "images",
+    "image-sparkles-icon": "image-sparkles",
     "image-up-icon": "image-up",
     "image-upscale-icon": "image-upscale",
     "import-icon": "import",
@@ -2898,6 +3090,7 @@ var icon_manifest_default = {
     "iteration-ccw-icon": "iteration-ccw",
     "iteration-cw-icon": "iteration-cw",
     "iv-bag-icon": "iv-bag",
+    "jacket-icon": "jacket",
     "japanese-yen-icon": "japanese-yen",
     "joystick-icon": "joystick",
     "kanban-icon": "kanban",
@@ -2928,6 +3121,7 @@ var icon_manifest_default = {
     "laptop-icon": "laptop",
     "laptop-minimal-check-icon": "laptop-minimal-check",
     "laptop-minimal-icon": "laptop-minimal",
+    "laser-icon": "laser",
     "lasso-icon": "lasso",
     "lasso-select-icon": "lasso-select",
     "laugh-icon": "laugh",
@@ -2948,6 +3142,7 @@ var icon_manifest_default = {
     "layout-freeform-icon": "layout-freeform",
     "layout-grid-circles-icon": "layout-grid-circles",
     "layout-grid-icon": "layout-grid",
+    "layout-grid-plus-icon": "layout-grid-plus",
     "layout-icon": "panels-top-left",
     "layout-list-icon": "layout-list",
     "layout-panel-left-icon": "layout-panel-left",
@@ -2959,9 +3154,38 @@ var icon_manifest_default = {
     "lens-concave-icon": "lens-concave",
     "lens-convex-icon": "lens-convex",
     "lens-icon": "lens",
+    "letter-a-icon": "letter-a",
+    "letter-b": "bold",
+    "letter-b-icon": "bold",
+    "letter-c-icon": "letter-c",
+    "letter-d-icon": "letter-d",
+    "letter-e-icon": "letter-e",
+    "letter-f-icon": "letter-f",
+    "letter-g-icon": "letter-g",
+    "letter-h": "heading",
+    "letter-h-icon": "heading",
+    "letter-i-icon": "letter-i",
+    "letter-j-icon": "letter-j",
+    "letter-k-icon": "letter-k",
+    "letter-l-icon": "letter-l",
+    "letter-m-icon": "letter-m",
+    "letter-n-icon": "letter-n",
+    "letter-o-icon": "letter-o",
+    "letter-p-icon": "letter-p",
+    "letter-q-icon": "letter-q",
+    "letter-r-icon": "letter-r",
     "letters-icon": "letters",
+    "letter-s-icon": "letter-s",
+    "letter-spacing-icon": "letter-spacing",
     "letter-text": "text-initial",
     "letter-text-icon": "text-initial",
+    "letter-t-icon": "letter-t",
+    "letter-u-icon": "letter-u",
+    "letter-v-icon": "letter-v",
+    "letter-w-icon": "letter-w",
+    "letter-x-icon": "letter-x",
+    "letter-y-icon": "letter-y",
+    "letter-z-icon": "letter-z",
     "library-big-icon": "library-big",
     "library-icon": "library",
     "library-square": "square-library",
@@ -2977,11 +3201,22 @@ var icon_manifest_default = {
     "line-dot-left-horizontal-icon": "line-dot-left-horizontal",
     "line-dot-right-horizontal-icon": "line-dot-right-horizontal",
     "line-dot-top-vertical-icon": "line-dot-top-vertical",
+    "line-height-icon": "line-height",
     "line-squiggle-icon": "line-squiggle",
     "line-style-icon": "line-style",
     "link-2-icon": "link-2",
     "link-2-off-icon": "link-2-off",
+    "link-broken": "unlink",
+    "link-broken-icon": "unlink",
+    "link-horizontal": "link-2",
+    "link-horizontal-broken": "unlink-2",
+    "link-horizontal-broken-icon": "unlink-2",
+    "link-horizontal-icon": "link-2",
+    "link-horizontal-off": "link-2-off",
+    "link-horizontal-off-icon": "link-2-off",
     "link-icon": "link",
+    "link-interlocked-icon": "link-interlocked",
+    "link-off-icon": "link-off",
     "list-check-icon": "list-check",
     "list-checks-icon": "list-checks",
     "list-chevrons-down-up-icon": "list-chevrons-down-up",
@@ -3005,6 +3240,7 @@ var icon_manifest_default = {
     "list-todo-icon": "list-todo",
     "list-tree-icon": "list-tree",
     "list-video-icon": "list-video",
+    "list-x-corner-icon": "list-x-corner",
     "list-x-icon": "list-x",
     "loader-2": "loader-circle",
     "loader-2-icon": "loader-circle",
@@ -3086,7 +3322,15 @@ var icon_manifest_default = {
     "lucide-apple": "apple",
     "lucide-app-window": "app-window",
     "lucide-app-window-mac": "app-window-mac",
+    "lucide-app-window-mac-minus": "app-window-mac-minus",
+    "lucide-app-window-mac-plus": "app-window-mac-plus",
+    "lucide-app-window-mac-x": "app-window-mac-x",
+    "lucide-app-window-minus": "app-window-minus",
+    "lucide-app-window-plus": "app-window-plus",
+    "lucide-app-window-x": "app-window-x",
     "lucide-archive": "archive",
+    "lucide-archive-arrow-down": "archive-arrow-down",
+    "lucide-archive-arrow-up": "archive-restore",
     "lucide-archive-restore": "archive-restore",
     "lucide-archive-x": "archive-x",
     "lucide-area-chart": "chart-area",
@@ -3133,6 +3377,14 @@ var icon_manifest_default = {
     "lucide-arrow-right-left": "arrow-right-left",
     "lucide-arrow-right-square": "square-arrow-right",
     "lucide-arrow-right-to-line": "arrow-right-to-line",
+    "lucide-arrows-from-axis-dashed-horizontal": "unfold-vertical",
+    "lucide-arrows-from-axis-dashed-vertical": "unfold-horizontal",
+    "lucide-arrows-from-axis-horizontal": "arrows-from-axis-horizontal",
+    "lucide-arrows-from-axis-vertical": "arrows-from-axis-vertical",
+    "lucide-arrows-to-axis-dashed-horizontal": "fold-vertical",
+    "lucide-arrows-to-axis-dashed-vertical": "fold-horizontal",
+    "lucide-arrows-to-axis-horizontal": "arrows-to-axis-horizontal",
+    "lucide-arrows-to-axis-vertical": "arrows-to-axis-vertical",
     "lucide-arrows-up-from-line": "arrows-up-from-line",
     "lucide-arrow-up": "arrow-up",
     "lucide-arrow-up-0-1": "arrow-up-0-1",
@@ -3157,6 +3409,7 @@ var icon_manifest_default = {
     "lucide-arrow-up-za": "arrow-up-za",
     "lucide-asterisk": "asterisk",
     "lucide-asterisk-square": "square-asterisk",
+    "lucide-asterism": "asterism",
     "lucide-astroid": "astroid",
     "lucide-atom": "atom",
     "lucide-at-sign": "at-sign",
@@ -3164,17 +3417,21 @@ var icon_manifest_default = {
     "lucide-audio-lines-off": "audio-lines-off",
     "lucide-audio-lines-x": "audio-lines-x",
     "lucide-audio-waveform": "audio-waveform",
+    "lucide-avocado": "avocado",
     "lucide-award": "award",
     "lucide-axe": "axe",
     "lucide-axis-3d": "axis-3d",
+    "lucide-azerbaijani-manat": "azerbaijani-manat",
     "lucide-baby": "baby",
     "lucide-backpack": "backpack",
+    "lucide-bacon": "bacon",
     "lucide-badge": "badge",
     "lucide-badge-alert": "badge-alert",
     "lucide-badge-cent": "badge-cent",
     "lucide-badge-check": "badge-check",
     "lucide-badge-dollar-sign": "badge-dollar-sign",
     "lucide-badge-euro": "badge-euro",
+    "lucide-badge-exclamation-point": "badge-alert",
     "lucide-badge-help": "badge-question-mark",
     "lucide-badge-indian-rupee": "badge-indian-rupee",
     "lucide-badge-info": "badge-info",
@@ -3189,7 +3446,9 @@ var icon_manifest_default = {
     "lucide-badge-turkish-lira": "badge-turkish-lira",
     "lucide-badge-x": "badge-x",
     "lucide-baggage-claim": "baggage-claim",
+    "lucide-balcony": "balcony",
     "lucide-balloon": "balloon",
+    "lucide-ball-wave": "ball-wave",
     "lucide-ban": "ban",
     "lucide-banana": "banana",
     "lucide-bandage": "bandage",
@@ -3208,15 +3467,19 @@ var icon_manifest_default = {
     "lucide-bar-chart-horizontal-big": "chart-bar-big",
     "lucide-barcode": "barcode",
     "lucide-barrel": "barrel",
+    "lucide-baseball": "baseball",
     "lucide-baseline": "baseline",
+    "lucide-basketball": "basketball",
     "lucide-bath": "bath",
     "lucide-battery": "battery",
     "lucide-battery-charging": "battery-charging",
+    "lucide-battery-exclamation-point": "battery-warning",
     "lucide-battery-full": "battery-full",
     "lucide-battery-low": "battery-low",
     "lucide-battery-medium": "battery-medium",
     "lucide-battery-plus": "battery-plus",
     "lucide-battery-warning": "battery-warning",
+    "lucide-beach-ball": "beach-ball",
     "lucide-beaker": "beaker",
     "lucide-bean": "bean",
     "lucide-bean-off": "bean-off",
@@ -3227,6 +3490,7 @@ var icon_manifest_default = {
     "lucide-beef-off": "beef-off",
     "lucide-beer": "beer",
     "lucide-beer-off": "beer-off",
+    "lucide-belarusian-ruble": "belarusian-ruble",
     "lucide-bell": "bell",
     "lucide-bell-check": "bell-check",
     "lucide-bell-dot": "bell-dot",
@@ -3271,6 +3535,7 @@ var icon_manifest_default = {
     "lucide-book-copy": "book-copy",
     "lucide-book-dashed": "book-dashed",
     "lucide-book-down": "book-down",
+    "lucide-book-exclamation-point": "book-alert",
     "lucide-book-headphones": "book-headphones",
     "lucide-book-heart": "book-heart",
     "lucide-book-image": "book-image",
@@ -3298,18 +3563,29 @@ var icon_manifest_default = {
     "lucide-book-x": "book-x",
     "lucide-boom-box": "boom-box",
     "lucide-bot": "bot",
+    "lucide-bot-check": "bot-check",
     "lucide-bot-message-square": "bot-message-square",
+    "lucide-bot-minus": "bot-minus",
     "lucide-bot-off": "bot-off",
+    "lucide-bot-plus": "bot-plus",
     "lucide-bottle-wine": "bottle-wine",
+    "lucide-bot-x": "bot-x",
     "lucide-bow-arrow": "bow-arrow",
+    "lucide-bowl-chopsticks": "bowl-chopsticks",
+    "lucide-bowling": "bowling",
     "lucide-box": "box",
+    "lucide-box-dashed": "box-dashed",
     "lucide-boxes": "boxes",
+    "lucide-boxes-linked": "boxes-linked",
+    "lucide-boxing-glove": "boxing-glove",
     "lucide-box-select": "square-dashed",
     "lucide-braces": "braces",
+    "lucide-braces-sigma": "braces-sigma",
     "lucide-brackets": "brackets",
     "lucide-brain": "brain",
     "lucide-brain-circuit": "brain-circuit",
     "lucide-brain-cog": "brain-cog",
+    "lucide-brain-off": "brain-off",
     "lucide-brick-wall": "brick-wall",
     "lucide-brick-wall-fire": "brick-wall-fire",
     "lucide-brick-wall-shield": "brick-wall-shield",
@@ -3329,6 +3605,8 @@ var icon_manifest_default = {
     "lucide-bug": "bug",
     "lucide-bug-off": "bug-off",
     "lucide-bug-play": "bug-play",
+    "lucide-bug-stop": "bug-stop",
+    "lucide-bug-x": "bug-x",
     "lucide-building": "building",
     "lucide-building-2": "building-complex",
     "lucide-building-complex": "building-complex",
@@ -3343,9 +3621,12 @@ var icon_manifest_default = {
     "lucide-calendar": "calendar",
     "lucide-calendar-1": "calendar-1",
     "lucide-calendar-arrow-down": "calendar-arrow-down",
+    "lucide-calendar-arrow-left": "calendar-arrow-left",
+    "lucide-calendar-arrow-right": "calendar-arrow-right",
     "lucide-calendar-arrow-up": "calendar-arrow-up",
     "lucide-calendar-check": "calendar-check",
     "lucide-calendar-check-2": "calendar-check-2",
+    "lucide-calendar-chevrons-left": "calendar-chevrons-left",
     "lucide-calendar-chevrons-right": "calendar-chevrons-right",
     "lucide-calendar-clock": "calendar-clock",
     "lucide-calendar-cog": "calendar-cog",
@@ -3373,12 +3654,21 @@ var icon_manifest_default = {
     "lucide-cannabis": "cannabis",
     "lucide-cannabis-off": "cannabis-off",
     "lucide-can-soda": "can-soda",
+    "lucide-cap": "cap",
     "lucide-captions": "captions",
     "lucide-captions-off": "captions-off",
     "lucide-car": "car",
     "lucide-caravan": "caravan",
     "lucide-car-battery": "car-battery",
     "lucide-card-sim": "card-sim",
+    "lucide-carets-from-axis-dashed-horizontal": "carets-from-axis-dashed-horizontal",
+    "lucide-carets-from-axis-dashed-vertical": "carets-from-axis-dashed-vertical",
+    "lucide-carets-from-axis-horizontal": "carets-from-axis-horizontal",
+    "lucide-carets-from-axis-vertical": "carets-from-axis-vertical",
+    "lucide-carets-to-axis-dashed-horizontal": "triangles-centerline-dashed-horizontal",
+    "lucide-carets-to-axis-dashed-vertical": "triangles-centerline-dashed-vertical",
+    "lucide-carets-to-axis-horizontal": "carets-to-axis-horizontal",
+    "lucide-carets-to-axis-vertical": "carets-to-axis-vertical",
     "lucide-car-front": "car-front",
     "lucide-carrot": "carrot",
     "lucide-car-taxi-front": "car-taxi-front",
@@ -3393,12 +3683,14 @@ var icon_manifest_default = {
     "lucide-cat": "cat",
     "lucide-cctv": "cctv",
     "lucide-cctv-off": "cctv-off",
+    "lucide-certificate": "certificate",
     "lucide-chart-area": "chart-area",
     "lucide-chart-bar": "chart-bar",
     "lucide-chart-bar-big": "chart-bar-big",
     "lucide-chart-bar-decreasing": "chart-bar-decreasing",
     "lucide-chart-bar-increasing": "chart-bar-increasing",
     "lucide-chart-bar-stacked": "chart-bar-stacked",
+    "lucide-chart-bell-curve": "chart-bell-curve",
     "lucide-chart-candlestick": "chart-candlestick",
     "lucide-chart-column": "chart-column",
     "lucide-chart-column-big": "chart-column-big",
@@ -3414,6 +3706,8 @@ var icon_manifest_default = {
     "lucide-chart-no-axes-combined": "chart-no-axes-combined",
     "lucide-chart-no-axes-gantt": "chart-no-axes-gantt",
     "lucide-chart-pie": "chart-pie",
+    "lucide-chart-quadrant": "chart-quadrant",
+    "lucide-chart-radar": "chart-radar",
     "lucide-chart-scatter": "chart-scatter",
     "lucide-chart-spline": "chart-spline",
     "lucide-check": "check",
@@ -3423,6 +3717,7 @@ var icon_manifest_default = {
     "lucide-check-line": "check-line",
     "lucide-check-square": "square-check-big",
     "lucide-check-square-2": "square-check",
+    "lucide-cheese": "cheese",
     "lucide-chef-hat": "chef-hat",
     "lucide-cherry": "cherry",
     "lucide-chess-bishop": "chess-bishop",
@@ -3444,22 +3739,36 @@ var icon_manifest_default = {
     "lucide-chevron-right-square": "square-chevron-right",
     "lucide-chevrons-down": "chevrons-down",
     "lucide-chevrons-down-up": "chevrons-down-up",
+    "lucide-chevrons-down-up-offset": "chevrons-down-up-offset",
+    "lucide-chevrons-from-axis-dashed-horizontal": "chevrons-from-axis-dashed-horizontal",
+    "lucide-chevrons-from-axis-dashed-vertical": "chevrons-from-axis-dashed-vertical",
+    "lucide-chevrons-from-axis-horizontal": "chevrons-from-axis-horizontal",
+    "lucide-chevrons-from-axis-vertical": "chevrons-from-axis-vertical",
     "lucide-chevrons-left": "chevrons-left",
     "lucide-chevrons-left-right": "chevrons-left-right",
     "lucide-chevrons-left-right-ellipsis": "chevrons-left-right-ellipsis",
     "lucide-chevrons-right": "chevrons-right",
     "lucide-chevrons-right-left": "chevrons-right-left",
+    "lucide-chevrons-right-left-offset": "chevrons-right-left-offset",
+    "lucide-chevrons-to-axis-dashed-horizontal": "chevrons-to-axis-dashed-horizontal",
+    "lucide-chevrons-to-axis-dashed-vertical": "chevrons-to-axis-dashed-vertical",
+    "lucide-chevrons-to-axis-horizontal": "chevrons-to-axis-horizontal",
+    "lucide-chevrons-to-axis-vertical": "chevrons-to-axis-vertical",
     "lucide-chevrons-up": "chevrons-up",
     "lucide-chevrons-up-down": "chevrons-up-down",
     "lucide-chevron-up": "chevron-up",
     "lucide-chevron-up-circle": "circle-chevron-up",
     "lucide-chevron-up-square": "square-chevron-up",
+    "lucide-chocolate-bar": "chocolate-bar",
     "lucide-church": "church",
     "lucide-cigarette": "cigarette",
     "lucide-cigarette-off": "cigarette-off",
+    "lucide-cinema": "cinema",
     "lucide-circle": "circle",
     "lucide-circle-alert": "circle-alert",
     "lucide-circle-arrow-down": "circle-arrow-down",
+    "lucide-circle-arrow-down-left-exit": "circle-arrow-out-down-left",
+    "lucide-circle-arrow-down-right-exit": "circle-arrow-out-down-right",
     "lucide-circle-arrow-left": "circle-arrow-left",
     "lucide-circle-arrow-out-down-left": "circle-arrow-out-down-left",
     "lucide-circle-arrow-out-down-right": "circle-arrow-out-down-right",
@@ -3467,11 +3776,18 @@ var icon_manifest_default = {
     "lucide-circle-arrow-out-up-right": "circle-arrow-out-up-right",
     "lucide-circle-arrow-right": "circle-arrow-right",
     "lucide-circle-arrow-up": "circle-arrow-up",
+    "lucide-circle-arrow-up-left-exit": "circle-arrow-out-up-left",
+    "lucide-circle-arrow-up-right-exit": "circle-arrow-out-up-right",
+    "lucide-circle-bounce": "circle-bounce",
     "lucide-circle-check": "circle-check",
     "lucide-circle-check-big": "circle-check-big",
     "lucide-circle-chevron-down": "circle-chevron-down",
     "lucide-circle-chevron-left": "circle-chevron-left",
     "lucide-circle-chevron-right": "circle-chevron-right",
+    "lucide-circle-chevrons-down": "circle-chevrons-down",
+    "lucide-circle-chevrons-left": "circle-chevrons-left",
+    "lucide-circle-chevrons-right": "circle-chevrons-right",
+    "lucide-circle-chevrons-up": "circle-chevrons-up",
     "lucide-circle-chevron-up": "circle-chevron-up",
     "lucide-circle-dashed": "circle-dashed",
     "lucide-circle-dashed-check": "circle-dashed-check",
@@ -3482,16 +3798,48 @@ var icon_manifest_default = {
     "lucide-circle-ellipsis": "circle-ellipsis",
     "lucide-circle-equal": "circle-equal",
     "lucide-circle-euro": "circle-euro",
+    "lucide-circle-exclamation-point": "circle-alert",
     "lucide-circle-fading-arrow-up": "circle-fading-arrow-up",
+    "lucide-circle-fading-check": "circle-fading-check",
+    "lucide-circle-fading-play": "circle-fading-play",
     "lucide-circle-fading-plus": "circle-fading-plus",
     "lucide-circle-gauge": "circle-gauge",
     "lucide-circle-help": "circle-help",
+    "lucide-circle-letter-a": "circle-letter-a",
+    "lucide-circle-letter-b": "circle-letter-b",
+    "lucide-circle-letter-c": "copyright",
+    "lucide-circle-letter-d": "circle-letter-d",
+    "lucide-circle-letter-e": "circle-letter-e",
+    "lucide-circle-letter-f": "circle-letter-f",
+    "lucide-circle-letter-g": "circle-letter-g",
+    "lucide-circle-letter-h": "circle-letter-h",
+    "lucide-circle-letter-i": "circle-letter-i",
+    "lucide-circle-letter-j": "circle-letter-j",
+    "lucide-circle-letter-k": "circle-letter-k",
+    "lucide-circle-letter-l": "circle-letter-l",
+    "lucide-circle-letter-m": "circle-letter-m",
+    "lucide-circle-letter-n": "circle-letter-n",
+    "lucide-circle-letter-o": "circle-letter-o",
+    "lucide-circle-letter-p": "circle-parking",
+    "lucide-circle-letter-p-off": "circle-parking-off",
+    "lucide-circle-letter-q": "circle-letter-q",
+    "lucide-circle-letter-r": "circle-letter-r",
+    "lucide-circle-letter-s": "circle-letter-s",
+    "lucide-circle-letter-t": "circle-letter-t",
+    "lucide-circle-letter-u": "circle-letter-u",
+    "lucide-circle-letter-v": "circle-letter-v",
+    "lucide-circle-letter-w": "circle-letter-w",
+    "lucide-circle-letter-x": "circle-letter-x",
+    "lucide-circle-letter-y": "circle-letter-y",
+    "lucide-circle-letter-z": "circle-letter-z",
+    "lucide-circle-list": "circle-list",
     "lucide-circle-minus": "circle-minus",
     "lucide-circle-off": "circle-off",
     "lucide-circle-parking": "circle-parking",
     "lucide-circle-parking-off": "circle-parking-off",
     "lucide-circle-pause": "circle-pause",
     "lucide-circle-percent": "circle-percent",
+    "lucide-circle-person-arms-spread": "circle-person-arms-spread",
     "lucide-circle-pile": "circle-pile",
     "lucide-circle-play": "circle-play",
     "lucide-circle-plus": "circle-plus",
@@ -3502,6 +3850,7 @@ var icon_manifest_default = {
     "lucide-circle-slash-2": "circle-slash-2",
     "lucide-circle-slashed": "circle-slash-2",
     "lucide-circle-small": "circle-small",
+    "lucide-circle-speed-lines": "circle-speed-lines",
     "lucide-circle-star": "circle-star",
     "lucide-circle-stop": "circle-stop",
     "lucide-circle-user": "circle-user",
@@ -3546,6 +3895,7 @@ var icon_manifest_default = {
     "lucide-clock-arrow-right": "clock-arrow-right",
     "lucide-clock-arrow-up": "clock-arrow-up",
     "lucide-clock-check": "clock-check",
+    "lucide-clock-exclamation-point": "clock-alert",
     "lucide-clock-fading": "clock-fading",
     "lucide-clock-plus": "clock-plus",
     "lucide-closed-caption": "closed-caption",
@@ -3556,6 +3906,7 @@ var icon_manifest_default = {
     "lucide-cloud-cog": "cloud-cog",
     "lucide-cloud-download": "cloud-download",
     "lucide-cloud-drizzle": "cloud-drizzle",
+    "lucide-cloud-exclamation-point": "cloud-alert",
     "lucide-cloud-fog": "cloud-fog",
     "lucide-cloud-hail": "cloud-hail",
     "lucide-cloud-lightning": "cloud-lightning",
@@ -3581,6 +3932,8 @@ var icon_manifest_default = {
     "lucide-coins": "coins",
     "lucide-columns": "columns-2",
     "lucide-columns-2": "columns-2",
+    "lucide-columns-2-plus-left": "columns-2-plus-left",
+    "lucide-columns-2-plus-right": "columns-2-plus-right",
     "lucide-columns-3": "columns-3",
     "lucide-columns-3-cog": "columns-3-cog",
     "lucide-columns-4": "columns-4",
@@ -3617,6 +3970,7 @@ var icon_manifest_default = {
     "lucide-corner-up-left": "corner-up-left",
     "lucide-corner-up-right": "corner-up-right",
     "lucide-cpu": "cpu",
+    "lucide-cpu-ai": "cpu-ai",
     "lucide-creative-commons": "creative-commons",
     "lucide-credit-card": "credit-card",
     "lucide-credit-card-check": "credit-card-check",
@@ -3641,6 +3995,7 @@ var icon_manifest_default = {
     "lucide-database-arrow-up": "database-arrow-up",
     "lucide-database-backup": "database-backup",
     "lucide-database-check": "database-check",
+    "lucide-database-cog": "database-cog",
     "lucide-database-minus": "database-minus",
     "lucide-database-plus": "database-plus",
     "lucide-database-search": "database-search",
@@ -3650,6 +4005,9 @@ var icon_manifest_default = {
     "lucide-decimals-arrow-right": "decimals-arrow-right",
     "lucide-delete": "delete",
     "lucide-dessert": "dessert",
+    "lucide-diagram-flow-horizontal": "diagram-flow-horizontal",
+    "lucide-diagram-flow-vertical": "diagram-flow-vertical",
+    "lucide-diagram-sankey": "diagram-sankey",
     "lucide-diameter": "diameter",
     "lucide-diamond": "diamond",
     "lucide-diamond-minus": "diamond-minus",
@@ -3667,6 +4025,7 @@ var icon_manifest_default = {
     "lucide-disc-2": "disc-2",
     "lucide-disc-3": "disc-3",
     "lucide-disc-album": "disc-album",
+    "lucide-display-port": "display-port",
     "lucide-divide": "divide",
     "lucide-divide-circle": "circle-divide",
     "lucide-divide-square": "square-divide",
@@ -3674,6 +4033,7 @@ var icon_manifest_default = {
     "lucide-dna-off": "dna-off",
     "lucide-dock": "dock",
     "lucide-dog": "dog",
+    "lucide-doghouse": "doghouse",
     "lucide-dollar-sign": "dollar-sign",
     "lucide-dome": "dome",
     "lucide-donut": "donut",
@@ -3698,6 +4058,8 @@ var icon_manifest_default = {
     "lucide-drumstick": "drumstick",
     "lucide-dumbbell": "dumbbell",
     "lucide-ear": "ear",
+    "lucide-earbuds": "earbuds",
+    "lucide-earbuds-off": "earbuds-off",
     "lucide-ear-off": "ear-off",
     "lucide-earth": "earth",
     "lucide-earth-lock": "earth-lock",
@@ -3708,10 +4070,14 @@ var icon_manifest_default = {
     "lucide-egg": "egg",
     "lucide-egg-fried": "egg-fried",
     "lucide-egg-off": "egg-off",
+    "lucide-eighth-note": "music-2",
+    "lucide-eighth-notes": "music",
     "lucide-eject": "eject",
+    "lucide-elevator": "elevator",
     "lucide-ellipse": "ellipse",
     "lucide-ellipsis": "ellipsis",
     "lucide-ellipsis-vertical": "ellipsis-vertical",
+    "lucide-emirati-dirham": "emirati-dirham",
     "lucide-engine": "engine",
     "lucide-equal": "equal",
     "lucide-equal-approximately": "equal-approximately",
@@ -3722,6 +4088,7 @@ var icon_manifest_default = {
     "lucide-ethernet-port": "ethernet-port",
     "lucide-euro": "euro",
     "lucide-ev-charger": "ev-charger",
+    "lucide-exclamation-mark": "exclamation-mark",
     "lucide-expand": "expand",
     "lucide-external-link": "external-link",
     "lucide-eye": "eye",
@@ -3767,6 +4134,7 @@ var icon_manifest_default = {
     "lucide-file-code-corner": "file-code-corner",
     "lucide-file-cog": "file-cog",
     "lucide-file-cog-2": "file-cog",
+    "lucide-file-database": "file-database",
     "lucide-file-diff": "file-diff",
     "lucide-file-digit": "file-digit",
     "lucide-file-down": "file-down",
@@ -3810,6 +4178,7 @@ var icon_manifest_default = {
     "lucide-file-symlink": "file-symlink",
     "lucide-file-terminal": "file-terminal",
     "lucide-file-text": "file-text",
+    "lucide-file-text-sparkles": "file-text-sparkles",
     "lucide-file-type": "file-type",
     "lucide-file-type-2": "file-type-corner",
     "lucide-file-type-corner": "file-type-corner",
@@ -3873,11 +4242,13 @@ var icon_manifest_default = {
     "lucide-folder-key": "folder-key",
     "lucide-folder-lock": "folder-lock",
     "lucide-folder-minus": "folder-minus",
+    "lucide-folder-network": "folder-network",
     "lucide-folder-open": "folder-open",
     "lucide-folder-open-dot": "folder-open-dot",
     "lucide-folder-output": "folder-output",
     "lucide-folder-pen": "folder-pen",
     "lucide-folder-plus": "folder-plus",
+    "lucide-folder-plus-corner": "folder-plus-corner",
     "lucide-folder-root": "folder-root",
     "lucide-folders": "folders",
     "lucide-folder-search": "folder-search",
@@ -3886,9 +4257,13 @@ var icon_manifest_default = {
     "lucide-folder-sync": "folder-sync",
     "lucide-folder-tree": "folder-tree",
     "lucide-folder-up": "folder-up",
+    "lucide-folder-user": "folder-user",
+    "lucide-folder-users": "folder-users",
     "lucide-folder-x": "folder-x",
     "lucide-fold-horizontal": "fold-horizontal",
     "lucide-fold-vertical": "fold-vertical",
+    "lucide-football": "football",
+    "lucide-football-helmet": "football-helmet",
     "lucide-footprints": "footprints",
     "lucide-fork-knife": "utensils",
     "lucide-fork-knife-crossed": "utensils-crossed",
@@ -3948,16 +4323,24 @@ var icon_manifest_default = {
     "lucide-glass-water": "glass-water",
     "lucide-globe": "globe",
     "lucide-globe-2": "earth",
+    "lucide-globe-ban": "globe-ban",
     "lucide-globe-check": "globe-check",
+    "lucide-globe-clock": "globe-clock",
     "lucide-globe-code": "globe-code",
     "lucide-globe-lock": "globe-lock",
     "lucide-globe-off": "globe-off",
+    "lucide-globe-plus": "globe-plus",
     "lucide-globe-x": "globe-x",
     "lucide-goal": "goal",
+    "lucide-golf-ball": "golf-ball",
     "lucide-gpu": "gpu",
     "lucide-grab": "hand-grab",
     "lucide-graduation-cap": "graduation-cap",
     "lucide-grape": "grape",
+    "lucide-graph-hub": "graph-hub",
+    "lucide-graph-path": "graph-path",
+    "lucide-graph-ring": "graph-ring",
+    "lucide-graph-star": "graph-star",
     "lucide-grid": "grid-3-x-3",
     "lucide-grid-2-x-2": "grid-2-x-2",
     "lucide-grid-2-x2": "grid-2-x-2",
@@ -3968,14 +4351,22 @@ var icon_manifest_default = {
     "lucide-grid-2-x-2-x": "grid-2-x-2-x",
     "lucide-grid-2-x2-x": "grid-2-x-2-x",
     "lucide-grid-3-x-2": "grid-3-x-2",
+    "lucide-grid-3-x2": "grid-3-x-2",
     "lucide-grid-3-x-3": "grid-3-x-3",
     "lucide-grid-3-x3": "grid-3-x-3",
+    "lucide-grid-3-x-3-off": "grid-3-x-3-off",
+    "lucide-grid-3-x3-off": "grid-3-x-3-off",
+    "lucide-grid-lines": "grid-lines",
+    "lucide-grid-lines-horizontal": "grid-lines-horizontal",
+    "lucide-grid-lines-vertical": "grid-lines-vertical",
     "lucide-grip": "grip",
     "lucide-grip-horizontal": "grip-horizontal",
     "lucide-grip-vertical": "grip-vertical",
     "lucide-groceries": "groceries",
     "lucide-group": "group",
     "lucide-guitar": "guitar",
+    "lucide-guitar-electric": "guitar-electric",
+    "lucide-half-note": "music-3",
     "lucide-ham": "ham",
     "lucide-hamburger": "hamburger",
     "lucide-hammer": "hammer",
@@ -3989,7 +4380,9 @@ var icon_manifest_default = {
     "lucide-handle-bottom-right": "handle-bottom-right",
     "lucide-hand-metal": "hand-metal",
     "lucide-hand-platter": "hand-platter",
+    "lucide-hands-folded": "hands-folded",
     "lucide-handshake": "handshake",
+    "lucide-hand-truck": "hand-truck",
     "lucide-hard-drive": "hard-drive",
     "lucide-hard-drive-download": "hard-drive-download",
     "lucide-hard-drive-upload": "hard-drive-upload",
@@ -4025,24 +4418,32 @@ var icon_manifest_default = {
     "lucide-highlighter": "highlighter",
     "lucide-hiking-stick": "hiking-stick",
     "lucide-history": "history",
+    "lucide-hockey-stick": "hockey-stick",
+    "lucide-hole": "hole",
     "lucide-home": "home",
     "lucide-hop": "hop",
     "lucide-hop-off": "hop-off",
     "lucide-hospital": "hospital",
+    "lucide-hot-air-balloon": "hot-air-balloon",
     "lucide-hotel": "hotel",
     "lucide-hourglass": "hourglass",
     "lucide-hourglass-cog": "hourglass-cog",
     "lucide-house": "home",
+    "lucide-house-arrow-left": "house-arrow-left",
+    "lucide-house-arrow-right": "house-arrow-right",
     "lucide-house-cog": "house-cog",
     "lucide-house-heart": "house-heart",
     "lucide-house-plug": "house-plug",
     "lucide-house-plus": "house-plus",
+    "lucide-house-plus-center": "house-plus-center",
     "lucide-houses": "houses",
     "lucide-house-wifi": "house-wifi",
     "lucide-ice-cream": "ice-cream-cone",
     "lucide-ice-cream-2": "ice-cream-bowl",
     "lucide-ice-cream-bowl": "ice-cream-bowl",
     "lucide-ice-cream-cone": "ice-cream-cone",
+    "lucide-ice-hockey": "hockey-stick",
+    "lucide-ice-skate": "ice-skate",
     "lucide-id-card": "id-card",
     "lucide-id-card-lanyard": "id-card-lanyard",
     "lucide-image": "image",
@@ -4052,6 +4453,7 @@ var icon_manifest_default = {
     "lucide-image-play": "image-play",
     "lucide-image-plus": "image-plus",
     "lucide-images": "images",
+    "lucide-image-sparkles": "image-sparkles",
     "lucide-image-up": "image-up",
     "lucide-image-upscale": "image-upscale",
     "lucide-import": "import",
@@ -4068,6 +4470,7 @@ var icon_manifest_default = {
     "lucide-iteration-ccw": "iteration-ccw",
     "lucide-iteration-cw": "iteration-cw",
     "lucide-iv-bag": "iv-bag",
+    "lucide-jacket": "jacket",
     "lucide-japanese-yen": "japanese-yen",
     "lucide-joystick": "joystick",
     "lucide-kanban": "kanban",
@@ -4095,6 +4498,7 @@ var icon_manifest_default = {
     "lucide-laptop-2": "laptop-minimal",
     "lucide-laptop-minimal": "laptop-minimal",
     "lucide-laptop-minimal-check": "laptop-minimal-check",
+    "lucide-laser": "laser",
     "lucide-lasso": "lasso",
     "lucide-lasso-select": "lasso-select",
     "lucide-laugh": "laugh",
@@ -4114,6 +4518,7 @@ var icon_manifest_default = {
     "lucide-layout-freeform": "layout-freeform",
     "lucide-layout-grid": "layout-grid",
     "lucide-layout-grid-circles": "layout-grid-circles",
+    "lucide-layout-grid-plus": "layout-grid-plus",
     "lucide-layout-list": "layout-list",
     "lucide-layout-panel-left": "layout-panel-left",
     "lucide-layout-panel-top": "layout-panel-top",
@@ -4124,8 +4529,35 @@ var icon_manifest_default = {
     "lucide-lens": "lens",
     "lucide-lens-concave": "lens-concave",
     "lucide-lens-convex": "lens-convex",
+    "lucide-letter-a": "letter-a",
+    "lucide-letter-b": "bold",
+    "lucide-letter-c": "letter-c",
+    "lucide-letter-d": "letter-d",
+    "lucide-letter-e": "letter-e",
+    "lucide-letter-f": "letter-f",
+    "lucide-letter-g": "letter-g",
+    "lucide-letter-h": "heading",
+    "lucide-letter-i": "letter-i",
+    "lucide-letter-j": "letter-j",
+    "lucide-letter-k": "letter-k",
+    "lucide-letter-l": "letter-l",
+    "lucide-letter-m": "letter-m",
+    "lucide-letter-n": "letter-n",
+    "lucide-letter-o": "letter-o",
+    "lucide-letter-p": "letter-p",
+    "lucide-letter-q": "letter-q",
+    "lucide-letter-r": "letter-r",
     "lucide-letters": "letters",
+    "lucide-letter-s": "letter-s",
+    "lucide-letter-spacing": "letter-spacing",
+    "lucide-letter-t": "letter-t",
     "lucide-letter-text": "text-initial",
+    "lucide-letter-u": "letter-u",
+    "lucide-letter-v": "letter-v",
+    "lucide-letter-w": "letter-w",
+    "lucide-letter-x": "letter-x",
+    "lucide-letter-y": "letter-y",
+    "lucide-letter-z": "letter-z",
     "lucide-library": "library",
     "lucide-library-big": "library-big",
     "lucide-library-square": "square-library",
@@ -4139,11 +4571,18 @@ var icon_manifest_default = {
     "lucide-line-dot-left-horizontal": "line-dot-left-horizontal",
     "lucide-line-dot-right-horizontal": "line-dot-right-horizontal",
     "lucide-line-dot-top-vertical": "line-dot-top-vertical",
+    "lucide-line-height": "line-height",
     "lucide-line-squiggle": "line-squiggle",
     "lucide-line-style": "line-style",
     "lucide-link": "link",
     "lucide-link-2": "link-2",
     "lucide-link-2-off": "link-2-off",
+    "lucide-link-broken": "unlink",
+    "lucide-link-horizontal": "link-2",
+    "lucide-link-horizontal-broken": "unlink-2",
+    "lucide-link-horizontal-off": "link-2-off",
+    "lucide-link-interlocked": "link-interlocked",
+    "lucide-link-off": "link-off",
     "lucide-list": "list",
     "lucide-list-check": "list-check",
     "lucide-list-checks": "list-checks",
@@ -4168,6 +4607,7 @@ var icon_manifest_default = {
     "lucide-list-tree": "list-tree",
     "lucide-list-video": "list-video",
     "lucide-list-x": "list-x",
+    "lucide-list-x-corner": "list-x-corner",
     "lucide-loader": "loader",
     "lucide-loader-2": "loader-circle",
     "lucide-loader-circle": "loader-circle",
@@ -4187,11 +4627,13 @@ var icon_manifest_default = {
     "lucide-luggage": "luggage",
     "lucide-magnet": "magnet",
     "lucide-mail": "mail",
+    "lucide-mail-alert": "mail-warning",
     "lucide-mail-badge": "mail-badge",
     "lucide-mailbox": "mailbox",
     "lucide-mail-check": "mail-check",
     "lucide-mail-clock": "mail-clock",
     "lucide-mail-dot": "mail-dot",
+    "lucide-mail-exclamation-point": "mail-warning",
     "lucide-mail-minus": "mail-minus",
     "lucide-mail-open": "mail-open",
     "lucide-mail-pen": "mail-pen",
@@ -4200,8 +4642,10 @@ var icon_manifest_default = {
     "lucide-mail-question-mark": "mail-question-mark",
     "lucide-mails": "mails",
     "lucide-mail-search": "mail-search",
+    "lucide-mail-send": "mail-send",
     "lucide-mail-warning": "mail-warning",
     "lucide-mail-x": "mail-x",
+    "lucide-mango": "mango",
     "lucide-map": "map",
     "lucide-map-minus": "map-minus",
     "lucide-map-pin": "map-pin",
@@ -4219,6 +4663,13 @@ var icon_manifest_default = {
     "lucide-map-pin-x": "map-pin-x",
     "lucide-map-pin-x-inside": "map-pin-x-inside",
     "lucide-map-plus": "map-plus",
+    "lucide-margin": "margin",
+    "lucide-margin-bottom": "margin-bottom",
+    "lucide-margin-horizontal": "margin-horizontal",
+    "lucide-margin-left": "margin-left",
+    "lucide-margin-right": "margin-right",
+    "lucide-margin-top": "margin-top",
+    "lucide-margin-vertical": "margin-vertical",
     "lucide-mars": "mars",
     "lucide-mars-stroke": "mars-stroke",
     "lucide-martini": "martini",
@@ -4233,10 +4684,12 @@ var icon_manifest_default = {
     "lucide-menu-square": "square-menu",
     "lucide-merge": "merge",
     "lucide-message-circle": "message-circle",
+    "lucide-message-circle-alert": "message-circle-warning",
     "lucide-message-circle-check": "message-circle-check",
     "lucide-message-circle-code": "message-circle-code",
     "lucide-message-circle-dashed": "message-circle-dashed",
     "lucide-message-circle-dashed-check": "message-circle-dashed-check",
+    "lucide-message-circle-exclamation-point": "message-circle-warning",
     "lucide-message-circle-heart": "message-circle-heart",
     "lucide-message-circle-more": "message-circle-more",
     "lucide-message-circle-off": "message-circle-off",
@@ -4244,15 +4697,18 @@ var icon_manifest_default = {
     "lucide-message-circle-question": "message-circle-question",
     "lucide-message-circle-question-mark": "message-circle-question",
     "lucide-message-circle-reply": "message-circle-reply",
+    "lucide-message-circle-text": "message-circle-text",
     "lucide-message-circle-warning": "message-circle-warning",
     "lucide-message-circle-x": "message-circle-x",
     "lucide-messages-circle": "messages-circle",
     "lucide-message-square": "message-square",
+    "lucide-message-square-alert": "message-square-warning",
     "lucide-message-square-check": "message-square-check",
     "lucide-message-square-code": "message-square-code",
     "lucide-message-square-dashed": "message-square-dashed",
     "lucide-message-square-diff": "message-square-diff",
     "lucide-message-square-dot": "message-square-dot",
+    "lucide-message-square-exclamation-point": "message-square-warning",
     "lucide-message-square-heart": "message-square-heart",
     "lucide-message-square-lock": "message-square-lock",
     "lucide-message-square-more": "message-square-more",
@@ -4287,6 +4743,7 @@ var icon_manifest_default = {
     "lucide-mirror-rectangular": "mirror-rectangular",
     "lucide-mirror-round": "mirror-round",
     "lucide-monitor": "monitor",
+    "lucide-monitor-activity": "monitor-activity",
     "lucide-monitor-check": "monitor-check",
     "lucide-monitor-cloud": "monitor-cloud",
     "lucide-monitor-cog": "monitor-cog",
@@ -4304,11 +4761,13 @@ var icon_manifest_default = {
     "lucide-moon": "moon",
     "lucide-moon-star": "moon-star",
     "lucide-mop": "mop",
+    "lucide-moped": "moped",
     "lucide-mop-sparkles": "mop-sparkles",
     "lucide-more-horizontal": "ellipsis",
     "lucide-more-vertical": "ellipsis-vertical",
     "lucide-mosque": "mosque",
     "lucide-motorbike": "motorbike",
+    "lucide-mound-shovel": "mound-shovel",
     "lucide-mountain": "mountain",
     "lucide-mountain-snow": "mountain-snow",
     "lucide-mouse": "mouse",
@@ -4346,10 +4805,13 @@ var icon_manifest_default = {
     "lucide-navigation-2": "navigation-2",
     "lucide-navigation-2-off": "navigation-2-off",
     "lucide-navigation-off": "navigation-off",
+    "lucide-navigation-vertical": "navigation-2",
+    "lucide-navigation-vertical-off": "navigation-2-off",
     "lucide-nepali-rupee": "nepali-rupee",
     "lucide-network": "network",
     "lucide-newspaper": "newspaper",
     "lucide-nfc": "nfc",
+    "lucide-nigerian-naira": "nigerian-naira",
     "lucide-non-binary": "non-binary",
     "lucide-notebook": "notebook",
     "lucide-notebook-dot": "notebook-dot",
@@ -4358,30 +4820,37 @@ var icon_manifest_default = {
     "lucide-notebook-text": "notebook-text",
     "lucide-notepad-text": "notepad-text",
     "lucide-notepad-text-dashed": "notepad-text-dashed",
+    "lucide-numbers": "numbers",
     "lucide-nut": "nut",
     "lucide-nut-off": "nut-off",
     "lucide-octagon": "octagon",
     "lucide-octagon-alert": "octagon-alert",
+    "lucide-octagon-exclamation-point": "octagon-alert",
     "lucide-octagon-minus": "octagon-minus",
     "lucide-octagon-pause": "octagon-pause",
     "lucide-octagon-x": "octagon-x",
     "lucide-omega": "omega",
+    "lucide-opacity": "opacity",
     "lucide-option": "option",
     "lucide-orbit": "orbit",
     "lucide-origami": "origami",
     "lucide-outdent": "list-indent-decrease",
     "lucide-package": "package",
     "lucide-package-2": "package-2",
+    "lucide-package-arrow-bend-up-left": "package-arrow-bend-up-left",
     "lucide-package-check": "package-check",
     "lucide-package-minus": "package-minus",
     "lucide-package-open": "package-open",
+    "lucide-package-pen": "package-pen",
     "lucide-package-plus": "package-plus",
+    "lucide-package-question-mark": "package-question-mark",
     "lucide-package-search": "package-search",
     "lucide-package-x": "package-x",
     "lucide-paintbrush": "paintbrush",
     "lucide-paintbrush-2": "paintbrush-vertical",
     "lucide-paintbrush-vertical": "paintbrush-vertical",
     "lucide-paint-bucket": "paint-bucket",
+    "lucide-paint-gun": "paint-gun",
     "lucide-paint-roller": "paint-roller",
     "lucide-palette": "palette",
     "lucide-palmtree": "tree-palm",
@@ -4445,7 +4914,22 @@ var icon_manifest_default = {
     "lucide-percent-circle": "circle-percent",
     "lucide-percent-diamond": "diamond-percent",
     "lucide-percent-square": "square-percent",
+    "lucide-perfume-bottle": "perfume-bottle",
+    "lucide-person": "person",
+    "lucide-person-arms-spread": "person-standing",
+    "lucide-person-cycling": "bike",
+    "lucide-person-ellipse": "person-ellipse",
+    "lucide-person-height": "person-height",
+    "lucide-person-running": "person-running",
+    "lucide-persons-holding-hands": "persons-holding-hands",
+    "lucide-person-sitting": "person-sitting",
     "lucide-person-standing": "person-standing",
+    "lucide-person-swimming": "person-swimming",
+    "lucide-person-walking": "person-walking",
+    "lucide-person-walking-cane": "person-walking-cane",
+    "lucide-person-walking-stick": "person-walking-stick",
+    "lucide-person-wheelchair": "person-wheelchair",
+    "lucide-person-wheelchair-mobility": "accessibility",
     "lucide-phi": "phi",
     "lucide-philippine-peso": "philippine-peso",
     "lucide-phone": "phone",
@@ -4476,6 +4960,7 @@ var icon_manifest_default = {
     "lucide-pizza": "pizza",
     "lucide-plane": "plane",
     "lucide-plane-landing": "plane-landing",
+    "lucide-plane-off": "plane-off",
     "lucide-plane-takeoff": "plane-takeoff",
     "lucide-plant-pot": "plant-pot",
     "lucide-play": "play",
@@ -4514,6 +4999,7 @@ var icon_manifest_default = {
     "lucide-puzzle": "puzzle",
     "lucide-pyramid": "pyramid",
     "lucide-qr-code": "qr-code",
+    "lucide-question-mark": "question-mark",
     "lucide-quote": "quote",
     "lucide-rabbit": "rabbit",
     "lucide-radar": "radar",
@@ -4541,7 +5027,11 @@ var icon_manifest_default = {
     "lucide-rectangle-ellipsis": "rectangle-ellipsis",
     "lucide-rectangle-goggles": "rectangle-goggles",
     "lucide-rectangle-horizontal": "rectangle-horizontal",
+    "lucide-rectangle-horizontal-play": "rectangle-horizontal-play",
+    "lucide-rectangle-horizontal-plus": "rectangle-horizontal-plus",
+    "lucide-rectangle-landscape-play": "rectangle-horizontal-play",
     "lucide-rectangle-vertical": "rectangle-vertical",
+    "lucide-rectangle-vertical-arrow-down": "rectangle-vertical-arrow-down",
     "lucide-recycle": "recycle",
     "lucide-redo": "redo",
     "lucide-redo-2": "redo-2",
@@ -4580,10 +5070,13 @@ var icon_manifest_default = {
     "lucide-rotate-cw-fading-clock": "rotate-cw-fading-clock",
     "lucide-rotate-cw-square": "rotate-cw-square",
     "lucide-route": "route",
+    "lucide-route-arrow-right": "route-arrow-right",
     "lucide-route-off": "route-off",
     "lucide-router": "router",
     "lucide-rows": "rows-2",
     "lucide-rows-2": "rows-2",
+    "lucide-rows-2-plus-bottom": "rows-2-plus-bottom",
+    "lucide-rows-2-plus-top": "rows-2-plus-top",
     "lucide-rows-3": "rows-3",
     "lucide-rows-4": "rows-4",
     "lucide-rss": "rss",
@@ -4629,13 +5122,16 @@ var icon_manifest_default = {
     "lucide-screen-share": "screen-share",
     "lucide-screen-share-off": "screen-share-off",
     "lucide-screw": "screw",
+    "lucide-screwdriver": "screwdriver",
     "lucide-scroll": "scroll",
     "lucide-scroll-text": "scroll-text",
     "lucide-search": "search",
     "lucide-search-alert": "search-alert",
     "lucide-search-check": "search-check",
     "lucide-search-code": "search-code",
+    "lucide-search-exclamation-point": "search-alert",
     "lucide-search-slash": "search-slash",
+    "lucide-search-sparkles": "search-sparkles",
     "lucide-search-x": "search-x",
     "lucide-section": "section",
     "lucide-send": "send",
@@ -4647,6 +5143,7 @@ var icon_manifest_default = {
     "lucide-server": "server",
     "lucide-server-cog": "server-cog",
     "lucide-server-crash": "server-crash",
+    "lucide-server-nas": "server-nas",
     "lucide-server-off": "server-off",
     "lucide-server-plus": "server-plus",
     "lucide-settings": "settings",
@@ -4665,6 +5162,7 @@ var icon_manifest_default = {
     "lucide-shield-cog": "shield-cog",
     "lucide-shield-cog-corner": "shield-cog-corner",
     "lucide-shield-ellipsis": "shield-ellipsis",
+    "lucide-shield-exclamation-point": "shield-alert",
     "lucide-shield-half": "shield-half",
     "lucide-shield-house": "shield-house",
     "lucide-shield-keyhole": "shield-keyhole",
@@ -4693,6 +5191,7 @@ var icon_manifest_default = {
     "lucide-shrink": "shrink",
     "lucide-shrub": "shrub",
     "lucide-shuffle": "shuffle",
+    "lucide-shuttlecock": "shuttlecock",
     "lucide-sidebar": "panel-left",
     "lucide-sidebar-close": "panel-left-close",
     "lucide-sidebar-open": "panel-left-open",
@@ -4707,6 +5206,8 @@ var icon_manifest_default = {
     "lucide-signpost": "signpost",
     "lucide-signpost-big": "signpost-big",
     "lucide-siren": "siren",
+    "lucide-siren-off": "siren-off",
+    "lucide-sixteenth-notes": "music-4",
     "lucide-skip-back": "skip-back",
     "lucide-skip-forward": "skip-forward",
     "lucide-skull": "skull",
@@ -4719,6 +5220,7 @@ var icon_manifest_default = {
     "lucide-smartphone": "smartphone",
     "lucide-smartphone-charging": "smartphone-charging",
     "lucide-smartphone-nfc": "smartphone-nfc",
+    "lucide-smartphone-user-round": "smartphone-user-round",
     "lucide-smile": "smile",
     "lucide-smile-plus": "smile-plus",
     "lucide-snail": "snail",
@@ -4750,9 +5252,17 @@ var icon_manifest_default = {
     "lucide-square": "square",
     "lucide-square-activity": "square-activity",
     "lucide-square-arrow-down": "square-arrow-down",
+    "lucide-square-arrow-down-enter": "square-arrow-down-enter",
+    "lucide-square-arrow-down-exit": "square-arrow-down-exit",
     "lucide-square-arrow-down-left": "square-arrow-down-left",
+    "lucide-square-arrow-down-left-enter": "square-arrow-down-left-enter",
+    "lucide-square-arrow-down-left-exit": "square-arrow-out-down-left",
     "lucide-square-arrow-down-right": "square-arrow-down-right",
+    "lucide-square-arrow-down-right-enter": "square-arrow-down-right-enter",
+    "lucide-square-arrow-down-right-exit": "square-arrow-out-down-right",
     "lucide-square-arrow-left": "square-arrow-left",
+    "lucide-square-arrow-left-enter": "square-arrow-left-enter",
+    "lucide-square-arrow-left-exit": "square-arrow-left-exit",
     "lucide-square-arrow-out-down-left": "square-arrow-out-down-left",
     "lucide-square-arrow-out-down-right": "square-arrow-out-down-right",
     "lucide-square-arrow-out-up-left": "square-arrow-out-up-left",
@@ -4761,9 +5271,19 @@ var icon_manifest_default = {
     "lucide-square-arrow-right-enter": "square-arrow-right-enter",
     "lucide-square-arrow-right-exit": "square-arrow-right-exit",
     "lucide-square-arrow-up": "square-arrow-up",
+    "lucide-square-arrow-up-enter": "square-arrow-up-enter",
+    "lucide-square-arrow-up-exit": "square-arrow-up-exit",
     "lucide-square-arrow-up-left": "square-arrow-up-left",
+    "lucide-square-arrow-up-left-enter": "square-arrow-up-left-enter",
+    "lucide-square-arrow-up-left-exit": "square-arrow-out-up-left",
     "lucide-square-arrow-up-right": "square-arrow-up-right",
+    "lucide-square-arrow-up-right-enter": "square-arrow-up-right-enter",
+    "lucide-square-arrow-up-right-exit": "square-arrow-out-up-right",
     "lucide-square-asterisk": "square-asterisk",
+    "lucide-square-axis-dashed-horizontal": "square-centerline-dashed-vertical",
+    "lucide-square-axis-dashed-vertical": "square-centerline-dashed-horizontal",
+    "lucide-square-axis-horizontal": "square-split-vertical",
+    "lucide-square-axis-vertical": "square-split-horizontal",
     "lucide-square-bookmark": "square-bookmark",
     "lucide-square-bottom-dashed-scissors": "square-bottom-dashed-scissors",
     "lucide-square-centerline-dashed-horizontal": "square-centerline-dashed-horizontal",
@@ -4774,6 +5294,10 @@ var icon_manifest_default = {
     "lucide-square-chevron-down": "square-chevron-down",
     "lucide-square-chevron-left": "square-chevron-left",
     "lucide-square-chevron-right": "square-chevron-right",
+    "lucide-square-chevrons-down": "square-chevrons-down",
+    "lucide-square-chevrons-left": "square-chevrons-left",
+    "lucide-square-chevrons-right": "square-chevrons-right",
+    "lucide-square-chevrons-up": "square-chevrons-up",
     "lucide-square-chevron-up": "square-chevron-up",
     "lucide-square-code": "square-code",
     "lucide-square-dashed": "square-dashed",
@@ -4782,6 +5306,7 @@ var icon_manifest_default = {
     "lucide-square-dashed-kanban": "square-dashed-kanban",
     "lucide-square-dashed-mouse-pointer": "square-dashed-mouse-pointer",
     "lucide-square-dashed-plus": "square-dashed-plus",
+    "lucide-square-dashed-search": "square-dashed-search",
     "lucide-square-dashed-text": "square-dashed-text",
     "lucide-square-dashed-top-solid": "square-dashed-top-solid",
     "lucide-square-dashed-x": "square-dashed-x",
@@ -4794,12 +5319,48 @@ var icon_manifest_default = {
     "lucide-square-function": "square-function",
     "lucide-square-gantt-chart": "square-chart-gantt",
     "lucide-square-kanban": "square-kanban",
+    "lucide-square-kanban-plus": "square-kanban-plus",
+    "lucide-square-letter-a": "square-letter-a",
+    "lucide-square-letter-b": "square-letter-b",
+    "lucide-square-letter-c": "square-letter-c",
+    "lucide-square-letter-d": "square-letter-d",
+    "lucide-square-letter-e": "square-letter-e",
+    "lucide-square-letter-f": "square-letter-f",
+    "lucide-square-letter-g": "square-letter-g",
+    "lucide-square-letter-h": "square-letter-h",
+    "lucide-square-letter-i": "square-letter-i",
+    "lucide-square-letter-j": "square-letter-j",
+    "lucide-square-letter-k": "square-letter-k",
+    "lucide-square-letter-l": "square-letter-l",
+    "lucide-square-letter-m": "square-m",
+    "lucide-square-letter-n": "square-letter-n",
+    "lucide-square-letter-o": "square-letter-o",
+    "lucide-square-letter-p": "square-parking",
+    "lucide-square-letter-p-off": "square-parking-off",
+    "lucide-square-letter-q": "square-letter-q",
+    "lucide-square-letter-r": "square-letter-r",
+    "lucide-square-letter-s": "square-letter-s",
+    "lucide-square-letter-t": "square-letter-t",
+    "lucide-square-letter-u": "square-letter-u",
+    "lucide-square-letter-v": "square-letter-v",
+    "lucide-square-letter-w": "square-letter-w",
+    "lucide-square-letter-x": "square-letter-x",
+    "lucide-square-letter-y": "square-letter-y",
+    "lucide-square-letter-z": "square-letter-z",
     "lucide-square-library": "square-library",
+    "lucide-square-list": "square-list",
     "lucide-square-m": "square-m",
     "lucide-square-menu": "square-menu",
     "lucide-square-minus": "square-minus",
     "lucide-square-mouse-pointer": "square-mouse-pointer",
     "lucide-square-off": "square-off",
+    "lucide-square-padding": "square-padding",
+    "lucide-square-padding-bottom": "square-padding-bottom",
+    "lucide-square-padding-horizontal": "square-padding-horizontal",
+    "lucide-square-padding-left": "square-padding-left",
+    "lucide-square-padding-right": "square-padding-right",
+    "lucide-square-padding-top": "square-padding-top",
+    "lucide-square-padding-vertical": "square-padding-vertical",
     "lucide-square-parking": "square-parking",
     "lucide-square-parking-off": "square-parking-off",
     "lucide-square-pause": "square-pause",
@@ -4809,6 +5370,7 @@ var icon_manifest_default = {
     "lucide-square-pilcrow": "square-pilcrow",
     "lucide-square-play": "square-play",
     "lucide-square-plus": "square-plus",
+    "lucide-square-plus-corner": "square-plus-corner",
     "lucide-square-power": "square-power",
     "lucide-square-radical": "square-radical",
     "lucide-square-round-corner": "square-round-corner",
@@ -4828,12 +5390,23 @@ var icon_manifest_default = {
     "lucide-squares-unite": "squares-unite",
     "lucide-square-terminal": "square-terminal",
     "lucide-square-text": "square-text",
+    "lucide-square-text-align-bottom-center": "square-text-align-bottom-center",
+    "lucide-square-text-align-bottom-left": "square-text-align-bottom-left",
+    "lucide-square-text-align-bottom-right": "square-text-align-bottom-right",
+    "lucide-square-text-align-middle-center": "square-text-align-middle-center",
+    "lucide-square-text-align-middle-left": "square-text-align-middle-left",
+    "lucide-square-text-align-middle-right": "square-text-align-middle-right",
+    "lucide-square-text-align-top-center": "square-text-align-top-center",
+    "lucide-square-text-align-top-left": "square-text-align-top-left",
+    "lucide-square-text-align-top-right": "square-text-align-top-right",
     "lucide-square-user": "square-user",
     "lucide-square-user-round": "square-user-round",
     "lucide-square-x": "square-x",
     "lucide-squircle": "squircle",
     "lucide-squircle-dashed": "squircle-dashed",
     "lucide-squirrel": "squirrel",
+    "lucide-stairs-arrow-down-left": "stairs-arrow-down-left",
+    "lucide-stairs-arrow-up-right": "stairs-arrow-up-right",
     "lucide-stamp": "stamp",
     "lucide-star": "star",
     "lucide-star-check": "star-check",
@@ -4843,6 +5416,7 @@ var icon_manifest_default = {
     "lucide-star-plus": "star-plus",
     "lucide-stars": "sparkles",
     "lucide-star-x": "star-x",
+    "lucide-steering-wheel": "steering-wheel",
     "lucide-step-back": "step-back",
     "lucide-step-forward": "step-forward",
     "lucide-stethoscope": "stethoscope",
@@ -4860,6 +5434,13 @@ var icon_manifest_default = {
     "lucide-stretch-horizontal": "stretch-horizontal",
     "lucide-stretch-vertical": "stretch-vertical",
     "lucide-strikethrough": "strikethrough",
+    "lucide-stroke-line-cap-butt": "stroke-line-cap-butt",
+    "lucide-stroke-line-cap-round": "stroke-line-cap-round",
+    "lucide-stroke-line-cap-square": "stroke-line-cap-square",
+    "lucide-stroke-line-join-bevel": "stroke-line-join-bevel",
+    "lucide-stroke-line-join-miter": "stroke-line-join-miter",
+    "lucide-stroke-line-join-round": "stroke-line-join-round",
+    "lucide-stroke-width": "stroke-width",
     "lucide-subscript": "subscript",
     "lucide-subtitles": "captions",
     "lucide-summary": "summary",
@@ -4887,6 +5468,7 @@ var icon_manifest_default = {
     "lucide-table-properties": "table-properties",
     "lucide-table-rows-split": "table-rows-split",
     "lucide-tablet": "tablet",
+    "lucide-table-tennis": "table-tennis",
     "lucide-tablets": "tablets",
     "lucide-tablet-smartphone": "tablet-smartphone",
     "lucide-tag": "tag",
@@ -4901,6 +5483,7 @@ var icon_manifest_default = {
     "lucide-tangent": "tangent",
     "lucide-target": "target",
     "lucide-telescope": "telescope",
+    "lucide-tennis-ball": "tennis-ball",
     "lucide-tent": "tent",
     "lucide-tent-tree": "tent-tree",
     "lucide-terminal": "terminal",
@@ -4920,6 +5503,7 @@ var icon_manifest_default = {
     "lucide-text-cursor": "text-cursor",
     "lucide-text-cursor-input": "text-cursor-input",
     "lucide-text-initial": "text-initial",
+    "lucide-text-pen": "text-pen",
     "lucide-text-quote": "text-quote",
     "lucide-text-search": "text-search",
     "lucide-text-select": "square-dashed-text",
@@ -4948,6 +5532,7 @@ var icon_manifest_default = {
     "lucide-toggle-left": "toggle-left",
     "lucide-toggle-right": "toggle-right",
     "lucide-toilet": "toilet",
+    "lucide-tombstone": "tombstone",
     "lucide-toolbox": "toolbox",
     "lucide-tool-case": "tool-case",
     "lucide-toothbrush": "toothbrush",
@@ -4965,11 +5550,13 @@ var icon_manifest_default = {
     "lucide-train": "tram-front",
     "lucide-train-front": "train-front",
     "lucide-train-front-tunnel": "train-front-tunnel",
+    "lucide-train-high-speed": "train-high-speed",
     "lucide-train-track": "train-track",
     "lucide-tram-front": "tram-front",
     "lucide-transgender": "transgender",
     "lucide-trash": "trash-2",
     "lucide-trash-2": "trash-2",
+    "lucide-trash-leaf": "trash-leaf",
     "lucide-trash-off": "trash-off",
     "lucide-tree-deciduous": "tree-deciduous",
     "lucide-tree-palm": "tree-palm",
@@ -4981,6 +5568,7 @@ var icon_manifest_default = {
     "lucide-triangle": "triangle",
     "lucide-triangle-alert": "triangle-alert",
     "lucide-triangle-dashed": "triangle-dashed",
+    "lucide-triangle-exclamation-point": "triangle-alert",
     "lucide-triangle-right": "triangle-right",
     "lucide-triangles-centerline-dashed-horizontal": "triangles-centerline-dashed-horizontal",
     "lucide-triangles-centerline-dashed-vertical": "triangles-centerline-dashed-vertical",
@@ -5024,6 +5612,7 @@ var icon_manifest_default = {
     "lucide-user-circle-2": "circle-user-round",
     "lucide-user-cog": "user-cog",
     "lucide-user-cog-2": "user-round-cog",
+    "lucide-user-exclamation-point": "user-exclamation-point",
     "lucide-user-group": "user-group",
     "lucide-user-key": "user-key",
     "lucide-user-lock": "user-lock",
@@ -5035,22 +5624,28 @@ var icon_manifest_default = {
     "lucide-user-round": "user-round",
     "lucide-user-round-arrow-left": "user-round-arrow-left",
     "lucide-user-round-check": "user-round-check",
+    "lucide-user-round-clock": "user-round-clock",
     "lucide-user-round-cog": "user-round-cog",
+    "lucide-user-round-exclamation-point": "user-round-exclamation-point",
     "lucide-user-round-group": "user-round-group",
     "lucide-user-round-key": "user-round-key",
     "lucide-user-round-minus": "user-round-minus",
     "lucide-user-round-pen": "user-round-pen",
     "lucide-user-round-plus": "user-round-plus",
     "lucide-user-round-search": "user-round-search",
+    "lucide-user-round-shield": "user-round-shield",
     "lucide-user-round-star": "user-round-star",
+    "lucide-user-round-stethoscope": "user-round-stethoscope",
     "lucide-user-round-x": "user-round-x",
     "lucide-users": "users",
     "lucide-users-2": "users-round",
+    "lucide-users-collaboration": "users-collaboration",
     "lucide-user-search": "user-search",
     "lucide-user-shield": "user-shield",
     "lucide-user-square": "square-user",
     "lucide-user-square-2": "square-user-round",
     "lucide-users-round": "users-round",
+    "lucide-users-round-collaboration": "users-round-collaboration",
     "lucide-user-star": "user-star",
     "lucide-user-x": "user-x",
     "lucide-user-x2": "user-round-x",
@@ -5092,6 +5687,7 @@ var icon_manifest_default = {
     "lucide-wand-2": "wand-sparkles",
     "lucide-wand-sparkles": "wand-sparkles",
     "lucide-warehouse": "warehouse",
+    "lucide-warehouse-waves": "warehouse-waves",
     "lucide-washing-machine": "washing-machine",
     "lucide-watch": "watch",
     "lucide-waves": "waves",
@@ -5154,11 +5750,15 @@ var icon_manifest_default = {
     "lucide-zoom-out": "zoom-out",
     "luggage-icon": "luggage",
     "magnet-icon": "magnet",
+    "mail-alert": "mail-warning",
+    "mail-alert-icon": "mail-warning",
     "mail-badge-icon": "mail-badge",
     "mailbox-icon": "mailbox",
     "mail-check-icon": "mail-check",
     "mail-clock-icon": "mail-clock",
     "mail-dot-icon": "mail-dot",
+    "mail-exclamation-point": "mail-warning",
+    "mail-exclamation-point-icon": "mail-warning",
     "mail-icon": "mail",
     "mail-minus-icon": "mail-minus",
     "mail-open-icon": "mail-open",
@@ -5168,9 +5768,11 @@ var icon_manifest_default = {
     "mail-question-icon": "mail-question-mark",
     "mail-question-mark-icon": "mail-question-mark",
     "mail-search-icon": "mail-search",
+    "mail-send-icon": "mail-send",
     "mails-icon": "mails",
     "mail-warning-icon": "mail-warning",
     "mail-x-icon": "mail-x",
+    "mango-icon": "mango",
     "map-icon": "map",
     "map-minus-icon": "map-minus",
     "map-pin-check-icon": "map-pin-check",
@@ -5188,6 +5790,13 @@ var icon_manifest_default = {
     "map-pin-x-icon": "map-pin-x",
     "map-pin-x-inside-icon": "map-pin-x-inside",
     "map-plus-icon": "map-plus",
+    "margin-bottom-icon": "margin-bottom",
+    "margin-horizontal-icon": "margin-horizontal",
+    "margin-icon": "margin",
+    "margin-left-icon": "margin-left",
+    "margin-right-icon": "margin-right",
+    "margin-top-icon": "margin-top",
+    "margin-vertical-icon": "margin-vertical",
     "mars-icon": "mars",
     "mars-stroke-icon": "mars-stroke",
     "martini-icon": "martini",
@@ -5202,10 +5811,14 @@ var icon_manifest_default = {
     "menu-square": "square-menu",
     "menu-square-icon": "square-menu",
     "merge-icon": "merge",
+    "message-circle-alert": "message-circle-warning",
+    "message-circle-alert-icon": "message-circle-warning",
     "message-circle-check-icon": "message-circle-check",
     "message-circle-code-icon": "message-circle-code",
     "message-circle-dashed-check-icon": "message-circle-dashed-check",
     "message-circle-dashed-icon": "message-circle-dashed",
+    "message-circle-exclamation-point": "message-circle-warning",
+    "message-circle-exclamation-point-icon": "message-circle-warning",
     "message-circle-heart-icon": "message-circle-heart",
     "message-circle-icon": "message-circle",
     "message-circle-more-icon": "message-circle-more",
@@ -5215,14 +5828,19 @@ var icon_manifest_default = {
     "message-circle-question-mark": "message-circle-question",
     "message-circle-question-mark-icon": "message-circle-question",
     "message-circle-reply-icon": "message-circle-reply",
+    "message-circle-text-icon": "message-circle-text",
     "message-circle-warning-icon": "message-circle-warning",
     "message-circle-x-icon": "message-circle-x",
     "messages-circle-icon": "messages-circle",
+    "message-square-alert": "message-square-warning",
+    "message-square-alert-icon": "message-square-warning",
     "message-square-check-icon": "message-square-check",
     "message-square-code-icon": "message-square-code",
     "message-square-dashed-icon": "message-square-dashed",
     "message-square-diff-icon": "message-square-diff",
     "message-square-dot-icon": "message-square-dot",
+    "message-square-exclamation-point": "message-square-warning",
+    "message-square-exclamation-point-icon": "message-square-warning",
     "message-square-heart-icon": "message-square-heart",
     "message-square-icon": "message-square",
     "message-square-lock-icon": "message-square-lock",
@@ -5260,6 +5878,7 @@ var icon_manifest_default = {
     "minus-square-icon": "square-minus",
     "mirror-rectangular-icon": "mirror-rectangular",
     "mirror-round-icon": "mirror-round",
+    "monitor-activity-icon": "monitor-activity",
     "monitor-check-icon": "monitor-check",
     "monitor-cloud-icon": "monitor-cloud",
     "monitor-cog-icon": "monitor-cog",
@@ -5277,6 +5896,7 @@ var icon_manifest_default = {
     "monitor-x-icon": "monitor-x",
     "moon-icon": "moon",
     "moon-star-icon": "moon-star",
+    "moped-icon": "moped",
     "mop-icon": "mop",
     "mop-sparkles-icon": "mop-sparkles",
     "more-horizontal": "ellipsis",
@@ -5285,6 +5905,7 @@ var icon_manifest_default = {
     "more-vertical-icon": "ellipsis-vertical",
     "mosque-icon": "mosque",
     "motorbike-icon": "motorbike",
+    "mound-shovel-icon": "mound-shovel",
     "mountain-icon": "mountain",
     "mountain-snow-icon": "mountain-snow",
     "mouse-icon": "mouse",
@@ -5324,10 +5945,15 @@ var icon_manifest_default = {
     "navigation-2-off-icon": "navigation-2-off",
     "navigation-icon": "navigation",
     "navigation-off-icon": "navigation-off",
+    "navigation-vertical": "navigation-2",
+    "navigation-vertical-icon": "navigation-2",
+    "navigation-vertical-off": "navigation-2-off",
+    "navigation-vertical-off-icon": "navigation-2-off",
     "nepali-rupee-icon": "nepali-rupee",
     "network-icon": "network",
     "newspaper-icon": "newspaper",
     "nfc-icon": "nfc",
+    "nigerian-naira-icon": "nigerian-naira",
     "non-binary-icon": "non-binary",
     "notebook-dot-icon": "notebook-dot",
     "notebook-icon": "notebook",
@@ -5336,25 +5962,32 @@ var icon_manifest_default = {
     "notebook-text-icon": "notebook-text",
     "notepad-text-dashed-icon": "notepad-text-dashed",
     "notepad-text-icon": "notepad-text",
+    "numbers-icon": "numbers",
     "nut-icon": "nut",
     "nut-off-icon": "nut-off",
     "octagon-alert-icon": "octagon-alert",
+    "octagon-exclamation-point": "octagon-alert",
+    "octagon-exclamation-point-icon": "octagon-alert",
     "octagon-icon": "octagon",
     "octagon-minus-icon": "octagon-minus",
     "octagon-pause-icon": "octagon-pause",
     "octagon-x-icon": "octagon-x",
     "omega-icon": "omega",
+    "opacity-icon": "opacity",
     "option-icon": "option",
     "orbit-icon": "orbit",
     "origami-icon": "origami",
     outdent: "list-indent-decrease",
     "outdent-icon": "list-indent-decrease",
     "package-2-icon": "package-2",
+    "package-arrow-bend-up-left-icon": "package-arrow-bend-up-left",
     "package-check-icon": "package-check",
     "package-icon": "package",
     "package-minus-icon": "package-minus",
     "package-open-icon": "package-open",
+    "package-pen-icon": "package-pen",
     "package-plus-icon": "package-plus",
+    "package-question-mark-icon": "package-question-mark",
     "package-search-icon": "package-search",
     "package-x-icon": "package-x",
     "paintbrush-2": "paintbrush-vertical",
@@ -5362,6 +5995,7 @@ var icon_manifest_default = {
     "paintbrush-icon": "paintbrush",
     "paintbrush-vertical-icon": "paintbrush-vertical",
     "paint-bucket-icon": "paint-bucket",
+    "paint-gun-icon": "paint-gun",
     "paint-roller-icon": "paint-roller",
     "palette-icon": "palette",
     palmtree: "tree-palm",
@@ -5443,7 +6077,25 @@ var icon_manifest_default = {
     "percent-icon": "percent",
     "percent-square": "square-percent",
     "percent-square-icon": "square-percent",
+    "perfume-bottle-icon": "perfume-bottle",
+    "person-arms-spread": "person-standing",
+    "person-arms-spread-icon": "person-standing",
+    "person-cycling": "bike",
+    "person-cycling-icon": "bike",
+    "person-ellipse-icon": "person-ellipse",
+    "person-height-icon": "person-height",
+    "person-icon": "person",
+    "person-running-icon": "person-running",
+    "persons-holding-hands-icon": "persons-holding-hands",
+    "person-sitting-icon": "person-sitting",
     "person-standing-icon": "person-standing",
+    "person-swimming-icon": "person-swimming",
+    "person-walking-cane-icon": "person-walking-cane",
+    "person-walking-icon": "person-walking",
+    "person-walking-stick-icon": "person-walking-stick",
+    "person-wheelchair-icon": "person-wheelchair",
+    "person-wheelchair-mobility": "accessibility",
+    "person-wheelchair-mobility-icon": "accessibility",
     "phi-icon": "phi",
     "philippine-peso-icon": "philippine-peso",
     "phone-call-icon": "phone-call",
@@ -5477,6 +6129,7 @@ var icon_manifest_default = {
     "pizza-icon": "pizza",
     "plane-icon": "plane",
     "plane-landing-icon": "plane-landing",
+    "plane-off-icon": "plane-off",
     "plane-takeoff-icon": "plane-takeoff",
     "plant-pot-icon": "plant-pot",
     "play-circle": "circle-play",
@@ -5523,6 +6176,7 @@ var icon_manifest_default = {
     "puzzle-icon": "puzzle",
     "pyramid-icon": "pyramid",
     "qr-code-icon": "qr-code",
+    "question-mark-icon": "question-mark",
     "quote-icon": "quote",
     "rabbit-icon": "rabbit",
     "radar-icon": "radar",
@@ -5550,6 +6204,11 @@ var icon_manifest_default = {
     "rectangle-ellipsis-icon": "rectangle-ellipsis",
     "rectangle-goggles-icon": "rectangle-goggles",
     "rectangle-horizontal-icon": "rectangle-horizontal",
+    "rectangle-horizontal-play-icon": "rectangle-horizontal-play",
+    "rectangle-horizontal-plus-icon": "rectangle-horizontal-plus",
+    "rectangle-landscape-play": "rectangle-horizontal-play",
+    "rectangle-landscape-play-icon": "rectangle-horizontal-play",
+    "rectangle-vertical-arrow-down-icon": "rectangle-vertical-arrow-down",
     "rectangle-vertical-icon": "rectangle-vertical",
     "recycle-icon": "recycle",
     "redo-2-icon": "redo-2",
@@ -5589,11 +6248,14 @@ var icon_manifest_default = {
     "rotate-cw-fading-clock-icon": "rotate-cw-fading-clock",
     "rotate-cw-icon": "rotate-cw",
     "rotate-cw-square-icon": "rotate-cw-square",
+    "route-arrow-right-icon": "route-arrow-right",
     "route-icon": "route",
     "route-off-icon": "route-off",
     "router-icon": "router",
     rows: "rows-2",
     "rows-2-icon": "rows-2",
+    "rows-2-plus-bottom-icon": "rows-2-plus-bottom",
+    "rows-2-plus-top-icon": "rows-2-plus-top",
     "rows-3-icon": "rows-3",
     "rows-4-icon": "rows-4",
     "rows-icon": "rows-2",
@@ -5643,14 +6305,18 @@ var icon_manifest_default = {
     "scratch-blocks-icon": "scratch-blocks",
     "screen-share-icon": "screen-share",
     "screen-share-off-icon": "screen-share-off",
+    "screwdriver-icon": "screwdriver",
     "screw-icon": "screw",
     "scroll-icon": "scroll",
     "scroll-text-icon": "scroll-text",
     "search-alert-icon": "search-alert",
     "search-check-icon": "search-check",
     "search-code-icon": "search-code",
+    "search-exclamation-point": "search-alert",
+    "search-exclamation-point-icon": "search-alert",
     "search-icon": "search",
     "search-slash-icon": "search-slash",
+    "search-sparkles-icon": "search-sparkles",
     "search-x-icon": "search-x",
     "section-icon": "section",
     "send-horizonal": "send-horizontal",
@@ -5663,6 +6329,7 @@ var icon_manifest_default = {
     "server-cog-icon": "server-cog",
     "server-crash-icon": "server-crash",
     "server-icon": "server",
+    "server-nas-icon": "server-nas",
     "server-off-icon": "server-off",
     "server-plus-icon": "server-plus",
     "settings-2-icon": "settings-2",
@@ -5681,6 +6348,8 @@ var icon_manifest_default = {
     "shield-cog-corner-icon": "shield-cog-corner",
     "shield-cog-icon": "shield-cog",
     "shield-ellipsis-icon": "shield-ellipsis",
+    "shield-exclamation-point": "shield-alert",
+    "shield-exclamation-point-icon": "shield-alert",
     "shield-half-icon": "shield-half",
     "shield-house-icon": "shield-house",
     "shield-icon": "shield",
@@ -5711,6 +6380,7 @@ var icon_manifest_default = {
     "shrink-icon": "shrink",
     "shrub-icon": "shrub",
     "shuffle-icon": "shuffle",
+    "shuttlecock-icon": "shuttlecock",
     sidebar: "panel-left",
     "sidebar-close": "panel-left-close",
     "sidebar-close-icon": "panel-left-close",
@@ -5729,6 +6399,9 @@ var icon_manifest_default = {
     "signpost-big-icon": "signpost-big",
     "signpost-icon": "signpost",
     "siren-icon": "siren",
+    "siren-off-icon": "siren-off",
+    "sixteenth-notes": "music-4",
+    "sixteenth-notes-icon": "music-4",
     "skip-back-icon": "skip-back",
     "skip-forward-icon": "skip-forward",
     "skull-icon": "skull",
@@ -5743,6 +6416,7 @@ var icon_manifest_default = {
     "smartphone-charging-icon": "smartphone-charging",
     "smartphone-icon": "smartphone",
     "smartphone-nfc-icon": "smartphone-nfc",
+    "smartphone-user-round-icon": "smartphone-user-round",
     "smile-icon": "smile",
     "smile-plus-icon": "smile-plus",
     "snail-icon": "snail",
@@ -5776,9 +6450,19 @@ var icon_manifest_default = {
     "spray-can-icon": "spray-can",
     "sprout-icon": "sprout",
     "square-activity-icon": "square-activity",
+    "square-arrow-down-enter-icon": "square-arrow-down-enter",
+    "square-arrow-down-exit-icon": "square-arrow-down-exit",
     "square-arrow-down-icon": "square-arrow-down",
+    "square-arrow-down-left-enter-icon": "square-arrow-down-left-enter",
+    "square-arrow-down-left-exit": "square-arrow-out-down-left",
+    "square-arrow-down-left-exit-icon": "square-arrow-out-down-left",
     "square-arrow-down-left-icon": "square-arrow-down-left",
+    "square-arrow-down-right-enter-icon": "square-arrow-down-right-enter",
+    "square-arrow-down-right-exit": "square-arrow-out-down-right",
+    "square-arrow-down-right-exit-icon": "square-arrow-out-down-right",
     "square-arrow-down-right-icon": "square-arrow-down-right",
+    "square-arrow-left-enter-icon": "square-arrow-left-enter",
+    "square-arrow-left-exit-icon": "square-arrow-left-exit",
     "square-arrow-left-icon": "square-arrow-left",
     "square-arrow-out-down-left-icon": "square-arrow-out-down-left",
     "square-arrow-out-down-right-icon": "square-arrow-out-down-right",
@@ -5787,10 +6471,26 @@ var icon_manifest_default = {
     "square-arrow-right-enter-icon": "square-arrow-right-enter",
     "square-arrow-right-exit-icon": "square-arrow-right-exit",
     "square-arrow-right-icon": "square-arrow-right",
+    "square-arrow-up-enter-icon": "square-arrow-up-enter",
+    "square-arrow-up-exit-icon": "square-arrow-up-exit",
     "square-arrow-up-icon": "square-arrow-up",
+    "square-arrow-up-left-enter-icon": "square-arrow-up-left-enter",
+    "square-arrow-up-left-exit": "square-arrow-out-up-left",
+    "square-arrow-up-left-exit-icon": "square-arrow-out-up-left",
     "square-arrow-up-left-icon": "square-arrow-up-left",
+    "square-arrow-up-right-enter-icon": "square-arrow-up-right-enter",
+    "square-arrow-up-right-exit": "square-arrow-out-up-right",
+    "square-arrow-up-right-exit-icon": "square-arrow-out-up-right",
     "square-arrow-up-right-icon": "square-arrow-up-right",
     "square-asterisk-icon": "square-asterisk",
+    "square-axis-dashed-horizontal": "square-centerline-dashed-vertical",
+    "square-axis-dashed-horizontal-icon": "square-centerline-dashed-vertical",
+    "square-axis-dashed-vertical": "square-centerline-dashed-horizontal",
+    "square-axis-dashed-vertical-icon": "square-centerline-dashed-horizontal",
+    "square-axis-horizontal": "square-split-vertical",
+    "square-axis-horizontal-icon": "square-split-vertical",
+    "square-axis-vertical": "square-split-horizontal",
+    "square-axis-vertical-icon": "square-split-horizontal",
     "square-bookmark-icon": "square-bookmark",
     "square-bottom-dashed-scissors-icon": "square-bottom-dashed-scissors",
     "square-centerline-dashed-horizontal-icon": "square-centerline-dashed-horizontal",
@@ -5801,6 +6501,10 @@ var icon_manifest_default = {
     "square-chevron-down-icon": "square-chevron-down",
     "square-chevron-left-icon": "square-chevron-left",
     "square-chevron-right-icon": "square-chevron-right",
+    "square-chevrons-down-icon": "square-chevrons-down",
+    "square-chevrons-left-icon": "square-chevrons-left",
+    "square-chevrons-right-icon": "square-chevrons-right",
+    "square-chevrons-up-icon": "square-chevrons-up",
     "square-chevron-up-icon": "square-chevron-up",
     "square-code-icon": "square-code",
     "square-dashed-bottom-code-icon": "square-dashed-bottom-code",
@@ -5809,6 +6513,7 @@ var icon_manifest_default = {
     "square-dashed-kanban-icon": "square-dashed-kanban",
     "square-dashed-mouse-pointer-icon": "square-dashed-mouse-pointer",
     "square-dashed-plus-icon": "square-dashed-plus",
+    "square-dashed-search-icon": "square-dashed-search",
     "square-dashed-text-icon": "square-dashed-text",
     "square-dashed-top-solid-icon": "square-dashed-top-solid",
     "square-dashed-x-corner-icon": "square-dashed-x-corner",
@@ -5823,12 +6528,51 @@ var icon_manifest_default = {
     "square-gantt-chart-icon": "square-chart-gantt",
     "square-icon": "square",
     "square-kanban-icon": "square-kanban",
+    "square-kanban-plus-icon": "square-kanban-plus",
+    "square-letter-a-icon": "square-letter-a",
+    "square-letter-b-icon": "square-letter-b",
+    "square-letter-c-icon": "square-letter-c",
+    "square-letter-d-icon": "square-letter-d",
+    "square-letter-e-icon": "square-letter-e",
+    "square-letter-f-icon": "square-letter-f",
+    "square-letter-g-icon": "square-letter-g",
+    "square-letter-h-icon": "square-letter-h",
+    "square-letter-i-icon": "square-letter-i",
+    "square-letter-j-icon": "square-letter-j",
+    "square-letter-k-icon": "square-letter-k",
+    "square-letter-l-icon": "square-letter-l",
+    "square-letter-m": "square-m",
+    "square-letter-m-icon": "square-m",
+    "square-letter-n-icon": "square-letter-n",
+    "square-letter-o-icon": "square-letter-o",
+    "square-letter-p": "square-parking",
+    "square-letter-p-icon": "square-parking",
+    "square-letter-p-off": "square-parking-off",
+    "square-letter-p-off-icon": "square-parking-off",
+    "square-letter-q-icon": "square-letter-q",
+    "square-letter-r-icon": "square-letter-r",
+    "square-letter-s-icon": "square-letter-s",
+    "square-letter-t-icon": "square-letter-t",
+    "square-letter-u-icon": "square-letter-u",
+    "square-letter-v-icon": "square-letter-v",
+    "square-letter-w-icon": "square-letter-w",
+    "square-letter-x-icon": "square-letter-x",
+    "square-letter-y-icon": "square-letter-y",
+    "square-letter-z-icon": "square-letter-z",
     "square-library-icon": "square-library",
+    "square-list-icon": "square-list",
     "square-menu-icon": "square-menu",
     "square-m-icon": "square-m",
     "square-minus-icon": "square-minus",
     "square-mouse-pointer-icon": "square-mouse-pointer",
     "square-off-icon": "square-off",
+    "square-padding-bottom-icon": "square-padding-bottom",
+    "square-padding-horizontal-icon": "square-padding-horizontal",
+    "square-padding-icon": "square-padding",
+    "square-padding-left-icon": "square-padding-left",
+    "square-padding-right-icon": "square-padding-right",
+    "square-padding-top-icon": "square-padding-top",
+    "square-padding-vertical-icon": "square-padding-vertical",
     "square-parking-icon": "square-parking",
     "square-parking-off-icon": "square-parking-off",
     "square-pause-icon": "square-pause",
@@ -5837,6 +6581,7 @@ var icon_manifest_default = {
     "square-pi-icon": "square-pi",
     "square-pilcrow-icon": "square-pilcrow",
     "square-play-icon": "square-play",
+    "square-plus-corner-icon": "square-plus-corner",
     "square-plus-icon": "square-plus",
     "square-power-icon": "square-power",
     "square-radical-icon": "square-radical",
@@ -5856,6 +6601,15 @@ var icon_manifest_default = {
     "square-stop-icon": "square-stop",
     "squares-unite-icon": "squares-unite",
     "square-terminal-icon": "square-terminal",
+    "square-text-align-bottom-center-icon": "square-text-align-bottom-center",
+    "square-text-align-bottom-left-icon": "square-text-align-bottom-left",
+    "square-text-align-bottom-right-icon": "square-text-align-bottom-right",
+    "square-text-align-middle-center-icon": "square-text-align-middle-center",
+    "square-text-align-middle-left-icon": "square-text-align-middle-left",
+    "square-text-align-middle-right-icon": "square-text-align-middle-right",
+    "square-text-align-top-center-icon": "square-text-align-top-center",
+    "square-text-align-top-left-icon": "square-text-align-top-left",
+    "square-text-align-top-right-icon": "square-text-align-top-right",
     "square-text-icon": "square-text",
     "square-user-icon": "square-user",
     "square-user-round-icon": "square-user-round",
@@ -5863,6 +6617,8 @@ var icon_manifest_default = {
     "squircle-dashed-icon": "squircle-dashed",
     "squircle-icon": "squircle",
     "squirrel-icon": "squirrel",
+    "stairs-arrow-down-left-icon": "stairs-arrow-down-left",
+    "stairs-arrow-up-right-icon": "stairs-arrow-up-right",
     "stamp-icon": "stamp",
     "star-check-icon": "star-check",
     "star-half-icon": "star-half",
@@ -5873,6 +6629,7 @@ var icon_manifest_default = {
     stars: "sparkles",
     "stars-icon": "sparkles",
     "star-x-icon": "star-x",
+    "steering-wheel-icon": "steering-wheel",
     "step-back-icon": "step-back",
     "step-forward-icon": "step-forward",
     "stethoscope-icon": "stethoscope",
@@ -5891,6 +6648,13 @@ var icon_manifest_default = {
     "stretch-horizontal-icon": "stretch-horizontal",
     "stretch-vertical-icon": "stretch-vertical",
     "strikethrough-icon": "strikethrough",
+    "stroke-line-cap-butt-icon": "stroke-line-cap-butt",
+    "stroke-line-cap-round-icon": "stroke-line-cap-round",
+    "stroke-line-cap-square-icon": "stroke-line-cap-square",
+    "stroke-line-join-bevel-icon": "stroke-line-join-bevel",
+    "stroke-line-join-miter-icon": "stroke-line-join-miter",
+    "stroke-line-join-round-icon": "stroke-line-join-round",
+    "stroke-width-icon": "stroke-width",
     "subscript-icon": "subscript",
     subtitles: "captions",
     "subtitles-icon": "captions",
@@ -5919,6 +6683,7 @@ var icon_manifest_default = {
     "table-of-contents-icon": "table-of-contents",
     "table-properties-icon": "table-properties",
     "table-rows-split-icon": "table-rows-split",
+    "table-tennis-icon": "table-tennis",
     "tablet-icon": "tablet",
     "tablets-icon": "tablets",
     "tablet-smartphone-icon": "tablet-smartphone",
@@ -5934,6 +6699,7 @@ var icon_manifest_default = {
     "tangent-icon": "tangent",
     "target-icon": "target",
     "telescope-icon": "telescope",
+    "tennis-ball-icon": "tennis-ball",
     "tent-icon": "tent",
     "tent-tree-icon": "tent-tree",
     "terminal-icon": "terminal",
@@ -5959,6 +6725,7 @@ var icon_manifest_default = {
     "text-cursor-input-icon": "text-cursor-input",
     "text-icon": "align-left",
     "text-initial-icon": "text-initial",
+    "text-pen-icon": "text-pen",
     "text-quote-icon": "text-quote",
     "text-search-icon": "text-search",
     "text-select": "square-dashed-text",
@@ -5989,6 +6756,7 @@ var icon_manifest_default = {
     "toggle-left-icon": "toggle-left",
     "toggle-right-icon": "toggle-right",
     "toilet-icon": "toilet",
+    "tombstone-icon": "tombstone",
     "toolbox-icon": "toolbox",
     "tool-case-icon": "tool-case",
     "toothbrush-icon": "toothbrush",
@@ -6006,12 +6774,14 @@ var icon_manifest_default = {
     train: "tram-front",
     "train-front-icon": "train-front",
     "train-front-tunnel-icon": "train-front-tunnel",
+    "train-high-speed-icon": "train-high-speed",
     "train-icon": "tram-front",
     "train-track-icon": "train-track",
     "tram-front-icon": "tram-front",
     "transgender-icon": "transgender",
     "trash-2-icon": "trash-2",
     "trash-icon": "trash-2",
+    "trash-leaf-icon": "trash-leaf",
     "trash-off-icon": "trash-off",
     "tree-deciduous-icon": "tree-deciduous",
     "tree-palm-icon": "tree-palm",
@@ -6022,6 +6792,8 @@ var icon_manifest_default = {
     "trending-up-icon": "trending-up",
     "triangle-alert-icon": "triangle-alert",
     "triangle-dashed-icon": "triangle-dashed",
+    "triangle-exclamation-point": "triangle-alert",
+    "triangle-exclamation-point-icon": "triangle-alert",
     "triangle-icon": "triangle",
     "triangle-right-icon": "triangle-right",
     "triangles-centerline-dashed-horizontal-icon": "triangles-centerline-dashed-horizontal",
@@ -6074,6 +6846,7 @@ var icon_manifest_default = {
     "user-cog-2": "user-round-cog",
     "user-cog-2-icon": "user-round-cog",
     "user-cog-icon": "user-cog",
+    "user-exclamation-point-icon": "user-exclamation-point",
     "user-group-icon": "user-group",
     "user-icon": "user",
     "user-key-icon": "user-key",
@@ -6087,7 +6860,9 @@ var icon_manifest_default = {
     "user-plus-icon": "user-plus",
     "user-round-arrow-left-icon": "user-round-arrow-left",
     "user-round-check-icon": "user-round-check",
+    "user-round-clock-icon": "user-round-clock",
     "user-round-cog-icon": "user-round-cog",
+    "user-round-exclamation-point-icon": "user-round-exclamation-point",
     "user-round-group-icon": "user-round-group",
     "user-round-icon": "user-round",
     "user-round-key-icon": "user-round-key",
@@ -6095,10 +6870,13 @@ var icon_manifest_default = {
     "user-round-pen-icon": "user-round-pen",
     "user-round-plus-icon": "user-round-plus",
     "user-round-search-icon": "user-round-search",
+    "user-round-shield-icon": "user-round-shield",
     "user-round-star-icon": "user-round-star",
+    "user-round-stethoscope-icon": "user-round-stethoscope",
     "user-round-x-icon": "user-round-x",
     "users-2": "users-round",
     "users-2-icon": "users-round",
+    "users-collaboration-icon": "users-collaboration",
     "user-search-icon": "user-search",
     "user-shield-icon": "user-shield",
     "users-icon": "users",
@@ -6106,6 +6884,7 @@ var icon_manifest_default = {
     "user-square-2": "square-user-round",
     "user-square-2-icon": "square-user-round",
     "user-square-icon": "square-user",
+    "users-round-collaboration-icon": "users-round-collaboration",
     "users-round-icon": "users-round",
     "user-star-icon": "user-star",
     "user-x2": "user-round-x",
@@ -6152,6 +6931,7 @@ var icon_manifest_default = {
     "wand-icon": "wand",
     "wand-sparkles-icon": "wand-sparkles",
     "warehouse-icon": "warehouse",
+    "warehouse-waves-icon": "warehouse-waves",
     "washing-machine-icon": "washing-machine",
     "watch-icon": "watch",
     "waves-arrow-down-icon": "waves-arrow-down",
@@ -8009,7 +8789,7 @@ function createPhase(controls, names) {
         const motionValue = element.getValue(key, element.readValue(key) ?? (Array.isArray(value) ? value[0] : value));
         const options = { ...transition2, ...transition2[key] ?? transition2.default ?? {} };
         const delay = offset + (options.delay ?? 0);
-        const animation = animate(motionValue, value, { ...options, delay: 0, repeat: options.repeat === Infinity ? 0 : options.repeat, autoplay: false, driver: (update) => ({ start: () => update(0), stop: () => {
+        const animation = animate(motionValue.get(), value, { ...options, onUpdate: (latest) => motionValue.set(latest), delay: 0, repeat: options.repeat === Infinity ? 0 : options.repeat, autoplay: false, driver: (update) => ({ start: () => update(0), stop: () => {
         }, now: () => 0 }) });
         const duration = animation.duration * ((options.repeat ?? 0) === Infinity ? 1 : 1 + (options.repeat ?? 0)) + (options.repeatDelay ?? 0) * (Number.isFinite(options.repeat) ? options.repeat : 0);
         tracks.push({ animation, delay, duration });
@@ -20278,8 +21058,8 @@ function IconSvg362({ size, color, strokeWidth, register }) {
   const controls = useAnimation362();
   useControlsDriver(register, controls);
   return /* @__PURE__ */ jsxs345(SvgRoot, { style: { color }, fill: "none", height: size, stroke: "currentColor", strokeLinecap: "round", strokeLinejoin: "round", strokeWidth, viewBox: "0 0 24 24", width: size, xmlns: "http://www.w3.org/2000/svg", children: [
-    /* @__PURE__ */ jsx363(motion358.path, { animate: controls, d: "M21.801 10A10 10 0 1 1 17 3.335", initial: "normal", variants: CIRCLE_VARIANTS4, style: { pathLength: 1 } }),
-    /* @__PURE__ */ jsx363(motion358.path, { animate: controls, d: "m9 11 3 3L22 4", initial: "normal", variants: CHECK_VARIANTS4, style: { pathLength: 1 } })
+    /* @__PURE__ */ jsx363(motion358.path, { animate: controls, d: "M21.801 10A10 10 0 1 1 17 3.335", initial: "normal", variants: CIRCLE_VARIANTS4 }),
+    /* @__PURE__ */ jsx363(motion358.path, { animate: controls, d: "m9 11 3 3L22 4", initial: "normal", variants: CHECK_VARIANTS4 })
   ] });
 }
 
@@ -65794,12 +66574,12 @@ function createIcon(name, svg, fallback) {
 }
 
 // src/icon-exports.ts
-import { AArrowDown as L_AArrowDown, AArrowUp as L_AArrowUp, ALargeSmall as L_ALargeSmall, Accessibility as L_Accessibility, Activity as L_Activity, Ad as L_Ad, AirVent as L_AirVent, Airplay as L_Airplay, AlarmClock as L_AlarmClock, AlarmClockCheck as L_AlarmClockCheck, AlarmClockMinus as L_AlarmClockMinus, AlarmClockOff as L_AlarmClockOff, AlarmClockPlus as L_AlarmClockPlus, AlarmSmoke as L_AlarmSmoke, AlignCenterHorizontal as L_AlignCenterHorizontal, AlignCenterVertical as L_AlignCenterVertical, AlignEndHorizontal as L_AlignEndHorizontal, AlignEndVertical as L_AlignEndVertical, AlignHorizontalDistributeCenter as L_AlignHorizontalDistributeCenter, AlignHorizontalDistributeEnd as L_AlignHorizontalDistributeEnd, AlignHorizontalDistributeStart as L_AlignHorizontalDistributeStart, AlignHorizontalJustifyCenter as L_AlignHorizontalJustifyCenter, AlignHorizontalJustifyEnd as L_AlignHorizontalJustifyEnd, AlignHorizontalJustifyStart as L_AlignHorizontalJustifyStart, AlignHorizontalSpaceAround as L_AlignHorizontalSpaceAround, AlignHorizontalSpaceBetween as L_AlignHorizontalSpaceBetween, AlignStartHorizontal as L_AlignStartHorizontal, AlignStartVertical as L_AlignStartVertical, AlignVerticalDistributeCenter as L_AlignVerticalDistributeCenter, AlignVerticalDistributeEnd as L_AlignVerticalDistributeEnd, AlignVerticalDistributeStart as L_AlignVerticalDistributeStart, AlignVerticalJustifyCenter as L_AlignVerticalJustifyCenter, AlignVerticalJustifyEnd as L_AlignVerticalJustifyEnd, AlignVerticalJustifyStart as L_AlignVerticalJustifyStart, AlignVerticalSpaceAround as L_AlignVerticalSpaceAround, AlignVerticalSpaceBetween as L_AlignVerticalSpaceBetween, Ambulance as L_Ambulance, Ampersand as L_Ampersand, Ampersands as L_Ampersands, Amphora as L_Amphora, Anchor as L_Anchor, Angle as L_Angle, Antenna as L_Antenna, Anvil as L_Anvil, Aperture as L_Aperture, AppWindow as L_AppWindow, AppWindowMac as L_AppWindowMac, Apple as L_Apple, Archive as L_Archive, ArchiveRestore as L_ArchiveRestore, ArchiveX as L_ArchiveX, Armchair as L_Armchair, ArmenianDram as L_ArmenianDram, ArrowBigDown as L_ArrowBigDown, ArrowBigDownDash as L_ArrowBigDownDash, ArrowBigLeft as L_ArrowBigLeft, ArrowBigLeftDash as L_ArrowBigLeftDash, ArrowBigRight as L_ArrowBigRight, ArrowBigRightDash as L_ArrowBigRightDash, ArrowBigUp as L_ArrowBigUp, ArrowBigUpDash as L_ArrowBigUpDash, ArrowDown as L_ArrowDown, ArrowDown01 as L_ArrowDown01, ArrowDown10 as L_ArrowDown10, ArrowDownAZ as L_ArrowDownAZ, ArrowDownFromLine as L_ArrowDownFromLine, ArrowDownLeft as L_ArrowDownLeft, ArrowDownNarrowWide as L_ArrowDownNarrowWide, ArrowDownRight as L_ArrowDownRight, ArrowDownToDot as L_ArrowDownToDot, ArrowDownToLine as L_ArrowDownToLine, ArrowDownUp as L_ArrowDownUp, ArrowDownWideNarrow as L_ArrowDownWideNarrow, ArrowDownZA as L_ArrowDownZA, ArrowLeft as L_ArrowLeft, ArrowLeftFromLine as L_ArrowLeftFromLine, ArrowLeftRight as L_ArrowLeftRight, ArrowLeftToLine as L_ArrowLeftToLine, ArrowRight as L_ArrowRight, ArrowRightFromLine as L_ArrowRightFromLine, ArrowRightLeft as L_ArrowRightLeft, ArrowRightToLine as L_ArrowRightToLine, ArrowUp as L_ArrowUp, ArrowUp01 as L_ArrowUp01, ArrowUp10 as L_ArrowUp10, ArrowUpAZ as L_ArrowUpAZ, ArrowUpDown as L_ArrowUpDown, ArrowUpFromDot as L_ArrowUpFromDot, ArrowUpFromLine as L_ArrowUpFromLine, ArrowUpLeft as L_ArrowUpLeft, ArrowUpNarrowWide as L_ArrowUpNarrowWide, ArrowUpRight as L_ArrowUpRight, ArrowUpToLine as L_ArrowUpToLine, ArrowUpWideNarrow as L_ArrowUpWideNarrow, ArrowUpZA as L_ArrowUpZA, ArrowsUpFromLine as L_ArrowsUpFromLine, Asterisk as L_Asterisk, Astroid as L_Astroid, AtSign as L_AtSign, Atom as L_Atom, AudioLines as L_AudioLines, AudioLinesOff as L_AudioLinesOff, AudioLinesX as L_AudioLinesX, AudioWaveform as L_AudioWaveform, Award as L_Award, Axe as L_Axe, Axis3d as L_Axis3d, Baby as L_Baby, Backpack as L_Backpack, Badge as L_Badge, BadgeAlert as L_BadgeAlert, BadgeCent as L_BadgeCent, BadgeCheck as L_BadgeCheck, BadgeDollarSign as L_BadgeDollarSign, BadgeEuro as L_BadgeEuro, BadgeIndianRupee as L_BadgeIndianRupee, BadgeInfo as L_BadgeInfo, BadgeJapaneseYen as L_BadgeJapaneseYen, BadgeMinus as L_BadgeMinus, BadgePercent as L_BadgePercent, BadgePlus as L_BadgePlus, BadgePoundSterling as L_BadgePoundSterling, BadgeQuestionMark as L_BadgeQuestionMark, BadgeRussianRuble as L_BadgeRussianRuble, BadgeSwissFranc as L_BadgeSwissFranc, BadgeTurkishLira as L_BadgeTurkishLira, BadgeX as L_BadgeX, BaggageClaim as L_BaggageClaim, Balloon as L_Balloon, Ban as L_Ban, Banana as L_Banana, Bandage as L_Bandage, BangladeshiTaka as L_BangladeshiTaka, Banknote as L_Banknote, BanknoteArrowDown as L_BanknoteArrowDown, BanknoteArrowUp as L_BanknoteArrowUp, BanknoteCheck as L_BanknoteCheck, BanknoteX as L_BanknoteX, Barcode as L_Barcode, Barrel as L_Barrel, Baseline as L_Baseline, Bath as L_Bath, Battery as L_Battery, BatteryCharging as L_BatteryCharging, BatteryFull as L_BatteryFull, BatteryLow as L_BatteryLow, BatteryMedium as L_BatteryMedium, BatteryPlus as L_BatteryPlus, BatteryWarning as L_BatteryWarning, Beaker as L_Beaker, Bean as L_Bean, BeanOff as L_BeanOff, Bed as L_Bed, BedDouble as L_BedDouble, BedSingle as L_BedSingle, Beef as L_Beef, BeefOff as L_BeefOff, Beer as L_Beer, BeerOff as L_BeerOff, Bell as L_Bell, BellCheck as L_BellCheck, BellDot as L_BellDot, BellElectric as L_BellElectric, BellMinus as L_BellMinus, BellOff as L_BellOff, BellPlus as L_BellPlus, BellRing as L_BellRing, BetweenHorizontalEnd as L_BetweenHorizontalEnd, BetweenHorizontalStart as L_BetweenHorizontalStart, BetweenVerticalEnd as L_BetweenVerticalEnd, BetweenVerticalStart as L_BetweenVerticalStart, BicepsFlexed as L_BicepsFlexed, Bike as L_Bike, Binary as L_Binary, Binoculars as L_Binoculars, Biohazard as L_Biohazard, Bird as L_Bird, Birdhouse as L_Birdhouse, Bitcoin as L_Bitcoin, Blend as L_Blend, Blender as L_Blender, Blinds as L_Blinds, Blocks as L_Blocks, Bluetooth as L_Bluetooth, BluetoothConnected as L_BluetoothConnected, BluetoothOff as L_BluetoothOff, BluetoothSearching as L_BluetoothSearching, Bold as L_Bold, Bolt as L_Bolt, Bomb as L_Bomb, Bone as L_Bone, BoneFracture as L_BoneFracture, Book as L_Book, BookA as L_BookA, BookAlert as L_BookAlert, BookAudio as L_BookAudio, BookBookmark as L_BookBookmark, BookCheck as L_BookCheck, BookCopy as L_BookCopy, BookDashed as L_BookDashed, BookDown as L_BookDown, BookHeadphones as L_BookHeadphones, BookHeart as L_BookHeart, BookImage as L_BookImage, BookKey as L_BookKey, BookLock as L_BookLock, BookMinus as L_BookMinus, BookOpen as L_BookOpen, BookOpenCheck as L_BookOpenCheck, BookOpenText as L_BookOpenText, BookPlus as L_BookPlus, BookSearch as L_BookSearch, BookText as L_BookText, BookType as L_BookType, BookUp as L_BookUp, BookUp2 as L_BookUp2, BookUser as L_BookUser, BookX as L_BookX, Bookmark as L_Bookmark, BookmarkCheck as L_BookmarkCheck, BookmarkMinus as L_BookmarkMinus, BookmarkOff as L_BookmarkOff, BookmarkPlus as L_BookmarkPlus, BookmarkX as L_BookmarkX, BoomBox as L_BoomBox, Bot as L_Bot, BotMessageSquare as L_BotMessageSquare, BotOff as L_BotOff, BottleWine as L_BottleWine, BowArrow as L_BowArrow, Box as L_Box, Boxes as L_Boxes, Braces as L_Braces, Brackets as L_Brackets, Brain as L_Brain, BrainCircuit as L_BrainCircuit, BrainCog as L_BrainCog, BrickWall as L_BrickWall, BrickWallFire as L_BrickWallFire, BrickWallShield as L_BrickWallShield, Bridge as L_Bridge, Briefcase as L_Briefcase, BriefcaseBusiness as L_BriefcaseBusiness, BriefcaseConveyorBelt as L_BriefcaseConveyorBelt, BriefcaseMedical as L_BriefcaseMedical, BriefcasePlus as L_BriefcasePlus, BringToFront as L_BringToFront, Broccoli as L_Broccoli, Broom as L_Broom, BroomSparkles as L_BroomSparkles, Brush as L_Brush, BrushCleaning as L_BrushCleaning, Bubbles as L_Bubbles, Bug as L_Bug, BugOff as L_BugOff, BugPlay as L_BugPlay, Building as L_Building, BuildingComplex as L_BuildingComplex, BuildingComplexPlus as L_BuildingComplexPlus, Bus as L_Bus, BusFront as L_BusFront, Cable as L_Cable, CableCar as L_CableCar, Cake as L_Cake, CakeSlice as L_CakeSlice, Calculator as L_Calculator, Calendar as L_Calendar, Calendar1 as L_Calendar1, CalendarArrowDown as L_CalendarArrowDown, CalendarArrowUp as L_CalendarArrowUp, CalendarCheck as L_CalendarCheck, CalendarCheck2 as L_CalendarCheck2, CalendarChevronsRight as L_CalendarChevronsRight, CalendarClock as L_CalendarClock, CalendarCog as L_CalendarCog, CalendarDays as L_CalendarDays, CalendarFold as L_CalendarFold, CalendarHeart as L_CalendarHeart, CalendarMinus as L_CalendarMinus, CalendarMinus2 as L_CalendarMinus2, CalendarOff as L_CalendarOff, CalendarPlus as L_CalendarPlus, CalendarPlus2 as L_CalendarPlus2, CalendarRange as L_CalendarRange, CalendarSearch as L_CalendarSearch, CalendarSync as L_CalendarSync, CalendarX as L_CalendarX, CalendarX2 as L_CalendarX2, Calendars as L_Calendars, Camera as L_Camera, CameraOff as L_CameraOff, Can as L_Can, CanSoda as L_CanSoda, Candy as L_Candy, CandyCane as L_CandyCane, CandyOff as L_CandyOff, Cannabis as L_Cannabis, CannabisOff as L_CannabisOff, Captions as L_Captions, CaptionsOff as L_CaptionsOff, Car as L_Car, CarBattery as L_CarBattery, CarFront as L_CarFront, CarTaxiFront as L_CarTaxiFront, Caravan as L_Caravan, CardSim as L_CardSim, Carrot as L_Carrot, Carton as L_Carton, CartonOff as L_CartonOff, CaseLower as L_CaseLower, CaseSensitive as L_CaseSensitive, CaseUpper as L_CaseUpper, CassetteTape as L_CassetteTape, Cast as L_Cast, Castle as L_Castle, Cat as L_Cat, Cctv as L_Cctv, CctvOff as L_CctvOff, ChartArea as L_ChartArea, ChartBar as L_ChartBar, ChartBarBig as L_ChartBarBig, ChartBarDecreasing as L_ChartBarDecreasing, ChartBarIncreasing as L_ChartBarIncreasing, ChartBarStacked as L_ChartBarStacked, ChartCandlestick as L_ChartCandlestick, ChartColumn as L_ChartColumn, ChartColumnBig as L_ChartColumnBig, ChartColumnDecreasing as L_ChartColumnDecreasing, ChartColumnIncreasing as L_ChartColumnIncreasing, ChartColumnStacked as L_ChartColumnStacked, ChartGantt as L_ChartGantt, ChartLine as L_ChartLine, ChartNetwork as L_ChartNetwork, ChartNoAxesColumn as L_ChartNoAxesColumn, ChartNoAxesColumnDecreasing as L_ChartNoAxesColumnDecreasing, ChartNoAxesColumnIncreasing as L_ChartNoAxesColumnIncreasing, ChartNoAxesCombined as L_ChartNoAxesCombined, ChartNoAxesGantt as L_ChartNoAxesGantt, ChartPie as L_ChartPie, ChartScatter as L_ChartScatter, ChartSpline as L_ChartSpline, Check as L_Check, CheckCheck as L_CheckCheck, CheckLine as L_CheckLine, ChefHat as L_ChefHat, Cherry as L_Cherry, ChessBishop as L_ChessBishop, ChessKing as L_ChessKing, ChessKnight as L_ChessKnight, ChessPawn as L_ChessPawn, ChessQueen as L_ChessQueen, ChessRook as L_ChessRook, ChevronDown as L_ChevronDown, ChevronFirst as L_ChevronFirst, ChevronLast as L_ChevronLast, ChevronLeft as L_ChevronLeft, ChevronRight as L_ChevronRight, ChevronUp as L_ChevronUp, ChevronsDown as L_ChevronsDown, ChevronsDownUp as L_ChevronsDownUp, ChevronsLeft as L_ChevronsLeft, ChevronsLeftRight as L_ChevronsLeftRight, ChevronsLeftRightEllipsis as L_ChevronsLeftRightEllipsis, ChevronsRight as L_ChevronsRight, ChevronsRightLeft as L_ChevronsRightLeft, ChevronsUp as L_ChevronsUp, ChevronsUpDown as L_ChevronsUpDown, Church as L_Church, Cigarette as L_Cigarette, CigaretteOff as L_CigaretteOff, Circle as L_Circle, CircleAlert as L_CircleAlert, CircleArrowDown as L_CircleArrowDown, CircleArrowLeft as L_CircleArrowLeft, CircleArrowOutDownLeft as L_CircleArrowOutDownLeft, CircleArrowOutDownRight as L_CircleArrowOutDownRight, CircleArrowOutUpLeft as L_CircleArrowOutUpLeft, CircleArrowOutUpRight as L_CircleArrowOutUpRight, CircleArrowRight as L_CircleArrowRight, CircleArrowUp as L_CircleArrowUp, CircleCheck as L_CircleCheck, CircleCheckBig as L_CircleCheckBig, CircleChevronDown as L_CircleChevronDown, CircleChevronLeft as L_CircleChevronLeft, CircleChevronRight as L_CircleChevronRight, CircleChevronUp as L_CircleChevronUp, CircleDashed as L_CircleDashed, CircleDashedCheck as L_CircleDashedCheck, CircleDivide as L_CircleDivide, CircleDollarSign as L_CircleDollarSign, CircleDot as L_CircleDot, CircleDotDashed as L_CircleDotDashed, CircleEllipsis as L_CircleEllipsis, CircleEqual as L_CircleEqual, CircleEuro as L_CircleEuro, CircleFadingArrowUp as L_CircleFadingArrowUp, CircleFadingPlus as L_CircleFadingPlus, CircleGauge as L_CircleGauge, CircleMinus as L_CircleMinus, CircleOff as L_CircleOff, CircleParking as L_CircleParking, CircleParkingOff as L_CircleParkingOff, CirclePause as L_CirclePause, CirclePercent as L_CirclePercent, CirclePile as L_CirclePile, CirclePlay as L_CirclePlay, CirclePlus as L_CirclePlus, CirclePoundSterling as L_CirclePoundSterling, CirclePower as L_CirclePower, CircleQuestionMark as L_CircleQuestionMark, CircleSlash as L_CircleSlash, CircleSlash2 as L_CircleSlash2, CircleSmall as L_CircleSmall, CircleStar as L_CircleStar, CircleStop as L_CircleStop, CircleUser as L_CircleUser, CircleUserRound as L_CircleUserRound, CircleX as L_CircleX, CircuitBoard as L_CircuitBoard, Citrus as L_Citrus, Clapperboard as L_Clapperboard, ClefAlto as L_ClefAlto, ClefBass as L_ClefBass, ClefTreble as L_ClefTreble, Clipboard as L_Clipboard, ClipboardCheck as L_ClipboardCheck, ClipboardClock as L_ClipboardClock, ClipboardCopy as L_ClipboardCopy, ClipboardList as L_ClipboardList, ClipboardMinus as L_ClipboardMinus, ClipboardPaste as L_ClipboardPaste, ClipboardPen as L_ClipboardPen, ClipboardPenLine as L_ClipboardPenLine, ClipboardPlus as L_ClipboardPlus, ClipboardType as L_ClipboardType, ClipboardX as L_ClipboardX, Clock as L_Clock, Clock1 as L_Clock1, Clock10 as L_Clock10, Clock11 as L_Clock11, Clock12 as L_Clock12, Clock2 as L_Clock2, Clock3 as L_Clock3, Clock4 as L_Clock4, Clock5 as L_Clock5, Clock6 as L_Clock6, Clock7 as L_Clock7, Clock8 as L_Clock8, Clock9 as L_Clock9, ClockAlert as L_ClockAlert, ClockArrowDown as L_ClockArrowDown, ClockArrowLeft as L_ClockArrowLeft, ClockArrowRight as L_ClockArrowRight, ClockArrowUp as L_ClockArrowUp, ClockCheck as L_ClockCheck, ClockFading as L_ClockFading, ClockPlus as L_ClockPlus, ClosedCaption as L_ClosedCaption, Cloud as L_Cloud, CloudAlert as L_CloudAlert, CloudBackup as L_CloudBackup, CloudCheck as L_CloudCheck, CloudCog as L_CloudCog, CloudDownload as L_CloudDownload, CloudDrizzle as L_CloudDrizzle, CloudFog as L_CloudFog, CloudHail as L_CloudHail, CloudLightning as L_CloudLightning, CloudMoon as L_CloudMoon, CloudMoonRain as L_CloudMoonRain, CloudOff as L_CloudOff, CloudRain as L_CloudRain, CloudRainWind as L_CloudRainWind, CloudSnow as L_CloudSnow, CloudSun as L_CloudSun, CloudSunRain as L_CloudSunRain, CloudSync as L_CloudSync, CloudUpload as L_CloudUpload, Cloudy as L_Cloudy, Clover as L_Clover, Club as L_Club, Code as L_Code, CodeXml as L_CodeXml, Coffee as L_Coffee, Cog as L_Cog, Coins as L_Coins, Columns2 as L_Columns2, Columns3 as L_Columns3, Columns3Cog as L_Columns3Cog, Columns4 as L_Columns4, Combine as L_Combine, Command as L_Command, Compass as L_Compass, Component as L_Component, Computer as L_Computer, ConciergeBell as L_ConciergeBell, Cone as L_Cone, Construction as L_Construction, Contact as L_Contact, ContactRound as L_ContactRound, Container as L_Container, Contrast as L_Contrast, Cookie as L_Cookie, CookingPot as L_CookingPot, Copy as L_Copy, CopyCheck as L_CopyCheck, CopyMinus as L_CopyMinus, CopyPlus as L_CopyPlus, CopySlash as L_CopySlash, CopyX as L_CopyX, Copyleft as L_Copyleft, Copyright as L_Copyright, CornerDownLeft as L_CornerDownLeft, CornerDownRight as L_CornerDownRight, CornerLeftDown as L_CornerLeftDown, CornerLeftUp as L_CornerLeftUp, CornerRightDown as L_CornerRightDown, CornerRightUp as L_CornerRightUp, CornerUpLeft as L_CornerUpLeft, CornerUpRight as L_CornerUpRight, Cpu as L_Cpu, CreativeCommons as L_CreativeCommons, CreditCard as L_CreditCard, CreditCardCheck as L_CreditCardCheck, CreditCardMinus as L_CreditCardMinus, CreditCardPlus as L_CreditCardPlus, CreditCardReader as L_CreditCardReader, CreditCardX as L_CreditCardX, Croissant as L_Croissant, Crop as L_Crop, Cross as L_Cross, Crosshair as L_Crosshair, Crown as L_Crown, Cuboid as L_Cuboid, CupSoda as L_CupSoda, Cupcake as L_Cupcake, Currency as L_Currency, Cylinder as L_Cylinder, Dam as L_Dam, Database as L_Database, DatabaseArrowDown as L_DatabaseArrowDown, DatabaseArrowUp as L_DatabaseArrowUp, DatabaseBackup as L_DatabaseBackup, DatabaseCheck as L_DatabaseCheck, DatabaseMinus as L_DatabaseMinus, DatabasePlus as L_DatabasePlus, DatabaseSearch as L_DatabaseSearch, DatabaseX as L_DatabaseX, DatabaseZap as L_DatabaseZap, DecimalsArrowLeft as L_DecimalsArrowLeft, DecimalsArrowRight as L_DecimalsArrowRight, Delete as L_Delete, Dessert as L_Dessert, Diameter as L_Diameter, Diamond as L_Diamond, DiamondMinus as L_DiamondMinus, DiamondPercent as L_DiamondPercent, DiamondPlus as L_DiamondPlus, Dice1 as L_Dice1, Dice2 as L_Dice2, Dice3 as L_Dice3, Dice4 as L_Dice4, Dice5 as L_Dice5, Dice6 as L_Dice6, Dices as L_Dices, Diff as L_Diff, Disc as L_Disc, Disc2 as L_Disc2, Disc3 as L_Disc3, DiscAlbum as L_DiscAlbum, Divide as L_Divide, Dna as L_Dna, DnaOff as L_DnaOff, Dock as L_Dock, Dog as L_Dog, DollarSign as L_DollarSign, Dome as L_Dome, Donut as L_Donut, DoorClosed as L_DoorClosed, DoorClosedCog as L_DoorClosedCog, DoorClosedLocked as L_DoorClosedLocked, DoorClosedPackage as L_DoorClosedPackage, DoorOpen as L_DoorOpen, DoorStairwell as L_DoorStairwell, Dot as L_Dot, Download as L_Download, DraftingCompass as L_DraftingCompass, Drama as L_Drama, Drill as L_Drill, Drone as L_Drone, Droplet as L_Droplet, DropletOff as L_DropletOff, Droplets as L_Droplets, Drum as L_Drum, Drumstick as L_Drumstick, Dumbbell as L_Dumbbell, Ear as L_Ear, EarOff as L_EarOff, Earth as L_Earth, EarthLock as L_EarthLock, Eclipse as L_Eclipse, Egg as L_Egg, EggFried as L_EggFried, EggOff as L_EggOff, Eject as L_Eject, Ellipse as L_Ellipse, Ellipsis as L_Ellipsis, EllipsisVertical as L_EllipsisVertical, Engine as L_Engine, Equal as L_Equal, EqualApproximately as L_EqualApproximately, EqualApproximatelyNot as L_EqualApproximatelyNot, EqualNot as L_EqualNot, Eraser as L_Eraser, EthernetPort as L_EthernetPort, Euro as L_Euro, EvCharger as L_EvCharger, Expand as L_Expand, ExternalLink as L_ExternalLink, Eye as L_Eye, EyeClosed as L_EyeClosed, EyeDashed as L_EyeDashed, EyeOff as L_EyeOff, FaceAngry as L_FaceAngry, FaceExpressionless as L_FaceExpressionless, FaceGrinning as L_FaceGrinning, FaceNeutral as L_FaceNeutral, FaceSlightlyFrowning as L_FaceSlightlyFrowning, FaceSlightlySmiling as L_FaceSlightlySmiling, FaceSlightlySmilingPlus as L_FaceSlightlySmilingPlus, Factory as L_Factory, Fan as L_Fan, FastForward as L_FastForward, Faucet as L_Faucet, Feather as L_Feather, Fence as L_Fence, FerrisWheel as L_FerrisWheel, File as L_File, FileArchive as L_FileArchive, FileAxis3d as L_FileAxis3d, FileBadge as L_FileBadge, FileBox as L_FileBox, FileBraces as L_FileBraces, FileBracesCorner as L_FileBracesCorner, FileChartColumn as L_FileChartColumn, FileChartColumnIncreasing as L_FileChartColumnIncreasing, FileChartLine as L_FileChartLine, FileChartPie as L_FileChartPie, FileCheck as L_FileCheck, FileCheckCorner as L_FileCheckCorner, FileClock as L_FileClock, FileCode as L_FileCode, FileCodeCorner as L_FileCodeCorner, FileCog as L_FileCog, FileDiff as L_FileDiff, FileDigit as L_FileDigit, FileDown as L_FileDown, FileExclamationPoint as L_FileExclamationPoint, FileHeadphone as L_FileHeadphone, FileHeart as L_FileHeart, FileImage as L_FileImage, FileInput as L_FileInput, FileKey as L_FileKey, FileLock as L_FileLock, FileMinus as L_FileMinus, FileMinusCorner as L_FileMinusCorner, FileMusic as L_FileMusic, FileOutput as L_FileOutput, FilePen as L_FilePen, FilePenLine as L_FilePenLine, FilePlay as L_FilePlay, FilePlus as L_FilePlus, FilePlusCorner as L_FilePlusCorner, FileQuestionMark as L_FileQuestionMark, FileScan as L_FileScan, FileSearch as L_FileSearch, FileSearchCorner as L_FileSearchCorner, FileSignal as L_FileSignal, FileSliders as L_FileSliders, FileSpreadsheet as L_FileSpreadsheet, FileStack as L_FileStack, FileSymlink as L_FileSymlink, FileTerminal as L_FileTerminal, FileText as L_FileText, FileType as L_FileType, FileTypeCorner as L_FileTypeCorner, FileUp as L_FileUp, FileUser as L_FileUser, FileVideoCamera as L_FileVideoCamera, FileVolume as L_FileVolume, FileX as L_FileX, FileXCorner as L_FileXCorner, Files as L_Files, Film as L_Film, FingerprintPattern as L_FingerprintPattern, FireExtinguisher as L_FireExtinguisher, Fish as L_Fish, FishOff as L_FishOff, FishSymbol as L_FishSymbol, FishingHook as L_FishingHook, FishingRod as L_FishingRod, Flag as L_Flag, FlagOff as L_FlagOff, FlagTriangleLeft as L_FlagTriangleLeft, FlagTriangleRight as L_FlagTriangleRight, Flame as L_Flame, FlameKindling as L_FlameKindling, Flashlight as L_Flashlight, FlashlightOff as L_FlashlightOff, FlaskConical as L_FlaskConical, FlaskConicalOff as L_FlaskConicalOff, FlaskRound as L_FlaskRound, Flower as L_Flower, Flower2 as L_Flower2, Focus as L_Focus, FoldHorizontal as L_FoldHorizontal, FoldVertical as L_FoldVertical, Folder as L_Folder, FolderArchive as L_FolderArchive, FolderBookmark as L_FolderBookmark, FolderCheck as L_FolderCheck, FolderClock as L_FolderClock, FolderClosed as L_FolderClosed, FolderCode as L_FolderCode, FolderCog as L_FolderCog, FolderDot as L_FolderDot, FolderDown as L_FolderDown, FolderGit as L_FolderGit, FolderGit2 as L_FolderGit2, FolderHeart as L_FolderHeart, FolderInput as L_FolderInput, FolderKanban as L_FolderKanban, FolderKey as L_FolderKey, FolderLock as L_FolderLock, FolderMinus as L_FolderMinus, FolderOpen as L_FolderOpen, FolderOpenDot as L_FolderOpenDot, FolderOutput as L_FolderOutput, FolderPen as L_FolderPen, FolderPlus as L_FolderPlus, FolderRoot as L_FolderRoot, FolderSearch as L_FolderSearch, FolderSearch2 as L_FolderSearch2, FolderSymlink as L_FolderSymlink, FolderSync as L_FolderSync, FolderTree as L_FolderTree, FolderUp as L_FolderUp, FolderX as L_FolderX, Folders as L_Folders, Footprints as L_Footprints, Forklift as L_Forklift, Form as L_Form, Forward as L_Forward, Frame as L_Frame, Fuel as L_Fuel, Fullscreen as L_Fullscreen, Funnel as L_Funnel, FunnelPlus as L_FunnelPlus, FunnelX as L_FunnelX, Galaxy as L_Galaxy, GalleryHorizontal as L_GalleryHorizontal, GalleryHorizontalEnd as L_GalleryHorizontalEnd, GalleryThumbnails as L_GalleryThumbnails, GalleryVertical as L_GalleryVertical, GalleryVerticalEnd as L_GalleryVerticalEnd, Gamepad as L_Gamepad, Gamepad2 as L_Gamepad2, GamepadDirectional as L_GamepadDirectional, GapHorizontal as L_GapHorizontal, GapVertical as L_GapVertical, Gauge as L_Gauge, Gavel as L_Gavel, Gem as L_Gem, GeorgianLari as L_GeorgianLari, Germ as L_Germ, GermOff as L_GermOff, Ghost as L_Ghost, Gift as L_Gift, GitBranch as L_GitBranch, GitBranchMinus as L_GitBranchMinus, GitBranchPlus as L_GitBranchPlus, GitCommitHorizontal as L_GitCommitHorizontal, GitCommitVertical as L_GitCommitVertical, GitCompare as L_GitCompare, GitCompareArrows as L_GitCompareArrows, GitFork as L_GitFork, GitGraph as L_GitGraph, GitMerge as L_GitMerge, GitMergeConflict as L_GitMergeConflict, GitPullRequest as L_GitPullRequest, GitPullRequestArrow as L_GitPullRequestArrow, GitPullRequestClosed as L_GitPullRequestClosed, GitPullRequestCreate as L_GitPullRequestCreate, GitPullRequestCreateArrow as L_GitPullRequestCreateArrow, GitPullRequestDraft as L_GitPullRequestDraft, GlassWater as L_GlassWater, Glasses as L_Glasses, Globe as L_Globe, GlobeCheck as L_GlobeCheck, GlobeCode as L_GlobeCode, GlobeLock as L_GlobeLock, GlobeOff as L_GlobeOff, GlobeX as L_GlobeX, Goal as L_Goal, Gpu as L_Gpu, GraduationCap as L_GraduationCap, Grape as L_Grape, Grid2x2 as L_Grid2x2, Grid2x2Check as L_Grid2x2Check, Grid2x2Plus as L_Grid2x2Plus, Grid2x2X as L_Grid2x2X, Grid3x2 as L_Grid3x2, Grid3x3 as L_Grid3x3, Grip as L_Grip, GripHorizontal as L_GripHorizontal, GripVertical as L_GripVertical, Groceries as L_Groceries, Group as L_Group, Guitar as L_Guitar, Ham as L_Ham, Hamburger as L_Hamburger, Hammer as L_Hammer, Hand as L_Hand, HandCoins as L_HandCoins, HandFist as L_HandFist, HandGrab as L_HandGrab, HandHeart as L_HandHeart, HandHelping as L_HandHelping, HandMetal as L_HandMetal, HandPlatter as L_HandPlatter, Handbag as L_Handbag, HandleBottomRight as L_HandleBottomRight, Handshake as L_Handshake, HardDrive as L_HardDrive, HardDriveDownload as L_HardDriveDownload, HardDriveUpload as L_HardDriveUpload, HardHat as L_HardHat, Hash as L_Hash, HatGlasses as L_HatGlasses, Haze as L_Haze, Hd as L_Hd, HdmiPort as L_HdmiPort, Heading as L_Heading, Heading1 as L_Heading1, Heading2 as L_Heading2, Heading3 as L_Heading3, Heading4 as L_Heading4, Heading5 as L_Heading5, Heading6 as L_Heading6, HeadphoneOff as L_HeadphoneOff, Headphones as L_Headphones, Headset as L_Headset, Heart as L_Heart, HeartCrack as L_HeartCrack, HeartHandshake as L_HeartHandshake, HeartMinus as L_HeartMinus, HeartOff as L_HeartOff, HeartPlus as L_HeartPlus, HeartPulse as L_HeartPulse, HeartX as L_HeartX, Heater as L_Heater, Helicopter as L_Helicopter, Hexagon as L_Hexagon, Highlighter as L_Highlighter, HikingStick as L_HikingStick, Hop as L_Hop, HopOff as L_HopOff, Hospital as L_Hospital, Hotel as L_Hotel, Hourglass as L_Hourglass, HourglassCog as L_HourglassCog, House as L_House, HouseCog as L_HouseCog, HouseHeart as L_HouseHeart, HousePlug as L_HousePlug, HousePlus as L_HousePlus, HouseWifi as L_HouseWifi, Houses as L_Houses, IceCreamBowl as L_IceCreamBowl, IceCreamCone as L_IceCreamCone, IdCard as L_IdCard, IdCardLanyard as L_IdCardLanyard, Image as L_Image, ImageDown as L_ImageDown, ImageMinus as L_ImageMinus, ImageOff as L_ImageOff, ImagePlay as L_ImagePlay, ImagePlus as L_ImagePlus, ImageUp as L_ImageUp, ImageUpscale as L_ImageUpscale, Images as L_Images, Import as L_Import, Inbox as L_Inbox, IndianRupee as L_IndianRupee, Infinity as L_Infinity, Info as L_Info, InspectionPanel as L_InspectionPanel, Italic as L_Italic, IterationCcw as L_IterationCcw, IterationCw as L_IterationCw, IvBag as L_IvBag, JapaneseYen as L_JapaneseYen, Joystick as L_Joystick, Kanban as L_Kanban, Kayak as L_Kayak, KazakhTenge as L_KazakhTenge, Key as L_Key, KeyRound as L_KeyRound, KeySquare as L_KeySquare, Keyboard as L_Keyboard, KeyboardMusic as L_KeyboardMusic, KeyboardOff as L_KeyboardOff, Lambda as L_Lambda, Lamp as L_Lamp, LampCeiling as L_LampCeiling, LampDesk as L_LampDesk, LampFloor as L_LampFloor, LampWallDown as L_LampWallDown, LampWallUp as L_LampWallUp, LandPlot as L_LandPlot, Landmark as L_Landmark, Languages as L_Languages, Laptop as L_Laptop, LaptopMinimal as L_LaptopMinimal, LaptopMinimalCheck as L_LaptopMinimalCheck, Lasso as L_Lasso, LassoSelect as L_LassoSelect, LayerArrowDown as L_LayerArrowDown, LayerArrowUp as L_LayerArrowUp, Layers as L_Layers, Layers2 as L_Layers2, LayersArrowDown as L_LayersArrowDown, LayersArrowUp as L_LayersArrowUp, LayersMinus as L_LayersMinus, LayersPlus as L_LayersPlus, LayoutArrowDown as L_LayoutArrowDown, LayoutArrowRight as L_LayoutArrowRight, LayoutDashboard as L_LayoutDashboard, LayoutFreeform as L_LayoutFreeform, LayoutGrid as L_LayoutGrid, LayoutGridCircles as L_LayoutGridCircles, LayoutList as L_LayoutList, LayoutPanelLeft as L_LayoutPanelLeft, LayoutPanelTop as L_LayoutPanelTop, LayoutTemplate as L_LayoutTemplate, Leaf as L_Leaf, LeafyGreen as L_LeafyGreen, Lectern as L_Lectern, Lens as L_Lens, LensConcave as L_LensConcave, LensConvex as L_LensConvex, Letters as L_Letters, Library as L_Library, LibraryBig as L_LibraryBig, LifeBuoy as L_LifeBuoy, Ligature as L_Ligature, Lightbulb as L_Lightbulb, LightbulbOff as L_LightbulbOff, Lighthouse as L_Lighthouse, LineDotBottomVertical as L_LineDotBottomVertical, LineDotLeftHorizontal as L_LineDotLeftHorizontal, LineDotRightHorizontal as L_LineDotRightHorizontal, LineDotTopVertical as L_LineDotTopVertical, LineSquiggle as L_LineSquiggle, LineStyle as L_LineStyle, Link as L_Link, Link2 as L_Link2, Link2Off as L_Link2Off, List as L_List, ListCheck as L_ListCheck, ListChecks as L_ListChecks, ListChevronsDownUp as L_ListChevronsDownUp, ListChevronsUpDown as L_ListChevronsUpDown, ListClock as L_ListClock, ListCollapse as L_ListCollapse, ListEnd as L_ListEnd, ListFilter as L_ListFilter, ListFilterPlus as L_ListFilterPlus, ListIndentDecrease as L_ListIndentDecrease, ListIndentIncrease as L_ListIndentIncrease, ListMinus as L_ListMinus, ListMusic as L_ListMusic, ListOrdered as L_ListOrdered, ListPlus as L_ListPlus, ListRestart as L_ListRestart, ListSortAscending as L_ListSortAscending, ListSortDescending as L_ListSortDescending, ListStart as L_ListStart, ListTodo as L_ListTodo, ListTree as L_ListTree, ListVideo as L_ListVideo, ListX as L_ListX, Loader as L_Loader, LoaderCircle as L_LoaderCircle, LoaderPinwheel as L_LoaderPinwheel, Locate as L_Locate, LocateFixed as L_LocateFixed, LocateOff as L_LocateOff, Lock as L_Lock, LockKeyhole as L_LockKeyhole, LockKeyholeOpen as L_LockKeyholeOpen, LockOpen as L_LockOpen, LogIn as L_LogIn, LogOut as L_LogOut, Logs as L_Logs, Lollipop as L_Lollipop, Luggage as L_Luggage, Magnet as L_Magnet, Mail as L_Mail, MailBadge as L_MailBadge, MailCheck as L_MailCheck, MailClock as L_MailClock, MailDot as L_MailDot, MailMinus as L_MailMinus, MailOpen as L_MailOpen, MailPen as L_MailPen, MailPlus as L_MailPlus, MailQuestionMark as L_MailQuestionMark, MailSearch as L_MailSearch, MailWarning as L_MailWarning, MailX as L_MailX, Mailbox as L_Mailbox, Mails as L_Mails, Map as L_Map, MapMinus as L_MapMinus, MapPin as L_MapPin, MapPinCheck as L_MapPinCheck, MapPinCheckInside as L_MapPinCheckInside, MapPinHouse as L_MapPinHouse, MapPinMinus as L_MapPinMinus, MapPinMinusInside as L_MapPinMinusInside, MapPinOff as L_MapPinOff, MapPinPen as L_MapPinPen, MapPinPlus as L_MapPinPlus, MapPinPlusInside as L_MapPinPlusInside, MapPinSearch as L_MapPinSearch, MapPinX as L_MapPinX, MapPinXInside as L_MapPinXInside, MapPinned as L_MapPinned, MapPlus as L_MapPlus, Mars as L_Mars, MarsStroke as L_MarsStroke, Martini as L_Martini, Maximize as L_Maximize, Maximize2 as L_Maximize2, Medal as L_Medal, Megaphone as L_Megaphone, MegaphoneOff as L_MegaphoneOff, MemoryStick as L_MemoryStick, Menu as L_Menu, Merge as L_Merge, MessageCircle as L_MessageCircle, MessageCircleCheck as L_MessageCircleCheck, MessageCircleCode as L_MessageCircleCode, MessageCircleDashed as L_MessageCircleDashed, MessageCircleDashedCheck as L_MessageCircleDashedCheck, MessageCircleHeart as L_MessageCircleHeart, MessageCircleMore as L_MessageCircleMore, MessageCircleOff as L_MessageCircleOff, MessageCirclePlus as L_MessageCirclePlus, MessageCircleQuestionMark as L_MessageCircleQuestionMark, MessageCircleReply as L_MessageCircleReply, MessageCircleWarning as L_MessageCircleWarning, MessageCircleX as L_MessageCircleX, MessageSquare as L_MessageSquare, MessageSquareCheck as L_MessageSquareCheck, MessageSquareCode as L_MessageSquareCode, MessageSquareDashed as L_MessageSquareDashed, MessageSquareDiff as L_MessageSquareDiff, MessageSquareDot as L_MessageSquareDot, MessageSquareHeart as L_MessageSquareHeart, MessageSquareLock as L_MessageSquareLock, MessageSquareMore as L_MessageSquareMore, MessageSquareOff as L_MessageSquareOff, MessageSquarePlus as L_MessageSquarePlus, MessageSquareQuote as L_MessageSquareQuote, MessageSquareReply as L_MessageSquareReply, MessageSquareShare as L_MessageSquareShare, MessageSquareText as L_MessageSquareText, MessageSquareWarning as L_MessageSquareWarning, MessageSquareX as L_MessageSquareX, MessagesCircle as L_MessagesCircle, MessagesSquare as L_MessagesSquare, Metronome as L_Metronome, Mic as L_Mic, MicAudioLines as L_MicAudioLines, MicOff as L_MicOff, MicSignal as L_MicSignal, MicVocal as L_MicVocal, Microchip as L_Microchip, Microscope as L_Microscope, Microwave as L_Microwave, MidiPort as L_MidiPort, Milestone as L_Milestone, Milk as L_Milk, MilkOff as L_MilkOff, Minimize as L_Minimize, Minimize2 as L_Minimize2, Minus as L_Minus, MirrorRectangular as L_MirrorRectangular, MirrorRound as L_MirrorRound, Monitor as L_Monitor, MonitorCheck as L_MonitorCheck, MonitorCloud as L_MonitorCloud, MonitorCog as L_MonitorCog, MonitorDot as L_MonitorDot, MonitorDown as L_MonitorDown, MonitorOff as L_MonitorOff, MonitorPause as L_MonitorPause, MonitorPc as L_MonitorPc, MonitorPlay as L_MonitorPlay, MonitorSmartphone as L_MonitorSmartphone, MonitorSpeaker as L_MonitorSpeaker, MonitorStop as L_MonitorStop, MonitorUp as L_MonitorUp, MonitorX as L_MonitorX, Moon as L_Moon, MoonStar as L_MoonStar, Mop as L_Mop, MopSparkles as L_MopSparkles, Mosque as L_Mosque, Motorbike as L_Motorbike, Mountain as L_Mountain, MountainSnow as L_MountainSnow, Mouse as L_Mouse, MouseLeft as L_MouseLeft, MouseOff as L_MouseOff, MousePointer as L_MousePointer, MousePointer2 as L_MousePointer2, MousePointer2Off as L_MousePointer2Off, MousePointerBan as L_MousePointerBan, MousePointerClick as L_MousePointerClick, MouseRight as L_MouseRight, Mouth as L_Mouth, MouthOff as L_MouthOff, Move as L_Move, Move3d as L_Move3d, MoveDiagonal as L_MoveDiagonal, MoveDiagonal2 as L_MoveDiagonal2, MoveDown as L_MoveDown, MoveDownLeft as L_MoveDownLeft, MoveDownRight as L_MoveDownRight, MoveHorizontal as L_MoveHorizontal, MoveLeft as L_MoveLeft, MoveRight as L_MoveRight, MoveUp as L_MoveUp, MoveUpLeft as L_MoveUpLeft, MoveUpRight as L_MoveUpRight, MoveVertical as L_MoveVertical, Music as L_Music, Music2 as L_Music2, Music3 as L_Music3, Music4 as L_Music4, Navigation as L_Navigation, Navigation2 as L_Navigation2, Navigation2Off as L_Navigation2Off, NavigationOff as L_NavigationOff, NepaliRupee as L_NepaliRupee, Network as L_Network, Newspaper as L_Newspaper, Nfc as L_Nfc, NonBinary as L_NonBinary, Notebook as L_Notebook, NotebookDot as L_NotebookDot, NotebookPen as L_NotebookPen, NotebookTabs as L_NotebookTabs, NotebookText as L_NotebookText, NotepadText as L_NotepadText, NotepadTextDashed as L_NotepadTextDashed, Nut as L_Nut, NutOff as L_NutOff, Octagon as L_Octagon, OctagonAlert as L_OctagonAlert, OctagonMinus as L_OctagonMinus, OctagonPause as L_OctagonPause, OctagonX as L_OctagonX, Omega as L_Omega, Option as L_Option, Orbit as L_Orbit, Origami as L_Origami, Package as L_Package, Package2 as L_Package2, PackageCheck as L_PackageCheck, PackageMinus as L_PackageMinus, PackageOpen as L_PackageOpen, PackagePlus as L_PackagePlus, PackageSearch as L_PackageSearch, PackageX as L_PackageX, PaintBucket as L_PaintBucket, PaintRoller as L_PaintRoller, Paintbrush as L_Paintbrush, PaintbrushVertical as L_PaintbrushVertical, Palette as L_Palette, Panda as L_Panda, PanelBottom as L_PanelBottom, PanelBottomClose as L_PanelBottomClose, PanelBottomDashed as L_PanelBottomDashed, PanelBottomOpen as L_PanelBottomOpen, PanelLeft as L_PanelLeft, PanelLeftClose as L_PanelLeftClose, PanelLeftDashed as L_PanelLeftDashed, PanelLeftOpen as L_PanelLeftOpen, PanelLeftRightDashed as L_PanelLeftRightDashed, PanelRight as L_PanelRight, PanelRightClose as L_PanelRightClose, PanelRightDashed as L_PanelRightDashed, PanelRightOpen as L_PanelRightOpen, PanelTop as L_PanelTop, PanelTopBottomDashed as L_PanelTopBottomDashed, PanelTopClose as L_PanelTopClose, PanelTopDashed as L_PanelTopDashed, PanelTopOpen as L_PanelTopOpen, PanelsLeftBottom as L_PanelsLeftBottom, PanelsRightBottom as L_PanelsRightBottom, PanelsTopLeft as L_PanelsTopLeft, PaperBag as L_PaperBag, Paperclip as L_Paperclip, Parasol as L_Parasol, Parentheses as L_Parentheses, Park as L_Park, ParkingMeter as L_ParkingMeter, PartyPopper as L_PartyPopper, Pause as L_Pause, PawPrint as L_PawPrint, PcCase as L_PcCase, Pen as L_Pen, PenLine as L_PenLine, PenOff as L_PenOff, PenTool as L_PenTool, Pencil as L_Pencil, PencilLine as L_PencilLine, PencilOff as L_PencilOff, PencilRuler as L_PencilRuler, PencilSparkles as L_PencilSparkles, Pentagon as L_Pentagon, Percent as L_Percent, PersonStanding as L_PersonStanding, Phi as L_Phi, PhilippinePeso as L_PhilippinePeso, Phone as L_Phone, PhoneCall as L_PhoneCall, PhoneForwarded as L_PhoneForwarded, PhoneIncoming as L_PhoneIncoming, PhoneLog as L_PhoneLog, PhoneMissed as L_PhoneMissed, PhoneOff as L_PhoneOff, PhoneOutgoing as L_PhoneOutgoing, Pi as L_Pi, Piano as L_Piano, Pickaxe as L_Pickaxe, PictureInPicture as L_PictureInPicture, PictureInPicture2 as L_PictureInPicture2, PiggyBank as L_PiggyBank, Pilcrow as L_Pilcrow, PilcrowLeft as L_PilcrowLeft, PilcrowRight as L_PilcrowRight, Pill as L_Pill, PillBottle as L_PillBottle, Pin as L_Pin, PinOff as L_PinOff, Pipette as L_Pipette, Pizza as L_Pizza, Plane as L_Plane, PlaneLanding as L_PlaneLanding, PlaneTakeoff as L_PlaneTakeoff, PlantPot as L_PlantPot, Play as L_Play, PlayOff as L_PlayOff, PlayingCard as L_PlayingCard, PlayingCards as L_PlayingCards, PlayingCardsFan as L_PlayingCardsFan, Plug as L_Plug, Plug2 as L_Plug2, PlugZap as L_PlugZap, Plus as L_Plus, PocketKnife as L_PocketKnife, Podium as L_Podium, Pointer as L_Pointer, PointerOff as L_PointerOff, Popcorn as L_Popcorn, Popsicle as L_Popsicle, PoundSterling as L_PoundSterling, Power as L_Power, PowerOff as L_PowerOff, Presentation as L_Presentation, Printer as L_Printer, Printer3d as L_Printer3d, PrinterCheck as L_PrinterCheck, PrinterX as L_PrinterX, Projector as L_Projector, Proportions as L_Proportions, Puzzle as L_Puzzle, Pyramid as L_Pyramid, QrCode as L_QrCode, Quote as L_Quote, Rabbit as L_Rabbit, Radar as L_Radar, Radiation as L_Radiation, Radical as L_Radical, Radio as L_Radio, RadioOff as L_RadioOff, RadioReceiver as L_RadioReceiver, RadioTower as L_RadioTower, Radius as L_Radius, Rainbow as L_Rainbow, Rat as L_Rat, Ratio as L_Ratio, Receipt as L_Receipt, ReceiptCent as L_ReceiptCent, ReceiptEuro as L_ReceiptEuro, ReceiptIndianRupee as L_ReceiptIndianRupee, ReceiptJapaneseYen as L_ReceiptJapaneseYen, ReceiptPoundSterling as L_ReceiptPoundSterling, ReceiptRussianRuble as L_ReceiptRussianRuble, ReceiptSwissFranc as L_ReceiptSwissFranc, ReceiptText as L_ReceiptText, ReceiptTurkishLira as L_ReceiptTurkishLira, RectangleCircle as L_RectangleCircle, RectangleEllipsis as L_RectangleEllipsis, RectangleGoggles as L_RectangleGoggles, RectangleHorizontal as L_RectangleHorizontal, RectangleVertical as L_RectangleVertical, Recycle as L_Recycle, Redo as L_Redo, Redo2 as L_Redo2, RedoDot as L_RedoDot, RefreshCcw as L_RefreshCcw, RefreshCcwDot as L_RefreshCcwDot, RefreshCw as L_RefreshCw, RefreshCwOff as L_RefreshCwOff, Refrigerator as L_Refrigerator, Regex as L_Regex, RemoveFormatting as L_RemoveFormatting, Repeat as L_Repeat, Repeat1 as L_Repeat1, Repeat2 as L_Repeat2, RepeatOff as L_RepeatOff, Replace as L_Replace, ReplaceAll as L_ReplaceAll, Reply as L_Reply, ReplyAll as L_ReplyAll, Rewind as L_Rewind, Ribbon as L_Ribbon, Road as L_Road, RobotArm as L_RobotArm, RobotVacuum as L_RobotVacuum, Rocket as L_Rocket, RockingChair as L_RockingChair, RollerCoaster as L_RollerCoaster, Rose as L_Rose, Rotate3d as L_Rotate3d, RotateCcw as L_RotateCcw, RotateCcwClock as L_RotateCcwClock, RotateCcwKey as L_RotateCcwKey, RotateCcwSquare as L_RotateCcwSquare, RotateCw as L_RotateCw, RotateCwClock as L_RotateCwClock, RotateCwFadingClock as L_RotateCwFadingClock, RotateCwSquare as L_RotateCwSquare, Route as L_Route, RouteOff as L_RouteOff, Router as L_Router, Rows2 as L_Rows2, Rows3 as L_Rows3, Rows4 as L_Rows4, Rss as L_Rss, RugbyBall as L_RugbyBall, Ruler as L_Ruler, RulerDimensionLine as L_RulerDimensionLine, RussianRuble as L_RussianRuble, Sailboat as L_Sailboat, Salad as L_Salad, Sandwich as L_Sandwich, Satellite as L_Satellite, SatelliteDish as L_SatelliteDish, SaudiRiyal as L_SaudiRiyal, Save as L_Save, SaveAll as L_SaveAll, SaveCheck as L_SaveCheck, SaveOff as L_SaveOff, SavePen as L_SavePen, SavePlus as L_SavePlus, Scale as L_Scale, Scale3d as L_Scale3d, Scaling as L_Scaling, Scan as L_Scan, ScanBarcode as L_ScanBarcode, ScanBox as L_ScanBox, ScanEye as L_ScanEye, ScanFace as L_ScanFace, ScanHeart as L_ScanHeart, ScanLine as L_ScanLine, ScanQrCode as L_ScanQrCode, ScanSearch as L_ScanSearch, ScanSquare as L_ScanSquare, ScanText as L_ScanText, School as L_School, Scissors as L_Scissors, ScissorsLineDashed as L_ScissorsLineDashed, Scooter as L_Scooter, ScratchBlocks as L_ScratchBlocks, ScreenShare as L_ScreenShare, ScreenShareOff as L_ScreenShareOff, Screw as L_Screw, Scroll as L_Scroll, ScrollText as L_ScrollText, Search as L_Search, SearchAlert as L_SearchAlert, SearchCheck as L_SearchCheck, SearchCode as L_SearchCode, SearchSlash as L_SearchSlash, SearchX as L_SearchX, Section as L_Section, Send as L_Send, SendHorizontal as L_SendHorizontal, SendToBack as L_SendToBack, SeparatorHorizontal as L_SeparatorHorizontal, SeparatorVertical as L_SeparatorVertical, Server as L_Server, ServerCog as L_ServerCog, ServerCrash as L_ServerCrash, ServerOff as L_ServerOff, ServerPlus as L_ServerPlus, Settings as L_Settings, Settings2 as L_Settings2, Shapes as L_Shapes, Share as L_Share, Share2 as L_Share2, Sheet as L_Sheet, Shell as L_Shell, ShelvingUnit as L_ShelvingUnit, Shield as L_Shield, ShieldAlert as L_ShieldAlert, ShieldBan as L_ShieldBan, ShieldCheck as L_ShieldCheck, ShieldCog as L_ShieldCog, ShieldCogCorner as L_ShieldCogCorner, ShieldEllipsis as L_ShieldEllipsis, ShieldHalf as L_ShieldHalf, ShieldHouse as L_ShieldHouse, ShieldKeyhole as L_ShieldKeyhole, ShieldLock as L_ShieldLock, ShieldMinus as L_ShieldMinus, ShieldOff as L_ShieldOff, ShieldPlus as L_ShieldPlus, ShieldQuestionMark as L_ShieldQuestionMark, ShieldUser as L_ShieldUser, ShieldX as L_ShieldX, Ship as L_Ship, ShipCargo as L_ShipCargo, ShipWheel as L_ShipWheel, Shirt as L_Shirt, ShoppingBag as L_ShoppingBag, ShoppingBasket as L_ShoppingBasket, ShoppingCart as L_ShoppingCart, ShoppingCartMinus as L_ShoppingCartMinus, ShoppingCartPlus as L_ShoppingCartPlus, Shovel as L_Shovel, ShowerHead as L_ShowerHead, Shredder as L_Shredder, Shrimp as L_Shrimp, ShrimpOff as L_ShrimpOff, Shrink as L_Shrink, Shrub as L_Shrub, Shuffle as L_Shuffle, Sigma as L_Sigma, Signal as L_Signal, SignalHigh as L_SignalHigh, SignalLow as L_SignalLow, SignalMedium as L_SignalMedium, SignalZero as L_SignalZero, Signature as L_Signature, Signpost as L_Signpost, SignpostBig as L_SignpostBig, Siren as L_Siren, SkipBack as L_SkipBack, SkipForward as L_SkipForward, Skull as L_Skull, Slash as L_Slash, Slice as L_Slice, SlidersHorizontal as L_SlidersHorizontal, SlidersVertical as L_SlidersVertical, Smartphone as L_Smartphone, SmartphoneCharging as L_SmartphoneCharging, SmartphoneNfc as L_SmartphoneNfc, Snail as L_Snail, Snowflake as L_Snowflake, SoapDispenserDroplet as L_SoapDispenserDroplet, Sofa as L_Sofa, SolarPanel as L_SolarPanel, Soup as L_Soup, Space as L_Space, Spade as L_Spade, Sparkle as L_Sparkle, Sparkles as L_Sparkles, Speaker as L_Speaker, Speech as L_Speech, SpellCheck as L_SpellCheck, SpellCheck2 as L_SpellCheck2, Spline as L_Spline, SplinePointer as L_SplinePointer, Split as L_Split, Spool as L_Spool, SportShoe as L_SportShoe, Spotlight as L_Spotlight, SprayCan as L_SprayCan, Sprout as L_Sprout, Square as L_Square, SquareActivity as L_SquareActivity, SquareArrowDown as L_SquareArrowDown, SquareArrowDownLeft as L_SquareArrowDownLeft, SquareArrowDownRight as L_SquareArrowDownRight, SquareArrowLeft as L_SquareArrowLeft, SquareArrowOutDownLeft as L_SquareArrowOutDownLeft, SquareArrowOutDownRight as L_SquareArrowOutDownRight, SquareArrowOutUpLeft as L_SquareArrowOutUpLeft, SquareArrowOutUpRight as L_SquareArrowOutUpRight, SquareArrowRight as L_SquareArrowRight, SquareArrowRightEnter as L_SquareArrowRightEnter, SquareArrowRightExit as L_SquareArrowRightExit, SquareArrowUp as L_SquareArrowUp, SquareArrowUpLeft as L_SquareArrowUpLeft, SquareArrowUpRight as L_SquareArrowUpRight, SquareAsterisk as L_SquareAsterisk, SquareBookmark as L_SquareBookmark, SquareBottomDashedScissors as L_SquareBottomDashedScissors, SquareCenterlineDashedHorizontal as L_SquareCenterlineDashedHorizontal, SquareCenterlineDashedVertical as L_SquareCenterlineDashedVertical, SquareChartGantt as L_SquareChartGantt, SquareCheck as L_SquareCheck, SquareCheckBig as L_SquareCheckBig, SquareChevronDown as L_SquareChevronDown, SquareChevronLeft as L_SquareChevronLeft, SquareChevronRight as L_SquareChevronRight, SquareChevronUp as L_SquareChevronUp, SquareCode as L_SquareCode, SquareDashed as L_SquareDashed, SquareDashedBottom as L_SquareDashedBottom, SquareDashedBottomCode as L_SquareDashedBottomCode, SquareDashedKanban as L_SquareDashedKanban, SquareDashedMousePointer as L_SquareDashedMousePointer, SquareDashedPlus as L_SquareDashedPlus, SquareDashedText as L_SquareDashedText, SquareDashedTopSolid as L_SquareDashedTopSolid, SquareDashedX as L_SquareDashedX, SquareDashedXCorner as L_SquareDashedXCorner, SquareDimensions as L_SquareDimensions, SquareDivide as L_SquareDivide, SquareDot as L_SquareDot, SquareEqual as L_SquareEqual, SquareExclamationPoint as L_SquareExclamationPoint, SquareFunction as L_SquareFunction, SquareKanban as L_SquareKanban, SquareLibrary as L_SquareLibrary, SquareM as L_SquareM, SquareMenu as L_SquareMenu, SquareMinus as L_SquareMinus, SquareMousePointer as L_SquareMousePointer, SquareOff as L_SquareOff, SquareParking as L_SquareParking, SquareParkingOff as L_SquareParkingOff, SquarePause as L_SquarePause, SquarePen as L_SquarePen, SquarePercent as L_SquarePercent, SquarePi as L_SquarePi, SquarePilcrow as L_SquarePilcrow, SquarePlay as L_SquarePlay, SquarePlus as L_SquarePlus, SquarePower as L_SquarePower, SquareRadical as L_SquareRadical, SquareRoundCorner as L_SquareRoundCorner, SquareScissors as L_SquareScissors, SquareSigma as L_SquareSigma, SquareSlash as L_SquareSlash, SquareSparkles as L_SquareSparkles, SquareSplitHorizontal as L_SquareSplitHorizontal, SquareSplitVertical as L_SquareSplitVertical, SquareSquare as L_SquareSquare, SquareStack as L_SquareStack, SquareStar as L_SquareStar, SquareStop as L_SquareStop, SquareTerminal as L_SquareTerminal, SquareText as L_SquareText, SquareUser as L_SquareUser, SquareUserRound as L_SquareUserRound, SquareX as L_SquareX, SquaresExclude as L_SquaresExclude, SquaresIntersect as L_SquaresIntersect, SquaresSubtract as L_SquaresSubtract, SquaresUnite as L_SquaresUnite, Squircle as L_Squircle, SquircleDashed as L_SquircleDashed, Squirrel as L_Squirrel, Stamp as L_Stamp, Star as L_Star, StarCheck as L_StarCheck, StarHalf as L_StarHalf, StarMinus as L_StarMinus, StarOff as L_StarOff, StarPlus as L_StarPlus, StarX as L_StarX, StepBack as L_StepBack, StepForward as L_StepForward, Stethoscope as L_Stethoscope, Sticker as L_Sticker, StickyNote as L_StickyNote, StickyNoteCheck as L_StickyNoteCheck, StickyNoteMinus as L_StickyNoteMinus, StickyNoteOff as L_StickyNoteOff, StickyNotePlus as L_StickyNotePlus, StickyNoteX as L_StickyNoteX, StickyNotes as L_StickyNotes, Stone as L_Stone, Store as L_Store, StretchHorizontal as L_StretchHorizontal, StretchVertical as L_StretchVertical, Strikethrough as L_Strikethrough, Subscript as L_Subscript, Summary as L_Summary, Sun as L_Sun, SunDim as L_SunDim, SunMedium as L_SunMedium, SunMoon as L_SunMoon, SunSnow as L_SunSnow, Sunrise as L_Sunrise, Sunset as L_Sunset, Superscript as L_Superscript, SwatchBook as L_SwatchBook, SwissFranc as L_SwissFranc, SwitchCamera as L_SwitchCamera, Sword as L_Sword, Swords as L_Swords, Syringe as L_Syringe, Table as L_Table, Table2 as L_Table2, TableCellsMerge as L_TableCellsMerge, TableCellsSplit as L_TableCellsSplit, TableColumnsSplit as L_TableColumnsSplit, TableOfContents as L_TableOfContents, TableProperties as L_TableProperties, TableRowsSplit as L_TableRowsSplit, Tablet as L_Tablet, TabletSmartphone as L_TabletSmartphone, Tablets as L_Tablets, Tag as L_Tag, TagPlus as L_TagPlus, TagX as L_TagX, Tags as L_Tags, Tally1 as L_Tally1, Tally2 as L_Tally2, Tally3 as L_Tally3, Tally4 as L_Tally4, Tally5 as L_Tally5, Tangent as L_Tangent, Target as L_Target, Telescope as L_Telescope, Tent as L_Tent, TentTree as L_TentTree, Terminal as L_Terminal, TestTube as L_TestTube, TestTubeDiagonal as L_TestTubeDiagonal, TestTubes as L_TestTubes, TextAlignCenter as L_TextAlignCenter, TextAlignEnd as L_TextAlignEnd, TextAlignJustify as L_TextAlignJustify, TextAlignJustifyCenter as L_TextAlignJustifyCenter, TextAlignJustifyEnd as L_TextAlignJustifyEnd, TextAlignJustifyStart as L_TextAlignJustifyStart, TextAlignStart as L_TextAlignStart, TextCursor as L_TextCursor, TextCursorInput as L_TextCursorInput, TextInitial as L_TextInitial, TextQuote as L_TextQuote, TextSearch as L_TextSearch, TextWrap as L_TextWrap, Theater as L_Theater, Thermometer as L_Thermometer, ThermometerSnowflake as L_ThermometerSnowflake, ThermometerSun as L_ThermometerSun, ThumbsDown as L_ThumbsDown, ThumbsUp as L_ThumbsUp, TicTacToe as L_TicTacToe, Ticket as L_Ticket, TicketCheck as L_TicketCheck, TicketMinus as L_TicketMinus, TicketPercent as L_TicketPercent, TicketPlus as L_TicketPlus, TicketSlash as L_TicketSlash, TicketX as L_TicketX, Tickets as L_Tickets, TicketsPlane as L_TicketsPlane, Timeline as L_Timeline, Timer as L_Timer, TimerOff as L_TimerOff, TimerReset as L_TimerReset, ToggleLeft as L_ToggleLeft, ToggleRight as L_ToggleRight, Toilet as L_Toilet, ToolCase as L_ToolCase, Toolbox as L_Toolbox, Toothbrush as L_Toothbrush, ToothbrushSparkles as L_ToothbrushSparkles, Tornado as L_Tornado, Torus as L_Torus, Touchpad as L_Touchpad, TouchpadOff as L_TouchpadOff, TowelRack as L_TowelRack, TowerControl as L_TowerControl, ToyBrick as L_ToyBrick, Tractor as L_Tractor, TrafficCone as L_TrafficCone, Trailer as L_Trailer, TrainFront as L_TrainFront, TrainFrontTunnel as L_TrainFrontTunnel, TrainTrack as L_TrainTrack, TramFront as L_TramFront, Transgender as L_Transgender, Trash as L_Trash, TrashOff as L_TrashOff, TreeDeciduous as L_TreeDeciduous, TreePalm as L_TreePalm, TreePine as L_TreePine, Trees as L_Trees, TrendingDown as L_TrendingDown, TrendingUp as L_TrendingUp, TrendingUpDown as L_TrendingUpDown, Triangle as L_Triangle, TriangleAlert as L_TriangleAlert, TriangleDashed as L_TriangleDashed, TriangleRight as L_TriangleRight, TrianglesCenterlineDashedHorizontal as L_TrianglesCenterlineDashedHorizontal, TrianglesCenterlineDashedVertical as L_TrianglesCenterlineDashedVertical, Trophy as L_Trophy, Truck as L_Truck, TruckElectric as L_TruckElectric, TubeLotion as L_TubeLotion, TurkishLira as L_TurkishLira, Turntable as L_Turntable, Turtle as L_Turtle, Tv as L_Tv, TvMinimal as L_TvMinimal, TvMinimalPlay as L_TvMinimalPlay, Type as L_Type, TypeOutline as L_TypeOutline, Umbrella as L_Umbrella, UmbrellaOff as L_UmbrellaOff, Underline as L_Underline, Undo as L_Undo, Undo2 as L_Undo2, UndoDot as L_UndoDot, UnfoldHorizontal as L_UnfoldHorizontal, UnfoldVertical as L_UnfoldVertical, Ungroup as L_Ungroup, University as L_University, Unlink as L_Unlink, Unlink2 as L_Unlink2, Unplug as L_Unplug, Upload as L_Upload, Usb as L_Usb, UsbCPort as L_UsbCPort, User as L_User, UserCheck as L_UserCheck, UserCog as L_UserCog, UserGroup as L_UserGroup, UserKey as L_UserKey, UserLock as L_UserLock, UserMinus as L_UserMinus, UserPen as L_UserPen, UserPlus as L_UserPlus, UserRound as L_UserRound, UserRoundArrowLeft as L_UserRoundArrowLeft, UserRoundCheck as L_UserRoundCheck, UserRoundCog as L_UserRoundCog, UserRoundGroup as L_UserRoundGroup, UserRoundKey as L_UserRoundKey, UserRoundMinus as L_UserRoundMinus, UserRoundPen as L_UserRoundPen, UserRoundPlus as L_UserRoundPlus, UserRoundSearch as L_UserRoundSearch, UserRoundStar as L_UserRoundStar, UserRoundX as L_UserRoundX, UserSearch as L_UserSearch, UserShield as L_UserShield, UserStar as L_UserStar, UserX as L_UserX, Users as L_Users, UsersRound as L_UsersRound, Utensils as L_Utensils, UtensilsCrossed as L_UtensilsCrossed, UtilityPole as L_UtilityPole, Van as L_Van, Variable as L_Variable, Vault as L_Vault, VectorPolygon as L_VectorPolygon, VectorSquare as L_VectorSquare, Vegan as L_Vegan, VenetianMask as L_VenetianMask, Venus as L_Venus, VenusAndMars as L_VenusAndMars, Vibrate as L_Vibrate, VibrateOff as L_VibrateOff, Video as L_Video, VideoOff as L_VideoOff, Videotape as L_Videotape, View as L_View, Virus as L_Virus, VirusOff as L_VirusOff, Voicemail as L_Voicemail, Volleyball as L_Volleyball, Volume as L_Volume, Volume1 as L_Volume1, Volume2 as L_Volume2, VolumeOff as L_VolumeOff, VolumeX as L_VolumeX, Vote as L_Vote, Wallet as L_Wallet, WalletCards as L_WalletCards, WalletMinimal as L_WalletMinimal, Wallpaper as L_Wallpaper, Wand as L_Wand, WandSparkles as L_WandSparkles, Warehouse as L_Warehouse, WashingMachine as L_WashingMachine, Watch as L_Watch, WavesArrowDown as L_WavesArrowDown, WavesArrowUp as L_WavesArrowUp, WavesHorizontal as L_WavesHorizontal, WavesLadder as L_WavesLadder, WavesVertical as L_WavesVertical, Waypoints as L_Waypoints, Webcam as L_Webcam, WebcamOff as L_WebcamOff, Webhook as L_Webhook, WebhookOff as L_WebhookOff, Weight as L_Weight, WeightTilde as L_WeightTilde, Wheat as L_Wheat, WheatOff as L_WheatOff, Whistle as L_Whistle, WholeWord as L_WholeWord, Wifi as L_Wifi, WifiCog as L_WifiCog, WifiHigh as L_WifiHigh, WifiLock as L_WifiLock, WifiLow as L_WifiLow, WifiOff as L_WifiOff, WifiPen as L_WifiPen, WifiSync as L_WifiSync, WifiZero as L_WifiZero, Wind as L_Wind, WindArrowDown as L_WindArrowDown, WindArrowUp as L_WindArrowUp, Wine as L_Wine, WineOff as L_WineOff, Workflow as L_Workflow, Worm as L_Worm, Wrench as L_Wrench, WrenchOff as L_WrenchOff, X as L_X, XLineTop as L_XLineTop, Zap as L_Zap, ZapOff as L_ZapOff, ZodiacAquarius as L_ZodiacAquarius, ZodiacAries as L_ZodiacAries, ZodiacCancer as L_ZodiacCancer, ZodiacCapricorn as L_ZodiacCapricorn, ZodiacGemini as L_ZodiacGemini, ZodiacLeo as L_ZodiacLeo, ZodiacLibra as L_ZodiacLibra, ZodiacOphiuchus as L_ZodiacOphiuchus, ZodiacPisces as L_ZodiacPisces, ZodiacSagittarius as L_ZodiacSagittarius, ZodiacScorpio as L_ZodiacScorpio, ZodiacTaurus as L_ZodiacTaurus, ZodiacVirgo as L_ZodiacVirgo, ZoomIn as L_ZoomIn, ZoomOut as L_ZoomOut } from "lucide-react";
+import { AArrowDown as L_AArrowDown, AArrowUp as L_AArrowUp, ALargeSmall as L_ALargeSmall, Activity as L_Activity, Ad as L_Ad, AirVent as L_AirVent, Airplay as L_Airplay, AlarmClock as L_AlarmClock, AlarmClockCheck as L_AlarmClockCheck, AlarmClockMinus as L_AlarmClockMinus, AlarmClockOff as L_AlarmClockOff, AlarmClockPlus as L_AlarmClockPlus, AlarmSmoke as L_AlarmSmoke, AlignCenterHorizontal as L_AlignCenterHorizontal, AlignCenterVertical as L_AlignCenterVertical, AlignEndHorizontal as L_AlignEndHorizontal, AlignEndVertical as L_AlignEndVertical, AlignHorizontalDistributeCenter as L_AlignHorizontalDistributeCenter, AlignHorizontalDistributeEnd as L_AlignHorizontalDistributeEnd, AlignHorizontalDistributeStart as L_AlignHorizontalDistributeStart, AlignHorizontalJustifyCenter as L_AlignHorizontalJustifyCenter, AlignHorizontalJustifyEnd as L_AlignHorizontalJustifyEnd, AlignHorizontalJustifyStart as L_AlignHorizontalJustifyStart, AlignHorizontalSpaceAround as L_AlignHorizontalSpaceAround, AlignHorizontalSpaceBetween as L_AlignHorizontalSpaceBetween, AlignStartHorizontal as L_AlignStartHorizontal, AlignStartVertical as L_AlignStartVertical, AlignVerticalDistributeCenter as L_AlignVerticalDistributeCenter, AlignVerticalDistributeEnd as L_AlignVerticalDistributeEnd, AlignVerticalDistributeStart as L_AlignVerticalDistributeStart, AlignVerticalJustifyCenter as L_AlignVerticalJustifyCenter, AlignVerticalJustifyEnd as L_AlignVerticalJustifyEnd, AlignVerticalJustifyStart as L_AlignVerticalJustifyStart, AlignVerticalSpaceAround as L_AlignVerticalSpaceAround, AlignVerticalSpaceBetween as L_AlignVerticalSpaceBetween, Ambulance as L_Ambulance, Ampersand as L_Ampersand, Ampersands as L_Ampersands, Amphora as L_Amphora, Anchor as L_Anchor, Angle as L_Angle, Antenna as L_Antenna, Anvil as L_Anvil, Aperture as L_Aperture, AppWindow as L_AppWindow, AppWindowMac as L_AppWindowMac, AppWindowMacMinus as L_AppWindowMacMinus, AppWindowMacPlus as L_AppWindowMacPlus, AppWindowMacX as L_AppWindowMacX, AppWindowMinus as L_AppWindowMinus, AppWindowPlus as L_AppWindowPlus, AppWindowX as L_AppWindowX, Apple as L_Apple, Archive as L_Archive, ArchiveArrowDown as L_ArchiveArrowDown, ArchiveArrowUp as L_ArchiveArrowUp, ArchiveX as L_ArchiveX, Armchair as L_Armchair, ArmenianDram as L_ArmenianDram, ArrowBigDown as L_ArrowBigDown, ArrowBigDownDash as L_ArrowBigDownDash, ArrowBigLeft as L_ArrowBigLeft, ArrowBigLeftDash as L_ArrowBigLeftDash, ArrowBigRight as L_ArrowBigRight, ArrowBigRightDash as L_ArrowBigRightDash, ArrowBigUp as L_ArrowBigUp, ArrowBigUpDash as L_ArrowBigUpDash, ArrowDown as L_ArrowDown, ArrowDown01 as L_ArrowDown01, ArrowDown10 as L_ArrowDown10, ArrowDownAZ as L_ArrowDownAZ, ArrowDownFromLine as L_ArrowDownFromLine, ArrowDownLeft as L_ArrowDownLeft, ArrowDownNarrowWide as L_ArrowDownNarrowWide, ArrowDownRight as L_ArrowDownRight, ArrowDownToDot as L_ArrowDownToDot, ArrowDownToLine as L_ArrowDownToLine, ArrowDownUp as L_ArrowDownUp, ArrowDownWideNarrow as L_ArrowDownWideNarrow, ArrowDownZA as L_ArrowDownZA, ArrowLeft as L_ArrowLeft, ArrowLeftFromLine as L_ArrowLeftFromLine, ArrowLeftRight as L_ArrowLeftRight, ArrowLeftToLine as L_ArrowLeftToLine, ArrowRight as L_ArrowRight, ArrowRightFromLine as L_ArrowRightFromLine, ArrowRightLeft as L_ArrowRightLeft, ArrowRightToLine as L_ArrowRightToLine, ArrowUp as L_ArrowUp, ArrowUp01 as L_ArrowUp01, ArrowUp10 as L_ArrowUp10, ArrowUpAZ as L_ArrowUpAZ, ArrowUpDown as L_ArrowUpDown, ArrowUpFromDot as L_ArrowUpFromDot, ArrowUpFromLine as L_ArrowUpFromLine, ArrowUpLeft as L_ArrowUpLeft, ArrowUpNarrowWide as L_ArrowUpNarrowWide, ArrowUpRight as L_ArrowUpRight, ArrowUpToLine as L_ArrowUpToLine, ArrowUpWideNarrow as L_ArrowUpWideNarrow, ArrowUpZA as L_ArrowUpZA, ArrowsFromAxisDashedHorizontal as L_ArrowsFromAxisDashedHorizontal, ArrowsFromAxisDashedVertical as L_ArrowsFromAxisDashedVertical, ArrowsFromAxisHorizontal as L_ArrowsFromAxisHorizontal, ArrowsFromAxisVertical as L_ArrowsFromAxisVertical, ArrowsToAxisDashedHorizontal as L_ArrowsToAxisDashedHorizontal, ArrowsToAxisDashedVertical as L_ArrowsToAxisDashedVertical, ArrowsToAxisHorizontal as L_ArrowsToAxisHorizontal, ArrowsToAxisVertical as L_ArrowsToAxisVertical, ArrowsUpFromLine as L_ArrowsUpFromLine, Asterisk as L_Asterisk, Asterism as L_Asterism, Astroid as L_Astroid, AtSign as L_AtSign, Atom as L_Atom, AudioLines as L_AudioLines, AudioLinesOff as L_AudioLinesOff, AudioLinesX as L_AudioLinesX, AudioWaveform as L_AudioWaveform, Avocado as L_Avocado, Award as L_Award, Axe as L_Axe, Axis3d as L_Axis3d, AzerbaijaniManat as L_AzerbaijaniManat, Baby as L_Baby, Backpack as L_Backpack, Bacon as L_Bacon, Badge as L_Badge, BadgeCent as L_BadgeCent, BadgeCheck as L_BadgeCheck, BadgeDollarSign as L_BadgeDollarSign, BadgeEuro as L_BadgeEuro, BadgeExclamationPoint as L_BadgeExclamationPoint, BadgeIndianRupee as L_BadgeIndianRupee, BadgeInfo as L_BadgeInfo, BadgeJapaneseYen as L_BadgeJapaneseYen, BadgeMinus as L_BadgeMinus, BadgePercent as L_BadgePercent, BadgePlus as L_BadgePlus, BadgePoundSterling as L_BadgePoundSterling, BadgeQuestionMark as L_BadgeQuestionMark, BadgeRussianRuble as L_BadgeRussianRuble, BadgeSwissFranc as L_BadgeSwissFranc, BadgeTurkishLira as L_BadgeTurkishLira, BadgeX as L_BadgeX, BaggageClaim as L_BaggageClaim, Balcony as L_Balcony, BallWave as L_BallWave, Balloon as L_Balloon, Ban as L_Ban, Banana as L_Banana, Bandage as L_Bandage, BangladeshiTaka as L_BangladeshiTaka, Banknote as L_Banknote, BanknoteArrowDown as L_BanknoteArrowDown, BanknoteArrowUp as L_BanknoteArrowUp, BanknoteCheck as L_BanknoteCheck, BanknoteX as L_BanknoteX, Barcode as L_Barcode, Barrel as L_Barrel, Baseball as L_Baseball, Baseline as L_Baseline, Basketball as L_Basketball, Bath as L_Bath, Battery as L_Battery, BatteryCharging as L_BatteryCharging, BatteryExclamationPoint as L_BatteryExclamationPoint, BatteryFull as L_BatteryFull, BatteryLow as L_BatteryLow, BatteryMedium as L_BatteryMedium, BatteryPlus as L_BatteryPlus, BeachBall as L_BeachBall, Beaker as L_Beaker, Bean as L_Bean, BeanOff as L_BeanOff, Bed as L_Bed, BedDouble as L_BedDouble, BedSingle as L_BedSingle, Beef as L_Beef, BeefOff as L_BeefOff, Beer as L_Beer, BeerOff as L_BeerOff, BelarusianRuble as L_BelarusianRuble, Bell as L_Bell, BellCheck as L_BellCheck, BellDot as L_BellDot, BellElectric as L_BellElectric, BellMinus as L_BellMinus, BellOff as L_BellOff, BellPlus as L_BellPlus, BellRing as L_BellRing, BetweenHorizontalEnd as L_BetweenHorizontalEnd, BetweenHorizontalStart as L_BetweenHorizontalStart, BetweenVerticalEnd as L_BetweenVerticalEnd, BetweenVerticalStart as L_BetweenVerticalStart, BicepsFlexed as L_BicepsFlexed, Binary as L_Binary, Binoculars as L_Binoculars, Biohazard as L_Biohazard, Bird as L_Bird, Birdhouse as L_Birdhouse, Bitcoin as L_Bitcoin, Blend as L_Blend, Blender as L_Blender, Blinds as L_Blinds, Blocks as L_Blocks, Bluetooth as L_Bluetooth, BluetoothConnected as L_BluetoothConnected, BluetoothOff as L_BluetoothOff, BluetoothSearching as L_BluetoothSearching, Bolt as L_Bolt, Bomb as L_Bomb, Bone as L_Bone, BoneFracture as L_BoneFracture, Book as L_Book, BookA as L_BookA, BookAudio as L_BookAudio, BookBookmark as L_BookBookmark, BookCheck as L_BookCheck, BookCopy as L_BookCopy, BookDashed as L_BookDashed, BookDown as L_BookDown, BookExclamationPoint as L_BookExclamationPoint, BookHeadphones as L_BookHeadphones, BookHeart as L_BookHeart, BookImage as L_BookImage, BookKey as L_BookKey, BookLock as L_BookLock, BookMinus as L_BookMinus, BookOpen as L_BookOpen, BookOpenCheck as L_BookOpenCheck, BookOpenText as L_BookOpenText, BookPlus as L_BookPlus, BookSearch as L_BookSearch, BookText as L_BookText, BookType as L_BookType, BookUp as L_BookUp, BookUp2 as L_BookUp2, BookUser as L_BookUser, BookX as L_BookX, Bookmark as L_Bookmark, BookmarkCheck as L_BookmarkCheck, BookmarkMinus as L_BookmarkMinus, BookmarkOff as L_BookmarkOff, BookmarkPlus as L_BookmarkPlus, BookmarkX as L_BookmarkX, BoomBox as L_BoomBox, Bot as L_Bot, BotCheck as L_BotCheck, BotMessageSquare as L_BotMessageSquare, BotMinus as L_BotMinus, BotOff as L_BotOff, BotPlus as L_BotPlus, BotX as L_BotX, BottleWine as L_BottleWine, BowArrow as L_BowArrow, BowlChopsticks as L_BowlChopsticks, Bowling as L_Bowling, Box as L_Box, BoxDashed as L_BoxDashed, Boxes as L_Boxes, BoxesLinked as L_BoxesLinked, BoxingGlove as L_BoxingGlove, Braces as L_Braces, BracesSigma as L_BracesSigma, Brackets as L_Brackets, Brain as L_Brain, BrainCircuit as L_BrainCircuit, BrainCog as L_BrainCog, BrainOff as L_BrainOff, BrickWall as L_BrickWall, BrickWallFire as L_BrickWallFire, BrickWallShield as L_BrickWallShield, Bridge as L_Bridge, Briefcase as L_Briefcase, BriefcaseBusiness as L_BriefcaseBusiness, BriefcaseConveyorBelt as L_BriefcaseConveyorBelt, BriefcaseMedical as L_BriefcaseMedical, BriefcasePlus as L_BriefcasePlus, BringToFront as L_BringToFront, Broccoli as L_Broccoli, Broom as L_Broom, BroomSparkles as L_BroomSparkles, Brush as L_Brush, BrushCleaning as L_BrushCleaning, Bubbles as L_Bubbles, Bug as L_Bug, BugOff as L_BugOff, BugPlay as L_BugPlay, BugStop as L_BugStop, BugX as L_BugX, Building as L_Building, BuildingComplex as L_BuildingComplex, BuildingComplexPlus as L_BuildingComplexPlus, Bus as L_Bus, BusFront as L_BusFront, Cable as L_Cable, CableCar as L_CableCar, Cake as L_Cake, CakeSlice as L_CakeSlice, Calculator as L_Calculator, Calendar as L_Calendar, Calendar1 as L_Calendar1, CalendarArrowDown as L_CalendarArrowDown, CalendarArrowLeft as L_CalendarArrowLeft, CalendarArrowRight as L_CalendarArrowRight, CalendarArrowUp as L_CalendarArrowUp, CalendarCheck as L_CalendarCheck, CalendarCheck2 as L_CalendarCheck2, CalendarChevronsLeft as L_CalendarChevronsLeft, CalendarChevronsRight as L_CalendarChevronsRight, CalendarClock as L_CalendarClock, CalendarCog as L_CalendarCog, CalendarDays as L_CalendarDays, CalendarFold as L_CalendarFold, CalendarHeart as L_CalendarHeart, CalendarMinus as L_CalendarMinus, CalendarMinus2 as L_CalendarMinus2, CalendarOff as L_CalendarOff, CalendarPlus as L_CalendarPlus, CalendarPlus2 as L_CalendarPlus2, CalendarRange as L_CalendarRange, CalendarSearch as L_CalendarSearch, CalendarSync as L_CalendarSync, CalendarX as L_CalendarX, CalendarX2 as L_CalendarX2, Calendars as L_Calendars, Camera as L_Camera, CameraOff as L_CameraOff, Can as L_Can, CanSoda as L_CanSoda, Candy as L_Candy, CandyCane as L_CandyCane, CandyOff as L_CandyOff, Cannabis as L_Cannabis, CannabisOff as L_CannabisOff, Cap as L_Cap, Captions as L_Captions, CaptionsOff as L_CaptionsOff, Car as L_Car, CarBattery as L_CarBattery, CarFront as L_CarFront, CarTaxiFront as L_CarTaxiFront, Caravan as L_Caravan, CardSim as L_CardSim, CaretsFromAxisDashedHorizontal as L_CaretsFromAxisDashedHorizontal, CaretsFromAxisDashedVertical as L_CaretsFromAxisDashedVertical, CaretsFromAxisHorizontal as L_CaretsFromAxisHorizontal, CaretsFromAxisVertical as L_CaretsFromAxisVertical, CaretsToAxisDashedHorizontal as L_CaretsToAxisDashedHorizontal, CaretsToAxisDashedVertical as L_CaretsToAxisDashedVertical, CaretsToAxisHorizontal as L_CaretsToAxisHorizontal, CaretsToAxisVertical as L_CaretsToAxisVertical, Carrot as L_Carrot, Carton as L_Carton, CartonOff as L_CartonOff, CaseLower as L_CaseLower, CaseSensitive as L_CaseSensitive, CaseUpper as L_CaseUpper, CassetteTape as L_CassetteTape, Cast as L_Cast, Castle as L_Castle, Cat as L_Cat, Cctv as L_Cctv, CctvOff as L_CctvOff, Certificate as L_Certificate, ChartArea as L_ChartArea, ChartBar as L_ChartBar, ChartBarBig as L_ChartBarBig, ChartBarDecreasing as L_ChartBarDecreasing, ChartBarIncreasing as L_ChartBarIncreasing, ChartBarStacked as L_ChartBarStacked, ChartBellCurve as L_ChartBellCurve, ChartCandlestick as L_ChartCandlestick, ChartColumn as L_ChartColumn, ChartColumnBig as L_ChartColumnBig, ChartColumnDecreasing as L_ChartColumnDecreasing, ChartColumnIncreasing as L_ChartColumnIncreasing, ChartColumnStacked as L_ChartColumnStacked, ChartGantt as L_ChartGantt, ChartLine as L_ChartLine, ChartNetwork as L_ChartNetwork, ChartNoAxesColumn as L_ChartNoAxesColumn, ChartNoAxesColumnDecreasing as L_ChartNoAxesColumnDecreasing, ChartNoAxesColumnIncreasing as L_ChartNoAxesColumnIncreasing, ChartNoAxesCombined as L_ChartNoAxesCombined, ChartNoAxesGantt as L_ChartNoAxesGantt, ChartPie as L_ChartPie, ChartQuadrant as L_ChartQuadrant, ChartRadar as L_ChartRadar, ChartScatter as L_ChartScatter, ChartSpline as L_ChartSpline, Check as L_Check, CheckCheck as L_CheckCheck, CheckLine as L_CheckLine, Cheese as L_Cheese, ChefHat as L_ChefHat, Cherry as L_Cherry, ChessBishop as L_ChessBishop, ChessKing as L_ChessKing, ChessKnight as L_ChessKnight, ChessPawn as L_ChessPawn, ChessQueen as L_ChessQueen, ChessRook as L_ChessRook, ChevronDown as L_ChevronDown, ChevronFirst as L_ChevronFirst, ChevronLast as L_ChevronLast, ChevronLeft as L_ChevronLeft, ChevronRight as L_ChevronRight, ChevronUp as L_ChevronUp, ChevronsDown as L_ChevronsDown, ChevronsDownUp as L_ChevronsDownUp, ChevronsDownUpOffset as L_ChevronsDownUpOffset, ChevronsFromAxisDashedHorizontal as L_ChevronsFromAxisDashedHorizontal, ChevronsFromAxisDashedVertical as L_ChevronsFromAxisDashedVertical, ChevronsFromAxisHorizontal as L_ChevronsFromAxisHorizontal, ChevronsFromAxisVertical as L_ChevronsFromAxisVertical, ChevronsLeft as L_ChevronsLeft, ChevronsLeftRight as L_ChevronsLeftRight, ChevronsLeftRightEllipsis as L_ChevronsLeftRightEllipsis, ChevronsRight as L_ChevronsRight, ChevronsRightLeft as L_ChevronsRightLeft, ChevronsRightLeftOffset as L_ChevronsRightLeftOffset, ChevronsToAxisDashedHorizontal as L_ChevronsToAxisDashedHorizontal, ChevronsToAxisDashedVertical as L_ChevronsToAxisDashedVertical, ChevronsToAxisHorizontal as L_ChevronsToAxisHorizontal, ChevronsToAxisVertical as L_ChevronsToAxisVertical, ChevronsUp as L_ChevronsUp, ChevronsUpDown as L_ChevronsUpDown, ChocolateBar as L_ChocolateBar, Church as L_Church, Cigarette as L_Cigarette, CigaretteOff as L_CigaretteOff, Cinema as L_Cinema, Circle as L_Circle, CircleArrowDown as L_CircleArrowDown, CircleArrowDownLeftExit as L_CircleArrowDownLeftExit, CircleArrowDownRightExit as L_CircleArrowDownRightExit, CircleArrowLeft as L_CircleArrowLeft, CircleArrowRight as L_CircleArrowRight, CircleArrowUp as L_CircleArrowUp, CircleArrowUpLeftExit as L_CircleArrowUpLeftExit, CircleArrowUpRightExit as L_CircleArrowUpRightExit, CircleBounce as L_CircleBounce, CircleCheck as L_CircleCheck, CircleCheckBig as L_CircleCheckBig, CircleChevronDown as L_CircleChevronDown, CircleChevronLeft as L_CircleChevronLeft, CircleChevronRight as L_CircleChevronRight, CircleChevronUp as L_CircleChevronUp, CircleChevronsDown as L_CircleChevronsDown, CircleChevronsLeft as L_CircleChevronsLeft, CircleChevronsRight as L_CircleChevronsRight, CircleChevronsUp as L_CircleChevronsUp, CircleDashed as L_CircleDashed, CircleDashedCheck as L_CircleDashedCheck, CircleDivide as L_CircleDivide, CircleDollarSign as L_CircleDollarSign, CircleDot as L_CircleDot, CircleDotDashed as L_CircleDotDashed, CircleEllipsis as L_CircleEllipsis, CircleEqual as L_CircleEqual, CircleEuro as L_CircleEuro, CircleExclamationPoint as L_CircleExclamationPoint, CircleFadingArrowUp as L_CircleFadingArrowUp, CircleFadingCheck as L_CircleFadingCheck, CircleFadingPlay as L_CircleFadingPlay, CircleFadingPlus as L_CircleFadingPlus, CircleGauge as L_CircleGauge, CircleLetterA as L_CircleLetterA, CircleLetterB as L_CircleLetterB, CircleLetterC as L_CircleLetterC, CircleLetterD as L_CircleLetterD, CircleLetterE as L_CircleLetterE, CircleLetterF as L_CircleLetterF, CircleLetterG as L_CircleLetterG, CircleLetterH as L_CircleLetterH, CircleLetterI as L_CircleLetterI, CircleLetterJ as L_CircleLetterJ, CircleLetterK as L_CircleLetterK, CircleLetterL as L_CircleLetterL, CircleLetterM as L_CircleLetterM, CircleLetterN as L_CircleLetterN, CircleLetterO as L_CircleLetterO, CircleLetterP as L_CircleLetterP, CircleLetterPOff as L_CircleLetterPOff, CircleLetterQ as L_CircleLetterQ, CircleLetterR as L_CircleLetterR, CircleLetterS as L_CircleLetterS, CircleLetterT as L_CircleLetterT, CircleLetterU as L_CircleLetterU, CircleLetterV as L_CircleLetterV, CircleLetterW as L_CircleLetterW, CircleLetterX as L_CircleLetterX, CircleLetterY as L_CircleLetterY, CircleLetterZ as L_CircleLetterZ, CircleList as L_CircleList, CircleMinus as L_CircleMinus, CircleOff as L_CircleOff, CirclePause as L_CirclePause, CirclePercent as L_CirclePercent, CirclePersonArmsSpread as L_CirclePersonArmsSpread, CirclePile as L_CirclePile, CirclePlay as L_CirclePlay, CirclePlus as L_CirclePlus, CirclePoundSterling as L_CirclePoundSterling, CirclePower as L_CirclePower, CircleQuestionMark as L_CircleQuestionMark, CircleSlash as L_CircleSlash, CircleSlash2 as L_CircleSlash2, CircleSmall as L_CircleSmall, CircleSpeedLines as L_CircleSpeedLines, CircleStar as L_CircleStar, CircleStop as L_CircleStop, CircleUser as L_CircleUser, CircleUserRound as L_CircleUserRound, CircleX as L_CircleX, CircuitBoard as L_CircuitBoard, Citrus as L_Citrus, Clapperboard as L_Clapperboard, ClefAlto as L_ClefAlto, ClefBass as L_ClefBass, ClefTreble as L_ClefTreble, Clipboard as L_Clipboard, ClipboardCheck as L_ClipboardCheck, ClipboardClock as L_ClipboardClock, ClipboardCopy as L_ClipboardCopy, ClipboardList as L_ClipboardList, ClipboardMinus as L_ClipboardMinus, ClipboardPaste as L_ClipboardPaste, ClipboardPen as L_ClipboardPen, ClipboardPenLine as L_ClipboardPenLine, ClipboardPlus as L_ClipboardPlus, ClipboardType as L_ClipboardType, ClipboardX as L_ClipboardX, Clock as L_Clock, Clock1 as L_Clock1, Clock10 as L_Clock10, Clock11 as L_Clock11, Clock12 as L_Clock12, Clock2 as L_Clock2, Clock3 as L_Clock3, Clock4 as L_Clock4, Clock5 as L_Clock5, Clock6 as L_Clock6, Clock7 as L_Clock7, Clock8 as L_Clock8, Clock9 as L_Clock9, ClockArrowDown as L_ClockArrowDown, ClockArrowLeft as L_ClockArrowLeft, ClockArrowRight as L_ClockArrowRight, ClockArrowUp as L_ClockArrowUp, ClockCheck as L_ClockCheck, ClockExclamationPoint as L_ClockExclamationPoint, ClockFading as L_ClockFading, ClockPlus as L_ClockPlus, ClosedCaption as L_ClosedCaption, Cloud as L_Cloud, CloudBackup as L_CloudBackup, CloudCheck as L_CloudCheck, CloudCog as L_CloudCog, CloudDownload as L_CloudDownload, CloudDrizzle as L_CloudDrizzle, CloudExclamationPoint as L_CloudExclamationPoint, CloudFog as L_CloudFog, CloudHail as L_CloudHail, CloudLightning as L_CloudLightning, CloudMoon as L_CloudMoon, CloudMoonRain as L_CloudMoonRain, CloudOff as L_CloudOff, CloudRain as L_CloudRain, CloudRainWind as L_CloudRainWind, CloudSnow as L_CloudSnow, CloudSun as L_CloudSun, CloudSunRain as L_CloudSunRain, CloudSync as L_CloudSync, CloudUpload as L_CloudUpload, Cloudy as L_Cloudy, Clover as L_Clover, Club as L_Club, Code as L_Code, CodeXml as L_CodeXml, Coffee as L_Coffee, Cog as L_Cog, Coins as L_Coins, Columns2 as L_Columns2, Columns2PlusLeft as L_Columns2PlusLeft, Columns2PlusRight as L_Columns2PlusRight, Columns3 as L_Columns3, Columns3Cog as L_Columns3Cog, Columns4 as L_Columns4, Combine as L_Combine, Command as L_Command, Compass as L_Compass, Component as L_Component, Computer as L_Computer, ConciergeBell as L_ConciergeBell, Cone as L_Cone, Construction as L_Construction, Contact as L_Contact, ContactRound as L_ContactRound, Container as L_Container, Contrast as L_Contrast, Cookie as L_Cookie, CookingPot as L_CookingPot, Copy as L_Copy, CopyCheck as L_CopyCheck, CopyMinus as L_CopyMinus, CopyPlus as L_CopyPlus, CopySlash as L_CopySlash, CopyX as L_CopyX, Copyleft as L_Copyleft, CornerDownLeft as L_CornerDownLeft, CornerDownRight as L_CornerDownRight, CornerLeftDown as L_CornerLeftDown, CornerLeftUp as L_CornerLeftUp, CornerRightDown as L_CornerRightDown, CornerRightUp as L_CornerRightUp, CornerUpLeft as L_CornerUpLeft, CornerUpRight as L_CornerUpRight, Cpu as L_Cpu, CpuAi as L_CpuAi, CreativeCommons as L_CreativeCommons, CreditCard as L_CreditCard, CreditCardCheck as L_CreditCardCheck, CreditCardMinus as L_CreditCardMinus, CreditCardPlus as L_CreditCardPlus, CreditCardReader as L_CreditCardReader, CreditCardX as L_CreditCardX, Croissant as L_Croissant, Crop as L_Crop, Cross as L_Cross, Crosshair as L_Crosshair, Crown as L_Crown, Cuboid as L_Cuboid, CupSoda as L_CupSoda, Cupcake as L_Cupcake, Currency as L_Currency, Cylinder as L_Cylinder, Dam as L_Dam, Database as L_Database, DatabaseArrowDown as L_DatabaseArrowDown, DatabaseArrowUp as L_DatabaseArrowUp, DatabaseBackup as L_DatabaseBackup, DatabaseCheck as L_DatabaseCheck, DatabaseCog as L_DatabaseCog, DatabaseMinus as L_DatabaseMinus, DatabasePlus as L_DatabasePlus, DatabaseSearch as L_DatabaseSearch, DatabaseX as L_DatabaseX, DatabaseZap as L_DatabaseZap, DecimalsArrowLeft as L_DecimalsArrowLeft, DecimalsArrowRight as L_DecimalsArrowRight, Delete as L_Delete, Dessert as L_Dessert, DiagramFlowHorizontal as L_DiagramFlowHorizontal, DiagramFlowVertical as L_DiagramFlowVertical, DiagramSankey as L_DiagramSankey, Diameter as L_Diameter, Diamond as L_Diamond, DiamondMinus as L_DiamondMinus, DiamondPercent as L_DiamondPercent, DiamondPlus as L_DiamondPlus, Dice1 as L_Dice1, Dice2 as L_Dice2, Dice3 as L_Dice3, Dice4 as L_Dice4, Dice5 as L_Dice5, Dice6 as L_Dice6, Dices as L_Dices, Diff as L_Diff, Disc as L_Disc, Disc2 as L_Disc2, Disc3 as L_Disc3, DiscAlbum as L_DiscAlbum, DisplayPort as L_DisplayPort, Divide as L_Divide, Dna as L_Dna, DnaOff as L_DnaOff, Dock as L_Dock, Dog as L_Dog, Doghouse as L_Doghouse, DollarSign as L_DollarSign, Dome as L_Dome, Donut as L_Donut, DoorClosed as L_DoorClosed, DoorClosedCog as L_DoorClosedCog, DoorClosedLocked as L_DoorClosedLocked, DoorClosedPackage as L_DoorClosedPackage, DoorOpen as L_DoorOpen, DoorStairwell as L_DoorStairwell, Dot as L_Dot, Download as L_Download, DraftingCompass as L_DraftingCompass, Drama as L_Drama, Drill as L_Drill, Drone as L_Drone, Droplet as L_Droplet, DropletOff as L_DropletOff, Droplets as L_Droplets, Drum as L_Drum, Drumstick as L_Drumstick, Dumbbell as L_Dumbbell, Ear as L_Ear, EarOff as L_EarOff, Earbuds as L_Earbuds, EarbudsOff as L_EarbudsOff, Earth as L_Earth, EarthLock as L_EarthLock, Eclipse as L_Eclipse, Egg as L_Egg, EggFried as L_EggFried, EggOff as L_EggOff, EighthNote as L_EighthNote, EighthNotes as L_EighthNotes, Eject as L_Eject, Elevator as L_Elevator, Ellipse as L_Ellipse, Ellipsis as L_Ellipsis, EllipsisVertical as L_EllipsisVertical, EmiratiDirham as L_EmiratiDirham, Engine as L_Engine, Equal as L_Equal, EqualApproximately as L_EqualApproximately, EqualApproximatelyNot as L_EqualApproximatelyNot, EqualNot as L_EqualNot, Eraser as L_Eraser, EthernetPort as L_EthernetPort, Euro as L_Euro, EvCharger as L_EvCharger, ExclamationMark as L_ExclamationMark, Expand as L_Expand, ExternalLink as L_ExternalLink, Eye as L_Eye, EyeClosed as L_EyeClosed, EyeDashed as L_EyeDashed, EyeOff as L_EyeOff, FaceAngry as L_FaceAngry, FaceExpressionless as L_FaceExpressionless, FaceGrinning as L_FaceGrinning, FaceNeutral as L_FaceNeutral, FaceSlightlyFrowning as L_FaceSlightlyFrowning, FaceSlightlySmiling as L_FaceSlightlySmiling, FaceSlightlySmilingPlus as L_FaceSlightlySmilingPlus, Factory as L_Factory, Fan as L_Fan, FastForward as L_FastForward, Faucet as L_Faucet, Feather as L_Feather, Fence as L_Fence, FerrisWheel as L_FerrisWheel, File as L_File, FileArchive as L_FileArchive, FileAxis3d as L_FileAxis3d, FileBadge as L_FileBadge, FileBox as L_FileBox, FileBraces as L_FileBraces, FileBracesCorner as L_FileBracesCorner, FileChartColumn as L_FileChartColumn, FileChartColumnIncreasing as L_FileChartColumnIncreasing, FileChartLine as L_FileChartLine, FileChartPie as L_FileChartPie, FileCheck as L_FileCheck, FileCheckCorner as L_FileCheckCorner, FileClock as L_FileClock, FileCode as L_FileCode, FileCodeCorner as L_FileCodeCorner, FileCog as L_FileCog, FileDatabase as L_FileDatabase, FileDiff as L_FileDiff, FileDigit as L_FileDigit, FileDown as L_FileDown, FileExclamationPoint as L_FileExclamationPoint, FileHeadphone as L_FileHeadphone, FileHeart as L_FileHeart, FileImage as L_FileImage, FileInput as L_FileInput, FileKey as L_FileKey, FileLock as L_FileLock, FileMinus as L_FileMinus, FileMinusCorner as L_FileMinusCorner, FileMusic as L_FileMusic, FileOutput as L_FileOutput, FilePen as L_FilePen, FilePenLine as L_FilePenLine, FilePlay as L_FilePlay, FilePlus as L_FilePlus, FilePlusCorner as L_FilePlusCorner, FileQuestionMark as L_FileQuestionMark, FileScan as L_FileScan, FileSearch as L_FileSearch, FileSearchCorner as L_FileSearchCorner, FileSignal as L_FileSignal, FileSliders as L_FileSliders, FileSpreadsheet as L_FileSpreadsheet, FileStack as L_FileStack, FileSymlink as L_FileSymlink, FileTerminal as L_FileTerminal, FileText as L_FileText, FileTextSparkles as L_FileTextSparkles, FileType as L_FileType, FileTypeCorner as L_FileTypeCorner, FileUp as L_FileUp, FileUser as L_FileUser, FileVideoCamera as L_FileVideoCamera, FileVolume as L_FileVolume, FileX as L_FileX, FileXCorner as L_FileXCorner, Files as L_Files, Film as L_Film, FingerprintPattern as L_FingerprintPattern, FireExtinguisher as L_FireExtinguisher, Fish as L_Fish, FishOff as L_FishOff, FishSymbol as L_FishSymbol, FishingHook as L_FishingHook, FishingRod as L_FishingRod, Flag as L_Flag, FlagOff as L_FlagOff, FlagTriangleLeft as L_FlagTriangleLeft, FlagTriangleRight as L_FlagTriangleRight, Flame as L_Flame, FlameKindling as L_FlameKindling, Flashlight as L_Flashlight, FlashlightOff as L_FlashlightOff, FlaskConical as L_FlaskConical, FlaskConicalOff as L_FlaskConicalOff, FlaskRound as L_FlaskRound, Flower as L_Flower, Flower2 as L_Flower2, Focus as L_Focus, Folder as L_Folder, FolderArchive as L_FolderArchive, FolderBookmark as L_FolderBookmark, FolderCheck as L_FolderCheck, FolderClock as L_FolderClock, FolderClosed as L_FolderClosed, FolderCode as L_FolderCode, FolderCog as L_FolderCog, FolderDot as L_FolderDot, FolderDown as L_FolderDown, FolderGit as L_FolderGit, FolderGit2 as L_FolderGit2, FolderHeart as L_FolderHeart, FolderInput as L_FolderInput, FolderKanban as L_FolderKanban, FolderKey as L_FolderKey, FolderLock as L_FolderLock, FolderMinus as L_FolderMinus, FolderNetwork as L_FolderNetwork, FolderOpen as L_FolderOpen, FolderOpenDot as L_FolderOpenDot, FolderOutput as L_FolderOutput, FolderPen as L_FolderPen, FolderPlus as L_FolderPlus, FolderPlusCorner as L_FolderPlusCorner, FolderRoot as L_FolderRoot, FolderSearch as L_FolderSearch, FolderSearch2 as L_FolderSearch2, FolderSymlink as L_FolderSymlink, FolderSync as L_FolderSync, FolderTree as L_FolderTree, FolderUp as L_FolderUp, FolderUser as L_FolderUser, FolderUsers as L_FolderUsers, FolderX as L_FolderX, Folders as L_Folders, Football as L_Football, FootballHelmet as L_FootballHelmet, Footprints as L_Footprints, Forklift as L_Forklift, Form as L_Form, Forward as L_Forward, Frame as L_Frame, Fuel as L_Fuel, Fullscreen as L_Fullscreen, Funnel as L_Funnel, FunnelPlus as L_FunnelPlus, FunnelX as L_FunnelX, Galaxy as L_Galaxy, GalleryHorizontal as L_GalleryHorizontal, GalleryHorizontalEnd as L_GalleryHorizontalEnd, GalleryThumbnails as L_GalleryThumbnails, GalleryVertical as L_GalleryVertical, GalleryVerticalEnd as L_GalleryVerticalEnd, Gamepad as L_Gamepad, Gamepad2 as L_Gamepad2, GamepadDirectional as L_GamepadDirectional, GapHorizontal as L_GapHorizontal, GapVertical as L_GapVertical, Gauge as L_Gauge, Gavel as L_Gavel, Gem as L_Gem, GeorgianLari as L_GeorgianLari, Germ as L_Germ, GermOff as L_GermOff, Ghost as L_Ghost, Gift as L_Gift, GitBranch as L_GitBranch, GitBranchMinus as L_GitBranchMinus, GitBranchPlus as L_GitBranchPlus, GitCommitHorizontal as L_GitCommitHorizontal, GitCommitVertical as L_GitCommitVertical, GitCompare as L_GitCompare, GitCompareArrows as L_GitCompareArrows, GitFork as L_GitFork, GitGraph as L_GitGraph, GitMerge as L_GitMerge, GitMergeConflict as L_GitMergeConflict, GitPullRequest as L_GitPullRequest, GitPullRequestArrow as L_GitPullRequestArrow, GitPullRequestClosed as L_GitPullRequestClosed, GitPullRequestCreate as L_GitPullRequestCreate, GitPullRequestCreateArrow as L_GitPullRequestCreateArrow, GitPullRequestDraft as L_GitPullRequestDraft, GlassWater as L_GlassWater, Glasses as L_Glasses, Globe as L_Globe, GlobeBan as L_GlobeBan, GlobeCheck as L_GlobeCheck, GlobeClock as L_GlobeClock, GlobeCode as L_GlobeCode, GlobeLock as L_GlobeLock, GlobeOff as L_GlobeOff, GlobePlus as L_GlobePlus, GlobeX as L_GlobeX, Goal as L_Goal, GolfBall as L_GolfBall, Gpu as L_Gpu, GraduationCap as L_GraduationCap, Grape as L_Grape, GraphHub as L_GraphHub, GraphPath as L_GraphPath, GraphRing as L_GraphRing, GraphStar as L_GraphStar, Grid2x2 as L_Grid2x2, Grid2x2Check as L_Grid2x2Check, Grid2x2Plus as L_Grid2x2Plus, Grid2x2X as L_Grid2x2X, Grid3x2 as L_Grid3x2, Grid3x3 as L_Grid3x3, Grid3x3Off as L_Grid3x3Off, GridLines as L_GridLines, GridLinesHorizontal as L_GridLinesHorizontal, GridLinesVertical as L_GridLinesVertical, Grip as L_Grip, GripHorizontal as L_GripHorizontal, GripVertical as L_GripVertical, Groceries as L_Groceries, Group as L_Group, Guitar as L_Guitar, GuitarElectric as L_GuitarElectric, HalfNote as L_HalfNote, Ham as L_Ham, Hamburger as L_Hamburger, Hammer as L_Hammer, Hand as L_Hand, HandCoins as L_HandCoins, HandFist as L_HandFist, HandGrab as L_HandGrab, HandHeart as L_HandHeart, HandHelping as L_HandHelping, HandMetal as L_HandMetal, HandPlatter as L_HandPlatter, HandTruck as L_HandTruck, Handbag as L_Handbag, HandleBottomRight as L_HandleBottomRight, HandsFolded as L_HandsFolded, Handshake as L_Handshake, HardDrive as L_HardDrive, HardDriveDownload as L_HardDriveDownload, HardDriveUpload as L_HardDriveUpload, HardHat as L_HardHat, Hash as L_Hash, HatGlasses as L_HatGlasses, Haze as L_Haze, Hd as L_Hd, HdmiPort as L_HdmiPort, Heading1 as L_Heading1, Heading2 as L_Heading2, Heading3 as L_Heading3, Heading4 as L_Heading4, Heading5 as L_Heading5, Heading6 as L_Heading6, HeadphoneOff as L_HeadphoneOff, Headphones as L_Headphones, Headset as L_Headset, Heart as L_Heart, HeartCrack as L_HeartCrack, HeartHandshake as L_HeartHandshake, HeartMinus as L_HeartMinus, HeartOff as L_HeartOff, HeartPlus as L_HeartPlus, HeartPulse as L_HeartPulse, HeartX as L_HeartX, Heater as L_Heater, Helicopter as L_Helicopter, Hexagon as L_Hexagon, Highlighter as L_Highlighter, HikingStick as L_HikingStick, HockeyStick as L_HockeyStick, Hole as L_Hole, Hop as L_Hop, HopOff as L_HopOff, Hospital as L_Hospital, HotAirBalloon as L_HotAirBalloon, Hotel as L_Hotel, Hourglass as L_Hourglass, HourglassCog as L_HourglassCog, House as L_House, HouseArrowLeft as L_HouseArrowLeft, HouseArrowRight as L_HouseArrowRight, HouseCog as L_HouseCog, HouseHeart as L_HouseHeart, HousePlug as L_HousePlug, HousePlus as L_HousePlus, HousePlusCenter as L_HousePlusCenter, HouseWifi as L_HouseWifi, Houses as L_Houses, IceCreamBowl as L_IceCreamBowl, IceCreamCone as L_IceCreamCone, IceSkate as L_IceSkate, IdCard as L_IdCard, IdCardLanyard as L_IdCardLanyard, Image as L_Image, ImageDown as L_ImageDown, ImageMinus as L_ImageMinus, ImageOff as L_ImageOff, ImagePlay as L_ImagePlay, ImagePlus as L_ImagePlus, ImageSparkles as L_ImageSparkles, ImageUp as L_ImageUp, ImageUpscale as L_ImageUpscale, Images as L_Images, Import as L_Import, Inbox as L_Inbox, IndianRupee as L_IndianRupee, Infinity as L_Infinity, Info as L_Info, InspectionPanel as L_InspectionPanel, Italic as L_Italic, IterationCcw as L_IterationCcw, IterationCw as L_IterationCw, IvBag as L_IvBag, Jacket as L_Jacket, JapaneseYen as L_JapaneseYen, Joystick as L_Joystick, Kanban as L_Kanban, Kayak as L_Kayak, KazakhTenge as L_KazakhTenge, Key as L_Key, KeyRound as L_KeyRound, KeySquare as L_KeySquare, Keyboard as L_Keyboard, KeyboardMusic as L_KeyboardMusic, KeyboardOff as L_KeyboardOff, Lambda as L_Lambda, Lamp as L_Lamp, LampCeiling as L_LampCeiling, LampDesk as L_LampDesk, LampFloor as L_LampFloor, LampWallDown as L_LampWallDown, LampWallUp as L_LampWallUp, LandPlot as L_LandPlot, Landmark as L_Landmark, Languages as L_Languages, Laptop as L_Laptop, LaptopMinimal as L_LaptopMinimal, LaptopMinimalCheck as L_LaptopMinimalCheck, Laser as L_Laser, Lasso as L_Lasso, LassoSelect as L_LassoSelect, LayerArrowDown as L_LayerArrowDown, LayerArrowUp as L_LayerArrowUp, Layers as L_Layers, Layers2 as L_Layers2, LayersArrowDown as L_LayersArrowDown, LayersArrowUp as L_LayersArrowUp, LayersMinus as L_LayersMinus, LayersPlus as L_LayersPlus, LayoutArrowDown as L_LayoutArrowDown, LayoutArrowRight as L_LayoutArrowRight, LayoutDashboard as L_LayoutDashboard, LayoutFreeform as L_LayoutFreeform, LayoutGrid as L_LayoutGrid, LayoutGridCircles as L_LayoutGridCircles, LayoutGridPlus as L_LayoutGridPlus, LayoutList as L_LayoutList, LayoutPanelLeft as L_LayoutPanelLeft, LayoutPanelTop as L_LayoutPanelTop, LayoutTemplate as L_LayoutTemplate, Leaf as L_Leaf, LeafyGreen as L_LeafyGreen, Lectern as L_Lectern, Lens as L_Lens, LensConcave as L_LensConcave, LensConvex as L_LensConvex, LetterA as L_LetterA, LetterB as L_LetterB, LetterC as L_LetterC, LetterD as L_LetterD, LetterE as L_LetterE, LetterF as L_LetterF, LetterG as L_LetterG, LetterH as L_LetterH, LetterI as L_LetterI, LetterJ as L_LetterJ, LetterK as L_LetterK, LetterL as L_LetterL, LetterM as L_LetterM, LetterN as L_LetterN, LetterO as L_LetterO, LetterP as L_LetterP, LetterQ as L_LetterQ, LetterR as L_LetterR, LetterS as L_LetterS, LetterSpacing as L_LetterSpacing, LetterT as L_LetterT, LetterU as L_LetterU, LetterV as L_LetterV, LetterW as L_LetterW, LetterX as L_LetterX, LetterY as L_LetterY, LetterZ as L_LetterZ, Letters as L_Letters, Library as L_Library, LibraryBig as L_LibraryBig, LifeBuoy as L_LifeBuoy, Ligature as L_Ligature, Lightbulb as L_Lightbulb, LightbulbOff as L_LightbulbOff, Lighthouse as L_Lighthouse, LineDotBottomVertical as L_LineDotBottomVertical, LineDotLeftHorizontal as L_LineDotLeftHorizontal, LineDotRightHorizontal as L_LineDotRightHorizontal, LineDotTopVertical as L_LineDotTopVertical, LineHeight as L_LineHeight, LineSquiggle as L_LineSquiggle, LineStyle as L_LineStyle, Link as L_Link, LinkBroken as L_LinkBroken, LinkHorizontal as L_LinkHorizontal, LinkHorizontalBroken as L_LinkHorizontalBroken, LinkHorizontalOff as L_LinkHorizontalOff, LinkInterlocked as L_LinkInterlocked, LinkOff as L_LinkOff, List as L_List, ListCheck as L_ListCheck, ListChecks as L_ListChecks, ListChevronsDownUp as L_ListChevronsDownUp, ListChevronsUpDown as L_ListChevronsUpDown, ListClock as L_ListClock, ListCollapse as L_ListCollapse, ListEnd as L_ListEnd, ListFilter as L_ListFilter, ListFilterPlus as L_ListFilterPlus, ListIndentDecrease as L_ListIndentDecrease, ListIndentIncrease as L_ListIndentIncrease, ListMinus as L_ListMinus, ListMusic as L_ListMusic, ListOrdered as L_ListOrdered, ListPlus as L_ListPlus, ListRestart as L_ListRestart, ListSortAscending as L_ListSortAscending, ListSortDescending as L_ListSortDescending, ListStart as L_ListStart, ListTodo as L_ListTodo, ListTree as L_ListTree, ListVideo as L_ListVideo, ListX as L_ListX, ListXCorner as L_ListXCorner, Loader as L_Loader, LoaderCircle as L_LoaderCircle, LoaderPinwheel as L_LoaderPinwheel, Locate as L_Locate, LocateFixed as L_LocateFixed, LocateOff as L_LocateOff, Lock as L_Lock, LockKeyhole as L_LockKeyhole, LockKeyholeOpen as L_LockKeyholeOpen, LockOpen as L_LockOpen, LogIn as L_LogIn, LogOut as L_LogOut, Logs as L_Logs, Lollipop as L_Lollipop, Luggage as L_Luggage, Magnet as L_Magnet, Mail as L_Mail, MailBadge as L_MailBadge, MailCheck as L_MailCheck, MailClock as L_MailClock, MailDot as L_MailDot, MailExclamationPoint as L_MailExclamationPoint, MailMinus as L_MailMinus, MailOpen as L_MailOpen, MailPen as L_MailPen, MailPlus as L_MailPlus, MailQuestionMark as L_MailQuestionMark, MailSearch as L_MailSearch, MailSend as L_MailSend, MailX as L_MailX, Mailbox as L_Mailbox, Mails as L_Mails, Mango as L_Mango, Map as L_Map, MapMinus as L_MapMinus, MapPin as L_MapPin, MapPinCheck as L_MapPinCheck, MapPinCheckInside as L_MapPinCheckInside, MapPinHouse as L_MapPinHouse, MapPinMinus as L_MapPinMinus, MapPinMinusInside as L_MapPinMinusInside, MapPinOff as L_MapPinOff, MapPinPen as L_MapPinPen, MapPinPlus as L_MapPinPlus, MapPinPlusInside as L_MapPinPlusInside, MapPinSearch as L_MapPinSearch, MapPinX as L_MapPinX, MapPinXInside as L_MapPinXInside, MapPinned as L_MapPinned, MapPlus as L_MapPlus, Margin as L_Margin, MarginBottom as L_MarginBottom, MarginHorizontal as L_MarginHorizontal, MarginLeft as L_MarginLeft, MarginRight as L_MarginRight, MarginTop as L_MarginTop, MarginVertical as L_MarginVertical, Mars as L_Mars, MarsStroke as L_MarsStroke, Martini as L_Martini, Maximize as L_Maximize, Maximize2 as L_Maximize2, Medal as L_Medal, Megaphone as L_Megaphone, MegaphoneOff as L_MegaphoneOff, MemoryStick as L_MemoryStick, Menu as L_Menu, Merge as L_Merge, MessageCircle as L_MessageCircle, MessageCircleCheck as L_MessageCircleCheck, MessageCircleCode as L_MessageCircleCode, MessageCircleDashed as L_MessageCircleDashed, MessageCircleDashedCheck as L_MessageCircleDashedCheck, MessageCircleExclamationPoint as L_MessageCircleExclamationPoint, MessageCircleHeart as L_MessageCircleHeart, MessageCircleMore as L_MessageCircleMore, MessageCircleOff as L_MessageCircleOff, MessageCirclePlus as L_MessageCirclePlus, MessageCircleQuestionMark as L_MessageCircleQuestionMark, MessageCircleReply as L_MessageCircleReply, MessageCircleText as L_MessageCircleText, MessageCircleX as L_MessageCircleX, MessageSquare as L_MessageSquare, MessageSquareCheck as L_MessageSquareCheck, MessageSquareCode as L_MessageSquareCode, MessageSquareDashed as L_MessageSquareDashed, MessageSquareDiff as L_MessageSquareDiff, MessageSquareDot as L_MessageSquareDot, MessageSquareExclamationPoint as L_MessageSquareExclamationPoint, MessageSquareHeart as L_MessageSquareHeart, MessageSquareLock as L_MessageSquareLock, MessageSquareMore as L_MessageSquareMore, MessageSquareOff as L_MessageSquareOff, MessageSquarePlus as L_MessageSquarePlus, MessageSquareQuote as L_MessageSquareQuote, MessageSquareReply as L_MessageSquareReply, MessageSquareShare as L_MessageSquareShare, MessageSquareText as L_MessageSquareText, MessageSquareX as L_MessageSquareX, MessagesCircle as L_MessagesCircle, MessagesSquare as L_MessagesSquare, Metronome as L_Metronome, Mic as L_Mic, MicAudioLines as L_MicAudioLines, MicOff as L_MicOff, MicSignal as L_MicSignal, MicVocal as L_MicVocal, Microchip as L_Microchip, Microscope as L_Microscope, Microwave as L_Microwave, MidiPort as L_MidiPort, Milestone as L_Milestone, Milk as L_Milk, MilkOff as L_MilkOff, Minimize as L_Minimize, Minimize2 as L_Minimize2, Minus as L_Minus, MirrorRectangular as L_MirrorRectangular, MirrorRound as L_MirrorRound, Monitor as L_Monitor, MonitorActivity as L_MonitorActivity, MonitorCheck as L_MonitorCheck, MonitorCloud as L_MonitorCloud, MonitorCog as L_MonitorCog, MonitorDot as L_MonitorDot, MonitorDown as L_MonitorDown, MonitorOff as L_MonitorOff, MonitorPause as L_MonitorPause, MonitorPc as L_MonitorPc, MonitorPlay as L_MonitorPlay, MonitorSmartphone as L_MonitorSmartphone, MonitorSpeaker as L_MonitorSpeaker, MonitorStop as L_MonitorStop, MonitorUp as L_MonitorUp, MonitorX as L_MonitorX, Moon as L_Moon, MoonStar as L_MoonStar, Mop as L_Mop, MopSparkles as L_MopSparkles, Moped as L_Moped, Mosque as L_Mosque, Motorbike as L_Motorbike, MoundShovel as L_MoundShovel, Mountain as L_Mountain, MountainSnow as L_MountainSnow, Mouse as L_Mouse, MouseLeft as L_MouseLeft, MouseOff as L_MouseOff, MousePointer as L_MousePointer, MousePointer2 as L_MousePointer2, MousePointer2Off as L_MousePointer2Off, MousePointerBan as L_MousePointerBan, MousePointerClick as L_MousePointerClick, MouseRight as L_MouseRight, Mouth as L_Mouth, MouthOff as L_MouthOff, Move as L_Move, Move3d as L_Move3d, MoveDiagonal as L_MoveDiagonal, MoveDiagonal2 as L_MoveDiagonal2, MoveDown as L_MoveDown, MoveDownLeft as L_MoveDownLeft, MoveDownRight as L_MoveDownRight, MoveHorizontal as L_MoveHorizontal, MoveLeft as L_MoveLeft, MoveRight as L_MoveRight, MoveUp as L_MoveUp, MoveUpLeft as L_MoveUpLeft, MoveUpRight as L_MoveUpRight, MoveVertical as L_MoveVertical, Navigation as L_Navigation, NavigationOff as L_NavigationOff, NavigationVertical as L_NavigationVertical, NavigationVerticalOff as L_NavigationVerticalOff, NepaliRupee as L_NepaliRupee, Network as L_Network, Newspaper as L_Newspaper, Nfc as L_Nfc, NigerianNaira as L_NigerianNaira, NonBinary as L_NonBinary, Notebook as L_Notebook, NotebookDot as L_NotebookDot, NotebookPen as L_NotebookPen, NotebookTabs as L_NotebookTabs, NotebookText as L_NotebookText, NotepadText as L_NotepadText, NotepadTextDashed as L_NotepadTextDashed, Numbers as L_Numbers, Nut as L_Nut, NutOff as L_NutOff, Octagon as L_Octagon, OctagonExclamationPoint as L_OctagonExclamationPoint, OctagonMinus as L_OctagonMinus, OctagonPause as L_OctagonPause, OctagonX as L_OctagonX, Omega as L_Omega, Opacity as L_Opacity, Option as L_Option, Orbit as L_Orbit, Origami as L_Origami, Package as L_Package, Package2 as L_Package2, PackageArrowBendUpLeft as L_PackageArrowBendUpLeft, PackageCheck as L_PackageCheck, PackageMinus as L_PackageMinus, PackageOpen as L_PackageOpen, PackagePen as L_PackagePen, PackagePlus as L_PackagePlus, PackageQuestionMark as L_PackageQuestionMark, PackageSearch as L_PackageSearch, PackageX as L_PackageX, PaintBucket as L_PaintBucket, PaintGun as L_PaintGun, PaintRoller as L_PaintRoller, Paintbrush as L_Paintbrush, PaintbrushVertical as L_PaintbrushVertical, Palette as L_Palette, Panda as L_Panda, PanelBottom as L_PanelBottom, PanelBottomClose as L_PanelBottomClose, PanelBottomDashed as L_PanelBottomDashed, PanelBottomOpen as L_PanelBottomOpen, PanelLeft as L_PanelLeft, PanelLeftClose as L_PanelLeftClose, PanelLeftDashed as L_PanelLeftDashed, PanelLeftOpen as L_PanelLeftOpen, PanelLeftRightDashed as L_PanelLeftRightDashed, PanelRight as L_PanelRight, PanelRightClose as L_PanelRightClose, PanelRightDashed as L_PanelRightDashed, PanelRightOpen as L_PanelRightOpen, PanelTop as L_PanelTop, PanelTopBottomDashed as L_PanelTopBottomDashed, PanelTopClose as L_PanelTopClose, PanelTopDashed as L_PanelTopDashed, PanelTopOpen as L_PanelTopOpen, PanelsLeftBottom as L_PanelsLeftBottom, PanelsRightBottom as L_PanelsRightBottom, PanelsTopLeft as L_PanelsTopLeft, PaperBag as L_PaperBag, Paperclip as L_Paperclip, Parasol as L_Parasol, Parentheses as L_Parentheses, Park as L_Park, ParkingMeter as L_ParkingMeter, PartyPopper as L_PartyPopper, Pause as L_Pause, PawPrint as L_PawPrint, PcCase as L_PcCase, Pen as L_Pen, PenLine as L_PenLine, PenOff as L_PenOff, PenTool as L_PenTool, Pencil as L_Pencil, PencilLine as L_PencilLine, PencilOff as L_PencilOff, PencilRuler as L_PencilRuler, PencilSparkles as L_PencilSparkles, Pentagon as L_Pentagon, Percent as L_Percent, PerfumeBottle as L_PerfumeBottle, Person as L_Person, PersonArmsSpread as L_PersonArmsSpread, PersonCycling as L_PersonCycling, PersonEllipse as L_PersonEllipse, PersonHeight as L_PersonHeight, PersonRunning as L_PersonRunning, PersonSitting as L_PersonSitting, PersonSwimming as L_PersonSwimming, PersonWalking as L_PersonWalking, PersonWalkingCane as L_PersonWalkingCane, PersonWalkingStick as L_PersonWalkingStick, PersonWheelchair as L_PersonWheelchair, PersonWheelchairMobility as L_PersonWheelchairMobility, PersonsHoldingHands as L_PersonsHoldingHands, Phi as L_Phi, PhilippinePeso as L_PhilippinePeso, Phone as L_Phone, PhoneCall as L_PhoneCall, PhoneForwarded as L_PhoneForwarded, PhoneIncoming as L_PhoneIncoming, PhoneLog as L_PhoneLog, PhoneMissed as L_PhoneMissed, PhoneOff as L_PhoneOff, PhoneOutgoing as L_PhoneOutgoing, Pi as L_Pi, Piano as L_Piano, Pickaxe as L_Pickaxe, PictureInPicture as L_PictureInPicture, PictureInPicture2 as L_PictureInPicture2, PiggyBank as L_PiggyBank, Pilcrow as L_Pilcrow, PilcrowLeft as L_PilcrowLeft, PilcrowRight as L_PilcrowRight, Pill as L_Pill, PillBottle as L_PillBottle, Pin as L_Pin, PinOff as L_PinOff, Pipette as L_Pipette, Pizza as L_Pizza, Plane as L_Plane, PlaneLanding as L_PlaneLanding, PlaneOff as L_PlaneOff, PlaneTakeoff as L_PlaneTakeoff, PlantPot as L_PlantPot, Play as L_Play, PlayOff as L_PlayOff, PlayingCard as L_PlayingCard, PlayingCards as L_PlayingCards, PlayingCardsFan as L_PlayingCardsFan, Plug as L_Plug, Plug2 as L_Plug2, PlugZap as L_PlugZap, Plus as L_Plus, PocketKnife as L_PocketKnife, Podium as L_Podium, Pointer as L_Pointer, PointerOff as L_PointerOff, Popcorn as L_Popcorn, Popsicle as L_Popsicle, PoundSterling as L_PoundSterling, Power as L_Power, PowerOff as L_PowerOff, Presentation as L_Presentation, Printer as L_Printer, Printer3d as L_Printer3d, PrinterCheck as L_PrinterCheck, PrinterX as L_PrinterX, Projector as L_Projector, Proportions as L_Proportions, Puzzle as L_Puzzle, Pyramid as L_Pyramid, QrCode as L_QrCode, QuestionMark as L_QuestionMark, Quote as L_Quote, Rabbit as L_Rabbit, Radar as L_Radar, Radiation as L_Radiation, Radical as L_Radical, Radio as L_Radio, RadioOff as L_RadioOff, RadioReceiver as L_RadioReceiver, RadioTower as L_RadioTower, Radius as L_Radius, Rainbow as L_Rainbow, Rat as L_Rat, Ratio as L_Ratio, Receipt as L_Receipt, ReceiptCent as L_ReceiptCent, ReceiptEuro as L_ReceiptEuro, ReceiptIndianRupee as L_ReceiptIndianRupee, ReceiptJapaneseYen as L_ReceiptJapaneseYen, ReceiptPoundSterling as L_ReceiptPoundSterling, ReceiptRussianRuble as L_ReceiptRussianRuble, ReceiptSwissFranc as L_ReceiptSwissFranc, ReceiptText as L_ReceiptText, ReceiptTurkishLira as L_ReceiptTurkishLira, RectangleCircle as L_RectangleCircle, RectangleEllipsis as L_RectangleEllipsis, RectangleGoggles as L_RectangleGoggles, RectangleHorizontal as L_RectangleHorizontal, RectangleHorizontalPlay as L_RectangleHorizontalPlay, RectangleHorizontalPlus as L_RectangleHorizontalPlus, RectangleVertical as L_RectangleVertical, RectangleVerticalArrowDown as L_RectangleVerticalArrowDown, Recycle as L_Recycle, Redo as L_Redo, Redo2 as L_Redo2, RedoDot as L_RedoDot, RefreshCcw as L_RefreshCcw, RefreshCcwDot as L_RefreshCcwDot, RefreshCw as L_RefreshCw, RefreshCwOff as L_RefreshCwOff, Refrigerator as L_Refrigerator, Regex as L_Regex, RemoveFormatting as L_RemoveFormatting, Repeat as L_Repeat, Repeat1 as L_Repeat1, Repeat2 as L_Repeat2, RepeatOff as L_RepeatOff, Replace as L_Replace, ReplaceAll as L_ReplaceAll, Reply as L_Reply, ReplyAll as L_ReplyAll, Rewind as L_Rewind, Ribbon as L_Ribbon, Road as L_Road, RobotArm as L_RobotArm, RobotVacuum as L_RobotVacuum, Rocket as L_Rocket, RockingChair as L_RockingChair, RollerCoaster as L_RollerCoaster, Rose as L_Rose, Rotate3d as L_Rotate3d, RotateCcw as L_RotateCcw, RotateCcwClock as L_RotateCcwClock, RotateCcwKey as L_RotateCcwKey, RotateCcwSquare as L_RotateCcwSquare, RotateCw as L_RotateCw, RotateCwClock as L_RotateCwClock, RotateCwFadingClock as L_RotateCwFadingClock, RotateCwSquare as L_RotateCwSquare, Route as L_Route, RouteArrowRight as L_RouteArrowRight, RouteOff as L_RouteOff, Router as L_Router, Rows2 as L_Rows2, Rows2PlusBottom as L_Rows2PlusBottom, Rows2PlusTop as L_Rows2PlusTop, Rows3 as L_Rows3, Rows4 as L_Rows4, Rss as L_Rss, RugbyBall as L_RugbyBall, Ruler as L_Ruler, RulerDimensionLine as L_RulerDimensionLine, RussianRuble as L_RussianRuble, Sailboat as L_Sailboat, Salad as L_Salad, Sandwich as L_Sandwich, Satellite as L_Satellite, SatelliteDish as L_SatelliteDish, SaudiRiyal as L_SaudiRiyal, Save as L_Save, SaveAll as L_SaveAll, SaveCheck as L_SaveCheck, SaveOff as L_SaveOff, SavePen as L_SavePen, SavePlus as L_SavePlus, Scale as L_Scale, Scale3d as L_Scale3d, Scaling as L_Scaling, Scan as L_Scan, ScanBarcode as L_ScanBarcode, ScanBox as L_ScanBox, ScanEye as L_ScanEye, ScanFace as L_ScanFace, ScanHeart as L_ScanHeart, ScanLine as L_ScanLine, ScanQrCode as L_ScanQrCode, ScanSearch as L_ScanSearch, ScanSquare as L_ScanSquare, ScanText as L_ScanText, School as L_School, Scissors as L_Scissors, ScissorsLineDashed as L_ScissorsLineDashed, Scooter as L_Scooter, ScratchBlocks as L_ScratchBlocks, ScreenShare as L_ScreenShare, ScreenShareOff as L_ScreenShareOff, Screw as L_Screw, Screwdriver as L_Screwdriver, Scroll as L_Scroll, ScrollText as L_ScrollText, Search as L_Search, SearchCheck as L_SearchCheck, SearchCode as L_SearchCode, SearchExclamationPoint as L_SearchExclamationPoint, SearchSlash as L_SearchSlash, SearchSparkles as L_SearchSparkles, SearchX as L_SearchX, Section as L_Section, Send as L_Send, SendHorizontal as L_SendHorizontal, SendToBack as L_SendToBack, SeparatorHorizontal as L_SeparatorHorizontal, SeparatorVertical as L_SeparatorVertical, Server as L_Server, ServerCog as L_ServerCog, ServerCrash as L_ServerCrash, ServerNas as L_ServerNas, ServerOff as L_ServerOff, ServerPlus as L_ServerPlus, Settings as L_Settings, Settings2 as L_Settings2, Shapes as L_Shapes, Share as L_Share, Share2 as L_Share2, Sheet as L_Sheet, Shell as L_Shell, ShelvingUnit as L_ShelvingUnit, Shield as L_Shield, ShieldBan as L_ShieldBan, ShieldCheck as L_ShieldCheck, ShieldCog as L_ShieldCog, ShieldCogCorner as L_ShieldCogCorner, ShieldEllipsis as L_ShieldEllipsis, ShieldExclamationPoint as L_ShieldExclamationPoint, ShieldHalf as L_ShieldHalf, ShieldHouse as L_ShieldHouse, ShieldKeyhole as L_ShieldKeyhole, ShieldLock as L_ShieldLock, ShieldMinus as L_ShieldMinus, ShieldOff as L_ShieldOff, ShieldPlus as L_ShieldPlus, ShieldQuestionMark as L_ShieldQuestionMark, ShieldUser as L_ShieldUser, ShieldX as L_ShieldX, Ship as L_Ship, ShipCargo as L_ShipCargo, ShipWheel as L_ShipWheel, Shirt as L_Shirt, ShoppingBag as L_ShoppingBag, ShoppingBasket as L_ShoppingBasket, ShoppingCart as L_ShoppingCart, ShoppingCartMinus as L_ShoppingCartMinus, ShoppingCartPlus as L_ShoppingCartPlus, Shovel as L_Shovel, ShowerHead as L_ShowerHead, Shredder as L_Shredder, Shrimp as L_Shrimp, ShrimpOff as L_ShrimpOff, Shrink as L_Shrink, Shrub as L_Shrub, Shuffle as L_Shuffle, Shuttlecock as L_Shuttlecock, Sigma as L_Sigma, Signal as L_Signal, SignalHigh as L_SignalHigh, SignalLow as L_SignalLow, SignalMedium as L_SignalMedium, SignalZero as L_SignalZero, Signature as L_Signature, Signpost as L_Signpost, SignpostBig as L_SignpostBig, Siren as L_Siren, SirenOff as L_SirenOff, SixteenthNotes as L_SixteenthNotes, SkipBack as L_SkipBack, SkipForward as L_SkipForward, Skull as L_Skull, Slash as L_Slash, Slice as L_Slice, SlidersHorizontal as L_SlidersHorizontal, SlidersVertical as L_SlidersVertical, Smartphone as L_Smartphone, SmartphoneCharging as L_SmartphoneCharging, SmartphoneNfc as L_SmartphoneNfc, SmartphoneUserRound as L_SmartphoneUserRound, Snail as L_Snail, Snowflake as L_Snowflake, SoapDispenserDroplet as L_SoapDispenserDroplet, Sofa as L_Sofa, SolarPanel as L_SolarPanel, Soup as L_Soup, Space as L_Space, Spade as L_Spade, Sparkle as L_Sparkle, Sparkles as L_Sparkles, Speaker as L_Speaker, Speech as L_Speech, SpellCheck as L_SpellCheck, SpellCheck2 as L_SpellCheck2, Spline as L_Spline, SplinePointer as L_SplinePointer, Split as L_Split, Spool as L_Spool, SportShoe as L_SportShoe, Spotlight as L_Spotlight, SprayCan as L_SprayCan, Sprout as L_Sprout, Square as L_Square, SquareActivity as L_SquareActivity, SquareArrowDown as L_SquareArrowDown, SquareArrowDownEnter as L_SquareArrowDownEnter, SquareArrowDownExit as L_SquareArrowDownExit, SquareArrowDownLeft as L_SquareArrowDownLeft, SquareArrowDownLeftEnter as L_SquareArrowDownLeftEnter, SquareArrowDownLeftExit as L_SquareArrowDownLeftExit, SquareArrowDownRight as L_SquareArrowDownRight, SquareArrowDownRightEnter as L_SquareArrowDownRightEnter, SquareArrowDownRightExit as L_SquareArrowDownRightExit, SquareArrowLeft as L_SquareArrowLeft, SquareArrowLeftEnter as L_SquareArrowLeftEnter, SquareArrowLeftExit as L_SquareArrowLeftExit, SquareArrowRight as L_SquareArrowRight, SquareArrowRightEnter as L_SquareArrowRightEnter, SquareArrowRightExit as L_SquareArrowRightExit, SquareArrowUp as L_SquareArrowUp, SquareArrowUpEnter as L_SquareArrowUpEnter, SquareArrowUpExit as L_SquareArrowUpExit, SquareArrowUpLeft as L_SquareArrowUpLeft, SquareArrowUpLeftEnter as L_SquareArrowUpLeftEnter, SquareArrowUpLeftExit as L_SquareArrowUpLeftExit, SquareArrowUpRight as L_SquareArrowUpRight, SquareArrowUpRightEnter as L_SquareArrowUpRightEnter, SquareArrowUpRightExit as L_SquareArrowUpRightExit, SquareAsterisk as L_SquareAsterisk, SquareAxisDashedHorizontal as L_SquareAxisDashedHorizontal, SquareAxisDashedVertical as L_SquareAxisDashedVertical, SquareAxisHorizontal as L_SquareAxisHorizontal, SquareAxisVertical as L_SquareAxisVertical, SquareBookmark as L_SquareBookmark, SquareBottomDashedScissors as L_SquareBottomDashedScissors, SquareChartGantt as L_SquareChartGantt, SquareCheck as L_SquareCheck, SquareCheckBig as L_SquareCheckBig, SquareChevronDown as L_SquareChevronDown, SquareChevronLeft as L_SquareChevronLeft, SquareChevronRight as L_SquareChevronRight, SquareChevronUp as L_SquareChevronUp, SquareChevronsDown as L_SquareChevronsDown, SquareChevronsLeft as L_SquareChevronsLeft, SquareChevronsRight as L_SquareChevronsRight, SquareChevronsUp as L_SquareChevronsUp, SquareCode as L_SquareCode, SquareDashed as L_SquareDashed, SquareDashedBottom as L_SquareDashedBottom, SquareDashedBottomCode as L_SquareDashedBottomCode, SquareDashedKanban as L_SquareDashedKanban, SquareDashedMousePointer as L_SquareDashedMousePointer, SquareDashedPlus as L_SquareDashedPlus, SquareDashedSearch as L_SquareDashedSearch, SquareDashedText as L_SquareDashedText, SquareDashedTopSolid as L_SquareDashedTopSolid, SquareDashedX as L_SquareDashedX, SquareDashedXCorner as L_SquareDashedXCorner, SquareDimensions as L_SquareDimensions, SquareDivide as L_SquareDivide, SquareDot as L_SquareDot, SquareEqual as L_SquareEqual, SquareExclamationPoint as L_SquareExclamationPoint, SquareFunction as L_SquareFunction, SquareKanban as L_SquareKanban, SquareKanbanPlus as L_SquareKanbanPlus, SquareLetterA as L_SquareLetterA, SquareLetterB as L_SquareLetterB, SquareLetterC as L_SquareLetterC, SquareLetterD as L_SquareLetterD, SquareLetterE as L_SquareLetterE, SquareLetterF as L_SquareLetterF, SquareLetterG as L_SquareLetterG, SquareLetterH as L_SquareLetterH, SquareLetterI as L_SquareLetterI, SquareLetterJ as L_SquareLetterJ, SquareLetterK as L_SquareLetterK, SquareLetterL as L_SquareLetterL, SquareLetterM as L_SquareLetterM, SquareLetterN as L_SquareLetterN, SquareLetterO as L_SquareLetterO, SquareLetterP as L_SquareLetterP, SquareLetterPOff as L_SquareLetterPOff, SquareLetterQ as L_SquareLetterQ, SquareLetterR as L_SquareLetterR, SquareLetterS as L_SquareLetterS, SquareLetterT as L_SquareLetterT, SquareLetterU as L_SquareLetterU, SquareLetterV as L_SquareLetterV, SquareLetterW as L_SquareLetterW, SquareLetterX as L_SquareLetterX, SquareLetterY as L_SquareLetterY, SquareLetterZ as L_SquareLetterZ, SquareLibrary as L_SquareLibrary, SquareList as L_SquareList, SquareMenu as L_SquareMenu, SquareMinus as L_SquareMinus, SquareMousePointer as L_SquareMousePointer, SquareOff as L_SquareOff, SquarePadding as L_SquarePadding, SquarePaddingBottom as L_SquarePaddingBottom, SquarePaddingHorizontal as L_SquarePaddingHorizontal, SquarePaddingLeft as L_SquarePaddingLeft, SquarePaddingRight as L_SquarePaddingRight, SquarePaddingTop as L_SquarePaddingTop, SquarePaddingVertical as L_SquarePaddingVertical, SquarePause as L_SquarePause, SquarePen as L_SquarePen, SquarePercent as L_SquarePercent, SquarePi as L_SquarePi, SquarePilcrow as L_SquarePilcrow, SquarePlay as L_SquarePlay, SquarePlus as L_SquarePlus, SquarePlusCorner as L_SquarePlusCorner, SquarePower as L_SquarePower, SquareRadical as L_SquareRadical, SquareRoundCorner as L_SquareRoundCorner, SquareScissors as L_SquareScissors, SquareSigma as L_SquareSigma, SquareSlash as L_SquareSlash, SquareSparkles as L_SquareSparkles, SquareSquare as L_SquareSquare, SquareStack as L_SquareStack, SquareStar as L_SquareStar, SquareStop as L_SquareStop, SquareTerminal as L_SquareTerminal, SquareText as L_SquareText, SquareTextAlignBottomCenter as L_SquareTextAlignBottomCenter, SquareTextAlignBottomLeft as L_SquareTextAlignBottomLeft, SquareTextAlignBottomRight as L_SquareTextAlignBottomRight, SquareTextAlignMiddleCenter as L_SquareTextAlignMiddleCenter, SquareTextAlignMiddleLeft as L_SquareTextAlignMiddleLeft, SquareTextAlignMiddleRight as L_SquareTextAlignMiddleRight, SquareTextAlignTopCenter as L_SquareTextAlignTopCenter, SquareTextAlignTopLeft as L_SquareTextAlignTopLeft, SquareTextAlignTopRight as L_SquareTextAlignTopRight, SquareUser as L_SquareUser, SquareUserRound as L_SquareUserRound, SquareX as L_SquareX, SquaresExclude as L_SquaresExclude, SquaresIntersect as L_SquaresIntersect, SquaresSubtract as L_SquaresSubtract, SquaresUnite as L_SquaresUnite, Squircle as L_Squircle, SquircleDashed as L_SquircleDashed, Squirrel as L_Squirrel, StairsArrowDownLeft as L_StairsArrowDownLeft, StairsArrowUpRight as L_StairsArrowUpRight, Stamp as L_Stamp, Star as L_Star, StarCheck as L_StarCheck, StarHalf as L_StarHalf, StarMinus as L_StarMinus, StarOff as L_StarOff, StarPlus as L_StarPlus, StarX as L_StarX, SteeringWheel as L_SteeringWheel, StepBack as L_StepBack, StepForward as L_StepForward, Stethoscope as L_Stethoscope, Sticker as L_Sticker, StickyNote as L_StickyNote, StickyNoteCheck as L_StickyNoteCheck, StickyNoteMinus as L_StickyNoteMinus, StickyNoteOff as L_StickyNoteOff, StickyNotePlus as L_StickyNotePlus, StickyNoteX as L_StickyNoteX, StickyNotes as L_StickyNotes, Stone as L_Stone, Store as L_Store, StretchHorizontal as L_StretchHorizontal, StretchVertical as L_StretchVertical, Strikethrough as L_Strikethrough, StrokeLineCapButt as L_StrokeLineCapButt, StrokeLineCapRound as L_StrokeLineCapRound, StrokeLineCapSquare as L_StrokeLineCapSquare, StrokeLineJoinBevel as L_StrokeLineJoinBevel, StrokeLineJoinMiter as L_StrokeLineJoinMiter, StrokeLineJoinRound as L_StrokeLineJoinRound, StrokeWidth as L_StrokeWidth, Subscript as L_Subscript, Summary as L_Summary, Sun as L_Sun, SunDim as L_SunDim, SunMedium as L_SunMedium, SunMoon as L_SunMoon, SunSnow as L_SunSnow, Sunrise as L_Sunrise, Sunset as L_Sunset, Superscript as L_Superscript, SwatchBook as L_SwatchBook, SwissFranc as L_SwissFranc, SwitchCamera as L_SwitchCamera, Sword as L_Sword, Swords as L_Swords, Syringe as L_Syringe, Table as L_Table, Table2 as L_Table2, TableCellsMerge as L_TableCellsMerge, TableCellsSplit as L_TableCellsSplit, TableColumnsSplit as L_TableColumnsSplit, TableOfContents as L_TableOfContents, TableProperties as L_TableProperties, TableRowsSplit as L_TableRowsSplit, TableTennis as L_TableTennis, Tablet as L_Tablet, TabletSmartphone as L_TabletSmartphone, Tablets as L_Tablets, Tag as L_Tag, TagPlus as L_TagPlus, TagX as L_TagX, Tags as L_Tags, Tally1 as L_Tally1, Tally2 as L_Tally2, Tally3 as L_Tally3, Tally4 as L_Tally4, Tally5 as L_Tally5, Tangent as L_Tangent, Target as L_Target, Telescope as L_Telescope, TennisBall as L_TennisBall, Tent as L_Tent, TentTree as L_TentTree, Terminal as L_Terminal, TestTube as L_TestTube, TestTubeDiagonal as L_TestTubeDiagonal, TestTubes as L_TestTubes, TextAlignCenter as L_TextAlignCenter, TextAlignEnd as L_TextAlignEnd, TextAlignJustify as L_TextAlignJustify, TextAlignJustifyCenter as L_TextAlignJustifyCenter, TextAlignJustifyEnd as L_TextAlignJustifyEnd, TextAlignJustifyStart as L_TextAlignJustifyStart, TextAlignStart as L_TextAlignStart, TextCursor as L_TextCursor, TextCursorInput as L_TextCursorInput, TextInitial as L_TextInitial, TextPen as L_TextPen, TextQuote as L_TextQuote, TextSearch as L_TextSearch, TextWrap as L_TextWrap, Theater as L_Theater, Thermometer as L_Thermometer, ThermometerSnowflake as L_ThermometerSnowflake, ThermometerSun as L_ThermometerSun, ThumbsDown as L_ThumbsDown, ThumbsUp as L_ThumbsUp, TicTacToe as L_TicTacToe, Ticket as L_Ticket, TicketCheck as L_TicketCheck, TicketMinus as L_TicketMinus, TicketPercent as L_TicketPercent, TicketPlus as L_TicketPlus, TicketSlash as L_TicketSlash, TicketX as L_TicketX, Tickets as L_Tickets, TicketsPlane as L_TicketsPlane, Timeline as L_Timeline, Timer as L_Timer, TimerOff as L_TimerOff, TimerReset as L_TimerReset, ToggleLeft as L_ToggleLeft, ToggleRight as L_ToggleRight, Toilet as L_Toilet, Tombstone as L_Tombstone, ToolCase as L_ToolCase, Toolbox as L_Toolbox, Toothbrush as L_Toothbrush, ToothbrushSparkles as L_ToothbrushSparkles, Tornado as L_Tornado, Torus as L_Torus, Touchpad as L_Touchpad, TouchpadOff as L_TouchpadOff, TowelRack as L_TowelRack, TowerControl as L_TowerControl, ToyBrick as L_ToyBrick, Tractor as L_Tractor, TrafficCone as L_TrafficCone, Trailer as L_Trailer, TrainFront as L_TrainFront, TrainFrontTunnel as L_TrainFrontTunnel, TrainHighSpeed as L_TrainHighSpeed, TrainTrack as L_TrainTrack, TramFront as L_TramFront, Transgender as L_Transgender, Trash as L_Trash, TrashLeaf as L_TrashLeaf, TrashOff as L_TrashOff, TreeDeciduous as L_TreeDeciduous, TreePalm as L_TreePalm, TreePine as L_TreePine, Trees as L_Trees, TrendingDown as L_TrendingDown, TrendingUp as L_TrendingUp, TrendingUpDown as L_TrendingUpDown, Triangle as L_Triangle, TriangleDashed as L_TriangleDashed, TriangleExclamationPoint as L_TriangleExclamationPoint, TriangleRight as L_TriangleRight, Trophy as L_Trophy, Truck as L_Truck, TruckElectric as L_TruckElectric, TubeLotion as L_TubeLotion, TurkishLira as L_TurkishLira, Turntable as L_Turntable, Turtle as L_Turtle, Tv as L_Tv, TvMinimal as L_TvMinimal, TvMinimalPlay as L_TvMinimalPlay, Type as L_Type, TypeOutline as L_TypeOutline, Umbrella as L_Umbrella, UmbrellaOff as L_UmbrellaOff, Underline as L_Underline, Undo as L_Undo, Undo2 as L_Undo2, UndoDot as L_UndoDot, Ungroup as L_Ungroup, University as L_University, Unplug as L_Unplug, Upload as L_Upload, Usb as L_Usb, UsbCPort as L_UsbCPort, User as L_User, UserCheck as L_UserCheck, UserCog as L_UserCog, UserExclamationPoint as L_UserExclamationPoint, UserGroup as L_UserGroup, UserKey as L_UserKey, UserLock as L_UserLock, UserMinus as L_UserMinus, UserPen as L_UserPen, UserPlus as L_UserPlus, UserRound as L_UserRound, UserRoundArrowLeft as L_UserRoundArrowLeft, UserRoundCheck as L_UserRoundCheck, UserRoundClock as L_UserRoundClock, UserRoundCog as L_UserRoundCog, UserRoundExclamationPoint as L_UserRoundExclamationPoint, UserRoundGroup as L_UserRoundGroup, UserRoundKey as L_UserRoundKey, UserRoundMinus as L_UserRoundMinus, UserRoundPen as L_UserRoundPen, UserRoundPlus as L_UserRoundPlus, UserRoundSearch as L_UserRoundSearch, UserRoundShield as L_UserRoundShield, UserRoundStar as L_UserRoundStar, UserRoundStethoscope as L_UserRoundStethoscope, UserRoundX as L_UserRoundX, UserSearch as L_UserSearch, UserShield as L_UserShield, UserStar as L_UserStar, UserX as L_UserX, Users as L_Users, UsersCollaboration as L_UsersCollaboration, UsersRound as L_UsersRound, UsersRoundCollaboration as L_UsersRoundCollaboration, Utensils as L_Utensils, UtensilsCrossed as L_UtensilsCrossed, UtilityPole as L_UtilityPole, Van as L_Van, Variable as L_Variable, Vault as L_Vault, VectorPolygon as L_VectorPolygon, VectorSquare as L_VectorSquare, Vegan as L_Vegan, VenetianMask as L_VenetianMask, Venus as L_Venus, VenusAndMars as L_VenusAndMars, Vibrate as L_Vibrate, VibrateOff as L_VibrateOff, Video as L_Video, VideoOff as L_VideoOff, Videotape as L_Videotape, View as L_View, Virus as L_Virus, VirusOff as L_VirusOff, Voicemail as L_Voicemail, Volleyball as L_Volleyball, Volume as L_Volume, Volume1 as L_Volume1, Volume2 as L_Volume2, VolumeOff as L_VolumeOff, VolumeX as L_VolumeX, Vote as L_Vote, Wallet as L_Wallet, WalletCards as L_WalletCards, WalletMinimal as L_WalletMinimal, Wallpaper as L_Wallpaper, Wand as L_Wand, WandSparkles as L_WandSparkles, Warehouse as L_Warehouse, WarehouseWaves as L_WarehouseWaves, WashingMachine as L_WashingMachine, Watch as L_Watch, WavesArrowDown as L_WavesArrowDown, WavesArrowUp as L_WavesArrowUp, WavesHorizontal as L_WavesHorizontal, WavesLadder as L_WavesLadder, WavesVertical as L_WavesVertical, Waypoints as L_Waypoints, Webcam as L_Webcam, WebcamOff as L_WebcamOff, Webhook as L_Webhook, WebhookOff as L_WebhookOff, Weight as L_Weight, WeightTilde as L_WeightTilde, Wheat as L_Wheat, WheatOff as L_WheatOff, Whistle as L_Whistle, WholeWord as L_WholeWord, Wifi as L_Wifi, WifiCog as L_WifiCog, WifiHigh as L_WifiHigh, WifiLock as L_WifiLock, WifiLow as L_WifiLow, WifiOff as L_WifiOff, WifiPen as L_WifiPen, WifiSync as L_WifiSync, WifiZero as L_WifiZero, Wind as L_Wind, WindArrowDown as L_WindArrowDown, WindArrowUp as L_WindArrowUp, Wine as L_Wine, WineOff as L_WineOff, Workflow as L_Workflow, Worm as L_Worm, Wrench as L_Wrench, WrenchOff as L_WrenchOff, X as L_X, XLineTop as L_XLineTop, Zap as L_Zap, ZapOff as L_ZapOff, ZodiacAquarius as L_ZodiacAquarius, ZodiacAries as L_ZodiacAries, ZodiacCancer as L_ZodiacCancer, ZodiacCapricorn as L_ZodiacCapricorn, ZodiacGemini as L_ZodiacGemini, ZodiacLeo as L_ZodiacLeo, ZodiacLibra as L_ZodiacLibra, ZodiacOphiuchus as L_ZodiacOphiuchus, ZodiacPisces as L_ZodiacPisces, ZodiacSagittarius as L_ZodiacSagittarius, ZodiacScorpio as L_ZodiacScorpio, ZodiacTaurus as L_ZodiacTaurus, ZodiacVirgo as L_ZodiacVirgo, ZoomIn as L_ZoomIn, ZoomOut as L_ZoomOut } from "lucide-react";
 var AArrowDown = /* @__PURE__ */ createIcon("a-arrow-down", IconSvg, L_AArrowDown);
 var AArrowDownIcon = AArrowDown;
 var AArrowUp = /* @__PURE__ */ createIcon("a-arrow-up", IconSvg2, L_AArrowUp);
 var AArrowUpIcon = AArrowUp;
-var Accessibility = /* @__PURE__ */ createIcon("accessibility", IconSvg4, L_Accessibility);
+var Accessibility = /* @__PURE__ */ createIcon("accessibility", IconSvg4, L_PersonWheelchairMobility);
 var AccessibilityIcon = Accessibility;
 var Activity = /* @__PURE__ */ createIcon("activity", IconSvg5, L_Activity);
 var ActivityIcon = Activity;
@@ -65833,11 +66613,11 @@ var AlarmSmoke = /* @__PURE__ */ createIcon("alarm-smoke", IconSvg13, L_AlarmSmo
 var AlarmSmokeIcon = AlarmSmoke;
 var Album = /* @__PURE__ */ createIcon("square-bookmark", IconSvg1391, L_SquareBookmark);
 var AlbumIcon = Album;
-var AlertCircle = /* @__PURE__ */ createIcon("circle-alert", IconSvg352, L_CircleAlert);
+var AlertCircle = /* @__PURE__ */ createIcon("circle-alert", IconSvg352, L_CircleExclamationPoint);
 var AlertCircleIcon = AlertCircle;
-var AlertOctagon = /* @__PURE__ */ createIcon("octagon-alert", IconSvg1077, L_OctagonAlert);
+var AlertOctagon = /* @__PURE__ */ createIcon("octagon-alert", IconSvg1077, L_OctagonExclamationPoint);
 var AlertOctagonIcon = AlertOctagon;
-var AlertTriangle = /* @__PURE__ */ createIcon("triangle-alert", IconSvg1562, L_TriangleAlert);
+var AlertTriangle = /* @__PURE__ */ createIcon("triangle-alert", IconSvg1562, L_TriangleExclamationPoint);
 var AlertTriangleIcon = AlertTriangle;
 var AlignCenter = /* @__PURE__ */ createIcon("align-center", IconSvg14, L_TextAlignCenter);
 var AlignCenterHorizontal = /* @__PURE__ */ createIcon("align-center-horizontal", IconSvg15, L_AlignCenterHorizontal);
@@ -65919,10 +66699,26 @@ var AppWindow = /* @__PURE__ */ createIcon("app-window", IconSvg49, L_AppWindow)
 var AppWindowIcon = AppWindow;
 var AppWindowMac = /* @__PURE__ */ createIcon("app-window-mac", IconSvg50, L_AppWindowMac);
 var AppWindowMacIcon = AppWindowMac;
+var AppWindowMacMinus = /* @__PURE__ */ createIcon("app-window-mac-minus", void 0, L_AppWindowMacMinus);
+var AppWindowMacMinusIcon = AppWindowMacMinus;
+var AppWindowMacPlus = /* @__PURE__ */ createIcon("app-window-mac-plus", void 0, L_AppWindowMacPlus);
+var AppWindowMacPlusIcon = AppWindowMacPlus;
+var AppWindowMacX = /* @__PURE__ */ createIcon("app-window-mac-x", void 0, L_AppWindowMacX);
+var AppWindowMacXIcon = AppWindowMacX;
+var AppWindowMinus = /* @__PURE__ */ createIcon("app-window-minus", void 0, L_AppWindowMinus);
+var AppWindowMinusIcon = AppWindowMinus;
+var AppWindowPlus = /* @__PURE__ */ createIcon("app-window-plus", void 0, L_AppWindowPlus);
+var AppWindowPlusIcon = AppWindowPlus;
+var AppWindowX = /* @__PURE__ */ createIcon("app-window-x", void 0, L_AppWindowX);
+var AppWindowXIcon = AppWindowX;
 var Archive = /* @__PURE__ */ createIcon("archive", IconSvg52, L_Archive);
+var ArchiveArrowDown = /* @__PURE__ */ createIcon("archive-arrow-down", void 0, L_ArchiveArrowDown);
+var ArchiveArrowDownIcon = ArchiveArrowDown;
+var ArchiveArrowUp = /* @__PURE__ */ createIcon("archive-restore", IconSvg53, L_ArchiveArrowUp);
+var ArchiveArrowUpIcon = ArchiveArrowUp;
 var ArchiveIcon = Archive;
-var ArchiveRestore = /* @__PURE__ */ createIcon("archive-restore", IconSvg53, L_ArchiveRestore);
-var ArchiveRestoreIcon = ArchiveRestore;
+var ArchiveRestore = ArchiveArrowUp;
+var ArchiveRestoreIcon = ArchiveArrowUp;
 var ArchiveX = /* @__PURE__ */ createIcon("archive-x", IconSvg54, L_ArchiveX);
 var ArchiveXIcon = ArchiveX;
 var AreaChart = /* @__PURE__ */ createIcon("chart-area", IconSvg298, L_ChartArea);
@@ -65962,9 +66758,9 @@ var ArrowDownFromLine = /* @__PURE__ */ createIcon("arrow-down-from-line", IconS
 var ArrowDownFromLineIcon = ArrowDownFromLine;
 var ArrowDownIcon = ArrowDown;
 var ArrowDownLeft = /* @__PURE__ */ createIcon("arrow-down-left", IconSvg69, L_ArrowDownLeft);
-var ArrowDownLeftFromCircle = /* @__PURE__ */ createIcon("circle-arrow-out-down-left", IconSvg355, L_CircleArrowOutDownLeft);
+var ArrowDownLeftFromCircle = /* @__PURE__ */ createIcon("circle-arrow-out-down-left", IconSvg355, L_CircleArrowDownLeftExit);
 var ArrowDownLeftFromCircleIcon = ArrowDownLeftFromCircle;
-var ArrowDownLeftFromSquare = /* @__PURE__ */ createIcon("square-arrow-out-down-left", IconSvg1380, L_SquareArrowOutDownLeft);
+var ArrowDownLeftFromSquare = /* @__PURE__ */ createIcon("square-arrow-out-down-left", IconSvg1380, L_SquareArrowDownLeftExit);
 var ArrowDownLeftFromSquareIcon = ArrowDownLeftFromSquare;
 var ArrowDownLeftIcon = ArrowDownLeft;
 var ArrowDownLeftSquare = /* @__PURE__ */ createIcon("square-arrow-down-left", IconSvg1377, L_SquareArrowDownLeft);
@@ -65972,9 +66768,9 @@ var ArrowDownLeftSquareIcon = ArrowDownLeftSquare;
 var ArrowDownNarrowWide = /* @__PURE__ */ createIcon("arrow-down-narrow-wide", IconSvg70, L_ArrowDownNarrowWide);
 var ArrowDownNarrowWideIcon = ArrowDownNarrowWide;
 var ArrowDownRight = /* @__PURE__ */ createIcon("arrow-down-right", IconSvg71, L_ArrowDownRight);
-var ArrowDownRightFromCircle = /* @__PURE__ */ createIcon("circle-arrow-out-down-right", IconSvg356, L_CircleArrowOutDownRight);
+var ArrowDownRightFromCircle = /* @__PURE__ */ createIcon("circle-arrow-out-down-right", IconSvg356, L_CircleArrowDownRightExit);
 var ArrowDownRightFromCircleIcon = ArrowDownRightFromCircle;
-var ArrowDownRightFromSquare = /* @__PURE__ */ createIcon("square-arrow-out-down-right", IconSvg1381, L_SquareArrowOutDownRight);
+var ArrowDownRightFromSquare = /* @__PURE__ */ createIcon("square-arrow-out-down-right", IconSvg1381, L_SquareArrowDownRightExit);
 var ArrowDownRightFromSquareIcon = ArrowDownRightFromSquare;
 var ArrowDownRightIcon = ArrowDownRight;
 var ArrowDownRightSquare = /* @__PURE__ */ createIcon("square-arrow-down-right", IconSvg1378, L_SquareArrowDownRight);
@@ -66017,6 +66813,22 @@ var ArrowRightSquare = /* @__PURE__ */ createIcon("square-arrow-right", IconSvg1
 var ArrowRightSquareIcon = ArrowRightSquare;
 var ArrowRightToLine = /* @__PURE__ */ createIcon("arrow-right-to-line", IconSvg84, L_ArrowRightToLine);
 var ArrowRightToLineIcon = ArrowRightToLine;
+var ArrowsFromAxisDashedHorizontal = /* @__PURE__ */ createIcon("unfold-vertical", IconSvg1587, L_ArrowsFromAxisDashedHorizontal);
+var ArrowsFromAxisDashedHorizontalIcon = ArrowsFromAxisDashedHorizontal;
+var ArrowsFromAxisDashedVertical = /* @__PURE__ */ createIcon("unfold-horizontal", IconSvg1586, L_ArrowsFromAxisDashedVertical);
+var ArrowsFromAxisDashedVerticalIcon = ArrowsFromAxisDashedVertical;
+var ArrowsFromAxisHorizontal = /* @__PURE__ */ createIcon("arrows-from-axis-horizontal", void 0, L_ArrowsFromAxisHorizontal);
+var ArrowsFromAxisHorizontalIcon = ArrowsFromAxisHorizontal;
+var ArrowsFromAxisVertical = /* @__PURE__ */ createIcon("arrows-from-axis-vertical", void 0, L_ArrowsFromAxisVertical);
+var ArrowsFromAxisVerticalIcon = ArrowsFromAxisVertical;
+var ArrowsToAxisDashedHorizontal = /* @__PURE__ */ createIcon("fold-vertical", IconSvg667, L_ArrowsToAxisDashedHorizontal);
+var ArrowsToAxisDashedHorizontalIcon = ArrowsToAxisDashedHorizontal;
+var ArrowsToAxisDashedVertical = /* @__PURE__ */ createIcon("fold-horizontal", IconSvg666, L_ArrowsToAxisDashedVertical);
+var ArrowsToAxisDashedVerticalIcon = ArrowsToAxisDashedVertical;
+var ArrowsToAxisHorizontal = /* @__PURE__ */ createIcon("arrows-to-axis-horizontal", void 0, L_ArrowsToAxisHorizontal);
+var ArrowsToAxisHorizontalIcon = ArrowsToAxisHorizontal;
+var ArrowsToAxisVertical = /* @__PURE__ */ createIcon("arrows-to-axis-vertical", void 0, L_ArrowsToAxisVertical);
+var ArrowsToAxisVerticalIcon = ArrowsToAxisVertical;
 var ArrowsUpFromLine = /* @__PURE__ */ createIcon("arrows-up-from-line", IconSvg98, L_ArrowsUpFromLine);
 var ArrowsUpFromLineIcon = ArrowsUpFromLine;
 var ArrowUp = /* @__PURE__ */ createIcon("arrow-up", IconSvg85, L_ArrowUp);
@@ -66038,9 +66850,9 @@ var ArrowUpFromLine = /* @__PURE__ */ createIcon("arrow-up-from-line", IconSvg91
 var ArrowUpFromLineIcon = ArrowUpFromLine;
 var ArrowUpIcon = ArrowUp;
 var ArrowUpLeft = /* @__PURE__ */ createIcon("arrow-up-left", IconSvg92, L_ArrowUpLeft);
-var ArrowUpLeftFromCircle = /* @__PURE__ */ createIcon("circle-arrow-out-up-left", IconSvg357, L_CircleArrowOutUpLeft);
+var ArrowUpLeftFromCircle = /* @__PURE__ */ createIcon("circle-arrow-out-up-left", IconSvg357, L_CircleArrowUpLeftExit);
 var ArrowUpLeftFromCircleIcon = ArrowUpLeftFromCircle;
-var ArrowUpLeftFromSquare = /* @__PURE__ */ createIcon("square-arrow-out-up-left", IconSvg1382, L_SquareArrowOutUpLeft);
+var ArrowUpLeftFromSquare = /* @__PURE__ */ createIcon("square-arrow-out-up-left", IconSvg1382, L_SquareArrowUpLeftExit);
 var ArrowUpLeftFromSquareIcon = ArrowUpLeftFromSquare;
 var ArrowUpLeftIcon = ArrowUpLeft;
 var ArrowUpLeftSquare = /* @__PURE__ */ createIcon("square-arrow-up-left", IconSvg1388, L_SquareArrowUpLeft);
@@ -66048,9 +66860,9 @@ var ArrowUpLeftSquareIcon = ArrowUpLeftSquare;
 var ArrowUpNarrowWide = /* @__PURE__ */ createIcon("arrow-up-narrow-wide", IconSvg93, L_ArrowUpNarrowWide);
 var ArrowUpNarrowWideIcon = ArrowUpNarrowWide;
 var ArrowUpRight = /* @__PURE__ */ createIcon("arrow-up-right", IconSvg94, L_ArrowUpRight);
-var ArrowUpRightFromCircle = /* @__PURE__ */ createIcon("circle-arrow-out-up-right", IconSvg358, L_CircleArrowOutUpRight);
+var ArrowUpRightFromCircle = /* @__PURE__ */ createIcon("circle-arrow-out-up-right", IconSvg358, L_CircleArrowUpRightExit);
 var ArrowUpRightFromCircleIcon = ArrowUpRightFromCircle;
-var ArrowUpRightFromSquare = /* @__PURE__ */ createIcon("square-arrow-out-up-right", IconSvg1383, L_SquareArrowOutUpRight);
+var ArrowUpRightFromSquare = /* @__PURE__ */ createIcon("square-arrow-out-up-right", IconSvg1383, L_SquareArrowUpRightExit);
 var ArrowUpRightFromSquareIcon = ArrowUpRightFromSquare;
 var ArrowUpRightIcon = ArrowUpRight;
 var ArrowUpRightSquare = /* @__PURE__ */ createIcon("square-arrow-up-right", IconSvg1389, L_SquareArrowUpRight);
@@ -66069,6 +66881,8 @@ var Asterisk = /* @__PURE__ */ createIcon("asterisk", IconSvg99, L_Asterisk);
 var AsteriskIcon = Asterisk;
 var AsteriskSquare = /* @__PURE__ */ createIcon("square-asterisk", IconSvg1390, L_SquareAsterisk);
 var AsteriskSquareIcon = AsteriskSquare;
+var Asterism = /* @__PURE__ */ createIcon("asterism", void 0, L_Asterism);
+var AsterismIcon = Asterism;
 var Astroid = /* @__PURE__ */ createIcon("astroid", void 0, L_Astroid);
 var AstroidIcon = Astroid;
 var Atom = /* @__PURE__ */ createIcon("atom", IconSvg101, L_Atom);
@@ -66083,6 +66897,8 @@ var AudioLinesX = /* @__PURE__ */ createIcon("audio-lines-x", void 0, L_AudioLin
 var AudioLinesXIcon = AudioLinesX;
 var AudioWaveform = /* @__PURE__ */ createIcon("audio-waveform", IconSvg103, L_AudioWaveform);
 var AudioWaveformIcon = AudioWaveform;
+var Avocado = /* @__PURE__ */ createIcon("avocado", void 0, L_Avocado);
+var AvocadoIcon = Avocado;
 var Award = /* @__PURE__ */ createIcon("award", IconSvg104, L_Award);
 var AwardIcon = Award;
 var Axe = /* @__PURE__ */ createIcon("axe", IconSvg105, L_Axe);
@@ -66091,12 +66907,16 @@ var Axis3d = /* @__PURE__ */ createIcon("axis-3d", IconSvg106, L_Axis3d);
 var Axis3D = Axis3d;
 var Axis3dIcon = Axis3d;
 var Axis3DIcon = Axis3d;
+var AzerbaijaniManat = /* @__PURE__ */ createIcon("azerbaijani-manat", void 0, L_AzerbaijaniManat);
+var AzerbaijaniManatIcon = AzerbaijaniManat;
 var Baby = /* @__PURE__ */ createIcon("baby", IconSvg107, L_Baby);
 var BabyIcon = Baby;
 var Backpack = /* @__PURE__ */ createIcon("backpack", IconSvg108, L_Backpack);
 var BackpackIcon = Backpack;
+var Bacon = /* @__PURE__ */ createIcon("bacon", void 0, L_Bacon);
+var BaconIcon = Bacon;
 var Badge = /* @__PURE__ */ createIcon("badge", IconSvg109, L_Badge);
-var BadgeAlert = /* @__PURE__ */ createIcon("badge-alert", IconSvg110, L_BadgeAlert);
+var BadgeAlert = /* @__PURE__ */ createIcon("badge-alert", IconSvg110, L_BadgeExclamationPoint);
 var BadgeAlertIcon = BadgeAlert;
 var BadgeCent = /* @__PURE__ */ createIcon("badge-cent", IconSvg111, L_BadgeCent);
 var BadgeCentIcon = BadgeCent;
@@ -66106,6 +66926,8 @@ var BadgeDollarSign = /* @__PURE__ */ createIcon("badge-dollar-sign", IconSvg113
 var BadgeDollarSignIcon = BadgeDollarSign;
 var BadgeEuro = /* @__PURE__ */ createIcon("badge-euro", IconSvg114, L_BadgeEuro);
 var BadgeEuroIcon = BadgeEuro;
+var BadgeExclamationPoint = BadgeAlert;
+var BadgeExclamationPointIcon = BadgeAlert;
 var BadgeHelp = /* @__PURE__ */ createIcon("badge-question-mark", IconSvg122, L_BadgeQuestionMark);
 var BadgeHelpIcon = BadgeHelp;
 var BadgeIcon = Badge;
@@ -66135,8 +66957,12 @@ var BadgeX = /* @__PURE__ */ createIcon("badge-x", IconSvg126, L_BadgeX);
 var BadgeXIcon = BadgeX;
 var BaggageClaim = /* @__PURE__ */ createIcon("baggage-claim", IconSvg127, L_BaggageClaim);
 var BaggageClaimIcon = BaggageClaim;
+var Balcony = /* @__PURE__ */ createIcon("balcony", void 0, L_Balcony);
+var BalconyIcon = Balcony;
 var Balloon = /* @__PURE__ */ createIcon("balloon", IconSvg128, L_Balloon);
 var BalloonIcon = Balloon;
+var BallWave = /* @__PURE__ */ createIcon("ball-wave", void 0, L_BallWave);
+var BallWaveIcon = BallWave;
 var Ban = /* @__PURE__ */ createIcon("ban", IconSvg129, L_Ban);
 var Banana = /* @__PURE__ */ createIcon("banana", IconSvg130, L_Banana);
 var BananaIcon = Banana;
@@ -66173,13 +66999,19 @@ var Barcode = /* @__PURE__ */ createIcon("barcode", IconSvg136, L_Barcode);
 var BarcodeIcon = Barcode;
 var Barrel = /* @__PURE__ */ createIcon("barrel", IconSvg137, L_Barrel);
 var BarrelIcon = Barrel;
+var Baseball = /* @__PURE__ */ createIcon("baseball", void 0, L_Baseball);
+var BaseballIcon = Baseball;
 var Baseline = /* @__PURE__ */ createIcon("baseline", IconSvg138, L_Baseline);
 var BaselineIcon = Baseline;
+var Basketball = /* @__PURE__ */ createIcon("basketball", void 0, L_Basketball);
+var BasketballIcon = Basketball;
 var Bath = /* @__PURE__ */ createIcon("bath", IconSvg139, L_Bath);
 var BathIcon = Bath;
 var Battery = /* @__PURE__ */ createIcon("battery", IconSvg140, L_Battery);
 var BatteryCharging = /* @__PURE__ */ createIcon("battery-charging", IconSvg141, L_BatteryCharging);
 var BatteryChargingIcon = BatteryCharging;
+var BatteryExclamationPoint = /* @__PURE__ */ createIcon("battery-warning", IconSvg146, L_BatteryExclamationPoint);
+var BatteryExclamationPointIcon = BatteryExclamationPoint;
 var BatteryFull = /* @__PURE__ */ createIcon("battery-full", IconSvg142, L_BatteryFull);
 var BatteryFullIcon = BatteryFull;
 var BatteryIcon = Battery;
@@ -66189,8 +67021,10 @@ var BatteryMedium = /* @__PURE__ */ createIcon("battery-medium", IconSvg144, L_B
 var BatteryMediumIcon = BatteryMedium;
 var BatteryPlus = /* @__PURE__ */ createIcon("battery-plus", IconSvg145, L_BatteryPlus);
 var BatteryPlusIcon = BatteryPlus;
-var BatteryWarning = /* @__PURE__ */ createIcon("battery-warning", IconSvg146, L_BatteryWarning);
-var BatteryWarningIcon = BatteryWarning;
+var BatteryWarning = BatteryExclamationPoint;
+var BatteryWarningIcon = BatteryExclamationPoint;
+var BeachBall = /* @__PURE__ */ createIcon("beach-ball", void 0, L_BeachBall);
+var BeachBallIcon = BeachBall;
 var Beaker = /* @__PURE__ */ createIcon("beaker", IconSvg147, L_Beaker);
 var BeakerIcon = Beaker;
 var Bean = /* @__PURE__ */ createIcon("bean", IconSvg148, L_Bean);
@@ -66211,6 +67045,8 @@ var Beer = /* @__PURE__ */ createIcon("beer", IconSvg154, L_Beer);
 var BeerIcon = Beer;
 var BeerOff = /* @__PURE__ */ createIcon("beer-off", IconSvg155, L_BeerOff);
 var BeerOffIcon = BeerOff;
+var BelarusianRuble = /* @__PURE__ */ createIcon("belarusian-ruble", void 0, L_BelarusianRuble);
+var BelarusianRubleIcon = BelarusianRuble;
 var Bell = /* @__PURE__ */ createIcon("bell", IconSvg156, L_Bell);
 var BellCheck = /* @__PURE__ */ createIcon("bell-check", void 0, L_BellCheck);
 var BellCheckIcon = BellCheck;
@@ -66241,7 +67077,7 @@ var BetweenVerticalStart = /* @__PURE__ */ createIcon("between-vertical-start", 
 var BetweenVerticalStartIcon = BetweenVerticalStart;
 var BicepsFlexed = /* @__PURE__ */ createIcon("biceps-flexed", IconSvg167, L_BicepsFlexed);
 var BicepsFlexedIcon = BicepsFlexed;
-var Bike = /* @__PURE__ */ createIcon("bike", IconSvg168, L_Bike);
+var Bike = /* @__PURE__ */ createIcon("bike", IconSvg168, L_PersonCycling);
 var BikeIcon = Bike;
 var Binary = /* @__PURE__ */ createIcon("binary", IconSvg169, L_Binary);
 var BinaryIcon = Binary;
@@ -66271,7 +67107,7 @@ var BluetoothOff = /* @__PURE__ */ createIcon("bluetooth-off", IconSvg180, L_Blu
 var BluetoothOffIcon = BluetoothOff;
 var BluetoothSearching = /* @__PURE__ */ createIcon("bluetooth-searching", IconSvg181, L_BluetoothSearching);
 var BluetoothSearchingIcon = BluetoothSearching;
-var Bold = /* @__PURE__ */ createIcon("bold", IconSvg182, L_Bold);
+var Bold = /* @__PURE__ */ createIcon("bold", IconSvg182, L_LetterB);
 var BoldIcon = Bold;
 var Bolt = /* @__PURE__ */ createIcon("bolt", IconSvg183, L_Bolt);
 var BoltIcon = Bolt;
@@ -66284,7 +67120,7 @@ var BoneIcon = Bone;
 var Book = /* @__PURE__ */ createIcon("book", IconSvg186, L_Book);
 var BookA = /* @__PURE__ */ createIcon("book-a", IconSvg187, L_BookA);
 var BookAIcon = BookA;
-var BookAlert = /* @__PURE__ */ createIcon("book-alert", IconSvg188, L_BookAlert);
+var BookAlert = /* @__PURE__ */ createIcon("book-alert", IconSvg188, L_BookExclamationPoint);
 var BookAlertIcon = BookAlert;
 var BookAudio = /* @__PURE__ */ createIcon("book-audio", IconSvg189, L_BookAudio);
 var BookAudioIcon = BookAudio;
@@ -66298,6 +67134,8 @@ var BookDashed = /* @__PURE__ */ createIcon("book-dashed", IconSvg193, L_BookDas
 var BookDashedIcon = BookDashed;
 var BookDown = /* @__PURE__ */ createIcon("book-down", IconSvg194, L_BookDown);
 var BookDownIcon = BookDown;
+var BookExclamationPoint = BookAlert;
+var BookExclamationPointIcon = BookAlert;
 var BookHeadphones = /* @__PURE__ */ createIcon("book-headphones", IconSvg195, L_BookHeadphones);
 var BookHeadphonesIcon = BookHeadphones;
 var BookHeart = /* @__PURE__ */ createIcon("book-heart", IconSvg196, L_BookHeart);
@@ -66352,23 +67190,43 @@ var BookXIcon = BookX;
 var BoomBox = /* @__PURE__ */ createIcon("boom-box", IconSvg217, L_BoomBox);
 var BoomBoxIcon = BoomBox;
 var Bot = /* @__PURE__ */ createIcon("bot", IconSvg218, L_Bot);
+var BotCheck = /* @__PURE__ */ createIcon("bot-check", void 0, L_BotCheck);
+var BotCheckIcon = BotCheck;
 var BotIcon = Bot;
 var BotMessageSquare = /* @__PURE__ */ createIcon("bot-message-square", IconSvg219, L_BotMessageSquare);
 var BotMessageSquareIcon = BotMessageSquare;
+var BotMinus = /* @__PURE__ */ createIcon("bot-minus", void 0, L_BotMinus);
+var BotMinusIcon = BotMinus;
 var BotOff = /* @__PURE__ */ createIcon("bot-off", IconSvg220, L_BotOff);
 var BotOffIcon = BotOff;
+var BotPlus = /* @__PURE__ */ createIcon("bot-plus", void 0, L_BotPlus);
+var BotPlusIcon = BotPlus;
 var BottleWine = /* @__PURE__ */ createIcon("bottle-wine", IconSvg221, L_BottleWine);
 var BottleWineIcon = BottleWine;
+var BotX = /* @__PURE__ */ createIcon("bot-x", void 0, L_BotX);
+var BotXIcon = BotX;
 var BowArrow = /* @__PURE__ */ createIcon("bow-arrow", IconSvg222, L_BowArrow);
 var BowArrowIcon = BowArrow;
+var BowlChopsticks = /* @__PURE__ */ createIcon("bowl-chopsticks", void 0, L_BowlChopsticks);
+var BowlChopsticksIcon = BowlChopsticks;
+var Bowling = /* @__PURE__ */ createIcon("bowling", void 0, L_Bowling);
+var BowlingIcon = Bowling;
 var Box = /* @__PURE__ */ createIcon("box", IconSvg223, L_Box);
+var BoxDashed = /* @__PURE__ */ createIcon("box-dashed", void 0, L_BoxDashed);
+var BoxDashedIcon = BoxDashed;
 var Boxes = /* @__PURE__ */ createIcon("boxes", IconSvg224, L_Boxes);
 var BoxesIcon = Boxes;
+var BoxesLinked = /* @__PURE__ */ createIcon("boxes-linked", void 0, L_BoxesLinked);
+var BoxesLinkedIcon = BoxesLinked;
 var BoxIcon = Box;
+var BoxingGlove = /* @__PURE__ */ createIcon("boxing-glove", void 0, L_BoxingGlove);
+var BoxingGloveIcon = BoxingGlove;
 var BoxSelect = /* @__PURE__ */ createIcon("square-dashed", IconSvg1403, L_SquareDashed);
 var BoxSelectIcon = BoxSelect;
 var Braces = /* @__PURE__ */ createIcon("braces", IconSvg225, L_Braces);
 var BracesIcon = Braces;
+var BracesSigma = /* @__PURE__ */ createIcon("braces-sigma", void 0, L_BracesSigma);
+var BracesSigmaIcon = BracesSigma;
 var Brackets = /* @__PURE__ */ createIcon("brackets", IconSvg226, L_Brackets);
 var BracketsIcon = Brackets;
 var Brain = /* @__PURE__ */ createIcon("brain", IconSvg227, L_Brain);
@@ -66377,6 +67235,8 @@ var BrainCircuitIcon = BrainCircuit;
 var BrainCog = /* @__PURE__ */ createIcon("brain-cog", IconSvg229, L_BrainCog);
 var BrainCogIcon = BrainCog;
 var BrainIcon = Brain;
+var BrainOff = /* @__PURE__ */ createIcon("brain-off", void 0, L_BrainOff);
+var BrainOffIcon = BrainOff;
 var BrickWall = /* @__PURE__ */ createIcon("brick-wall", IconSvg230, L_BrickWall);
 var BrickWallFire = /* @__PURE__ */ createIcon("brick-wall-fire", IconSvg231, L_BrickWallFire);
 var BrickWallFireIcon = BrickWallFire;
@@ -66415,6 +67275,10 @@ var BugOff = /* @__PURE__ */ createIcon("bug-off", IconSvg242, L_BugOff);
 var BugOffIcon = BugOff;
 var BugPlay = /* @__PURE__ */ createIcon("bug-play", IconSvg243, L_BugPlay);
 var BugPlayIcon = BugPlay;
+var BugStop = /* @__PURE__ */ createIcon("bug-stop", void 0, L_BugStop);
+var BugStopIcon = BugStop;
+var BugX = /* @__PURE__ */ createIcon("bug-x", void 0, L_BugX);
+var BugXIcon = BugX;
 var Building = /* @__PURE__ */ createIcon("building", IconSvg244, L_Building);
 var Building2 = /* @__PURE__ */ createIcon("building-complex", IconSvg245, L_BuildingComplex);
 var Building2Icon = Building2;
@@ -66442,12 +67306,18 @@ var Calendar1 = /* @__PURE__ */ createIcon("calendar-1", IconSvg254, L_Calendar1
 var Calendar1Icon = Calendar1;
 var CalendarArrowDown = /* @__PURE__ */ createIcon("calendar-arrow-down", IconSvg255, L_CalendarArrowDown);
 var CalendarArrowDownIcon = CalendarArrowDown;
+var CalendarArrowLeft = /* @__PURE__ */ createIcon("calendar-arrow-left", void 0, L_CalendarArrowLeft);
+var CalendarArrowLeftIcon = CalendarArrowLeft;
+var CalendarArrowRight = /* @__PURE__ */ createIcon("calendar-arrow-right", void 0, L_CalendarArrowRight);
+var CalendarArrowRightIcon = CalendarArrowRight;
 var CalendarArrowUp = /* @__PURE__ */ createIcon("calendar-arrow-up", IconSvg256, L_CalendarArrowUp);
 var CalendarArrowUpIcon = CalendarArrowUp;
 var CalendarCheck = /* @__PURE__ */ createIcon("calendar-check", IconSvg257, L_CalendarCheck);
 var CalendarCheck2 = /* @__PURE__ */ createIcon("calendar-check-2", IconSvg258, L_CalendarCheck2);
 var CalendarCheck2Icon = CalendarCheck2;
 var CalendarCheckIcon = CalendarCheck;
+var CalendarChevronsLeft = /* @__PURE__ */ createIcon("calendar-chevrons-left", void 0, L_CalendarChevronsLeft);
+var CalendarChevronsLeftIcon = CalendarChevronsLeft;
 var CalendarChevronsRight = /* @__PURE__ */ createIcon("calendar-chevrons-right", void 0, L_CalendarChevronsRight);
 var CalendarChevronsRightIcon = CalendarChevronsRight;
 var CalendarClock = /* @__PURE__ */ createIcon("calendar-clock", IconSvg259, L_CalendarClock);
@@ -66503,6 +67373,8 @@ var CannabisOff = /* @__PURE__ */ createIcon("cannabis-off", IconSvg281, L_Canna
 var CannabisOffIcon = CannabisOff;
 var CanSoda = /* @__PURE__ */ createIcon("can-soda", void 0, L_CanSoda);
 var CanSodaIcon = CanSoda;
+var Cap = /* @__PURE__ */ createIcon("cap", void 0, L_Cap);
+var CapIcon = Cap;
 var Captions = /* @__PURE__ */ createIcon("captions", IconSvg282, L_Captions);
 var CaptionsIcon = Captions;
 var CaptionsOff = /* @__PURE__ */ createIcon("captions-off", IconSvg283, L_CaptionsOff);
@@ -66514,6 +67386,22 @@ var CarBattery = /* @__PURE__ */ createIcon("car-battery", void 0, L_CarBattery)
 var CarBatteryIcon = CarBattery;
 var CardSim = /* @__PURE__ */ createIcon("card-sim", IconSvg288, L_CardSim);
 var CardSimIcon = CardSim;
+var CaretsFromAxisDashedHorizontal = /* @__PURE__ */ createIcon("carets-from-axis-dashed-horizontal", void 0, L_CaretsFromAxisDashedHorizontal);
+var CaretsFromAxisDashedHorizontalIcon = CaretsFromAxisDashedHorizontal;
+var CaretsFromAxisDashedVertical = /* @__PURE__ */ createIcon("carets-from-axis-dashed-vertical", void 0, L_CaretsFromAxisDashedVertical);
+var CaretsFromAxisDashedVerticalIcon = CaretsFromAxisDashedVertical;
+var CaretsFromAxisHorizontal = /* @__PURE__ */ createIcon("carets-from-axis-horizontal", void 0, L_CaretsFromAxisHorizontal);
+var CaretsFromAxisHorizontalIcon = CaretsFromAxisHorizontal;
+var CaretsFromAxisVertical = /* @__PURE__ */ createIcon("carets-from-axis-vertical", void 0, L_CaretsFromAxisVertical);
+var CaretsFromAxisVerticalIcon = CaretsFromAxisVertical;
+var CaretsToAxisDashedHorizontal = /* @__PURE__ */ createIcon("triangles-centerline-dashed-horizontal", IconSvg1565, L_CaretsToAxisDashedHorizontal);
+var CaretsToAxisDashedHorizontalIcon = CaretsToAxisDashedHorizontal;
+var CaretsToAxisDashedVertical = /* @__PURE__ */ createIcon("triangles-centerline-dashed-vertical", IconSvg1566, L_CaretsToAxisDashedVertical);
+var CaretsToAxisDashedVerticalIcon = CaretsToAxisDashedVertical;
+var CaretsToAxisHorizontal = /* @__PURE__ */ createIcon("carets-to-axis-horizontal", void 0, L_CaretsToAxisHorizontal);
+var CaretsToAxisHorizontalIcon = CaretsToAxisHorizontal;
+var CaretsToAxisVertical = /* @__PURE__ */ createIcon("carets-to-axis-vertical", void 0, L_CaretsToAxisVertical);
+var CaretsToAxisVerticalIcon = CaretsToAxisVertical;
 var CarFront = /* @__PURE__ */ createIcon("car-front", IconSvg285, L_CarFront);
 var CarFrontIcon = CarFront;
 var CarIcon = Car;
@@ -66543,6 +67431,8 @@ var Cctv = /* @__PURE__ */ createIcon("cctv", IconSvg297, L_Cctv);
 var CctvIcon = Cctv;
 var CctvOff = /* @__PURE__ */ createIcon("cctv-off", void 0, L_CctvOff);
 var CctvOffIcon = CctvOff;
+var Certificate = /* @__PURE__ */ createIcon("certificate", void 0, L_Certificate);
+var CertificateIcon = Certificate;
 var ChartArea = AreaChart;
 var ChartAreaIcon = AreaChart;
 var ChartBar = BarChartHorizontal;
@@ -66555,6 +67445,8 @@ var ChartBarIncreasing = /* @__PURE__ */ createIcon("chart-bar-increasing", Icon
 var ChartBarIncreasingIcon = ChartBarIncreasing;
 var ChartBarStacked = /* @__PURE__ */ createIcon("chart-bar-stacked", IconSvg303, L_ChartBarStacked);
 var ChartBarStackedIcon = ChartBarStacked;
+var ChartBellCurve = /* @__PURE__ */ createIcon("chart-bell-curve", void 0, L_ChartBellCurve);
+var ChartBellCurveIcon = ChartBellCurve;
 var ChartCandlestick = CandlestickChart;
 var ChartCandlestickIcon = CandlestickChart;
 var ChartColumn = BarChart3;
@@ -66585,6 +67477,10 @@ var ChartNoAxesGantt = /* @__PURE__ */ createIcon("chart-no-axes-gantt", IconSvg
 var ChartNoAxesGanttIcon = ChartNoAxesGantt;
 var ChartPie = /* @__PURE__ */ createIcon("chart-pie", IconSvg318, L_ChartPie);
 var ChartPieIcon = ChartPie;
+var ChartQuadrant = /* @__PURE__ */ createIcon("chart-quadrant", void 0, L_ChartQuadrant);
+var ChartQuadrantIcon = ChartQuadrant;
+var ChartRadar = /* @__PURE__ */ createIcon("chart-radar", void 0, L_ChartRadar);
+var ChartRadarIcon = ChartRadar;
 var ChartScatter = /* @__PURE__ */ createIcon("chart-scatter", IconSvg319, L_ChartScatter);
 var ChartScatterIcon = ChartScatter;
 var ChartSpline = /* @__PURE__ */ createIcon("chart-spline", IconSvg320, L_ChartSpline);
@@ -66603,6 +67499,8 @@ var CheckSquare = /* @__PURE__ */ createIcon("square-check-big", IconSvg1397, L_
 var CheckSquare2 = /* @__PURE__ */ createIcon("square-check", IconSvg1396, L_SquareCheck);
 var CheckSquare2Icon = CheckSquare2;
 var CheckSquareIcon = CheckSquare;
+var Cheese = /* @__PURE__ */ createIcon("cheese", void 0, L_Cheese);
+var CheeseIcon = Cheese;
 var ChefHat = /* @__PURE__ */ createIcon("chef-hat", IconSvg324, L_ChefHat);
 var ChefHatIcon = ChefHat;
 var Cherry = /* @__PURE__ */ createIcon("cherry", IconSvg325, L_Cherry);
@@ -66645,6 +67543,16 @@ var ChevronsDown = /* @__PURE__ */ createIcon("chevrons-down", IconSvg338, L_Che
 var ChevronsDownIcon = ChevronsDown;
 var ChevronsDownUp = /* @__PURE__ */ createIcon("chevrons-down-up", IconSvg339, L_ChevronsDownUp);
 var ChevronsDownUpIcon = ChevronsDownUp;
+var ChevronsDownUpOffset = /* @__PURE__ */ createIcon("chevrons-down-up-offset", void 0, L_ChevronsDownUpOffset);
+var ChevronsDownUpOffsetIcon = ChevronsDownUpOffset;
+var ChevronsFromAxisDashedHorizontal = /* @__PURE__ */ createIcon("chevrons-from-axis-dashed-horizontal", void 0, L_ChevronsFromAxisDashedHorizontal);
+var ChevronsFromAxisDashedHorizontalIcon = ChevronsFromAxisDashedHorizontal;
+var ChevronsFromAxisDashedVertical = /* @__PURE__ */ createIcon("chevrons-from-axis-dashed-vertical", void 0, L_ChevronsFromAxisDashedVertical);
+var ChevronsFromAxisDashedVerticalIcon = ChevronsFromAxisDashedVertical;
+var ChevronsFromAxisHorizontal = /* @__PURE__ */ createIcon("chevrons-from-axis-horizontal", void 0, L_ChevronsFromAxisHorizontal);
+var ChevronsFromAxisHorizontalIcon = ChevronsFromAxisHorizontal;
+var ChevronsFromAxisVertical = /* @__PURE__ */ createIcon("chevrons-from-axis-vertical", void 0, L_ChevronsFromAxisVertical);
+var ChevronsFromAxisVerticalIcon = ChevronsFromAxisVertical;
 var ChevronsLeft = /* @__PURE__ */ createIcon("chevrons-left", IconSvg340, L_ChevronsLeft);
 var ChevronsLeftIcon = ChevronsLeft;
 var ChevronsLeftRight = /* @__PURE__ */ createIcon("chevrons-left-right", IconSvg341, L_ChevronsLeftRight);
@@ -66655,6 +67563,16 @@ var ChevronsRight = /* @__PURE__ */ createIcon("chevrons-right", IconSvg343, L_C
 var ChevronsRightIcon = ChevronsRight;
 var ChevronsRightLeft = /* @__PURE__ */ createIcon("chevrons-right-left", IconSvg344, L_ChevronsRightLeft);
 var ChevronsRightLeftIcon = ChevronsRightLeft;
+var ChevronsRightLeftOffset = /* @__PURE__ */ createIcon("chevrons-right-left-offset", void 0, L_ChevronsRightLeftOffset);
+var ChevronsRightLeftOffsetIcon = ChevronsRightLeftOffset;
+var ChevronsToAxisDashedHorizontal = /* @__PURE__ */ createIcon("chevrons-to-axis-dashed-horizontal", void 0, L_ChevronsToAxisDashedHorizontal);
+var ChevronsToAxisDashedHorizontalIcon = ChevronsToAxisDashedHorizontal;
+var ChevronsToAxisDashedVertical = /* @__PURE__ */ createIcon("chevrons-to-axis-dashed-vertical", void 0, L_ChevronsToAxisDashedVertical);
+var ChevronsToAxisDashedVerticalIcon = ChevronsToAxisDashedVertical;
+var ChevronsToAxisHorizontal = /* @__PURE__ */ createIcon("chevrons-to-axis-horizontal", void 0, L_ChevronsToAxisHorizontal);
+var ChevronsToAxisHorizontalIcon = ChevronsToAxisHorizontal;
+var ChevronsToAxisVertical = /* @__PURE__ */ createIcon("chevrons-to-axis-vertical", void 0, L_ChevronsToAxisVertical);
+var ChevronsToAxisVerticalIcon = ChevronsToAxisVertical;
 var ChevronsUp = /* @__PURE__ */ createIcon("chevrons-up", IconSvg345, L_ChevronsUp);
 var ChevronsUpDown = /* @__PURE__ */ createIcon("chevrons-up-down", IconSvg346, L_ChevronsUpDown);
 var ChevronsUpDownIcon = ChevronsUpDown;
@@ -66665,17 +67583,25 @@ var ChevronUpCircleIcon = ChevronUpCircle;
 var ChevronUpIcon = ChevronUp;
 var ChevronUpSquare = /* @__PURE__ */ createIcon("square-chevron-up", IconSvg1401, L_SquareChevronUp);
 var ChevronUpSquareIcon = ChevronUpSquare;
+var ChocolateBar = /* @__PURE__ */ createIcon("chocolate-bar", void 0, L_ChocolateBar);
+var ChocolateBarIcon = ChocolateBar;
 var Church = /* @__PURE__ */ createIcon("church", IconSvg348, L_Church);
 var ChurchIcon = Church;
 var Cigarette = /* @__PURE__ */ createIcon("cigarette", IconSvg349, L_Cigarette);
 var CigaretteIcon = Cigarette;
 var CigaretteOff = /* @__PURE__ */ createIcon("cigarette-off", IconSvg350, L_CigaretteOff);
 var CigaretteOffIcon = CigaretteOff;
+var Cinema = /* @__PURE__ */ createIcon("cinema", void 0, L_Cinema);
+var CinemaIcon = Cinema;
 var Circle = /* @__PURE__ */ createIcon("circle", IconSvg351, L_Circle);
 var CircleAlert = AlertCircle;
 var CircleAlertIcon = AlertCircle;
 var CircleArrowDown = ArrowDownCircle;
 var CircleArrowDownIcon = ArrowDownCircle;
+var CircleArrowDownLeftExit = ArrowDownLeftFromCircle;
+var CircleArrowDownLeftExitIcon = ArrowDownLeftFromCircle;
+var CircleArrowDownRightExit = ArrowDownRightFromCircle;
+var CircleArrowDownRightExitIcon = ArrowDownRightFromCircle;
 var CircleArrowLeft = ArrowLeftCircle;
 var CircleArrowLeftIcon = ArrowLeftCircle;
 var CircleArrowOutDownLeft = ArrowDownLeftFromCircle;
@@ -66690,6 +67616,12 @@ var CircleArrowRight = ArrowRightCircle;
 var CircleArrowRightIcon = ArrowRightCircle;
 var CircleArrowUp = ArrowUpCircle;
 var CircleArrowUpIcon = ArrowUpCircle;
+var CircleArrowUpLeftExit = ArrowUpLeftFromCircle;
+var CircleArrowUpLeftExitIcon = ArrowUpLeftFromCircle;
+var CircleArrowUpRightExit = ArrowUpRightFromCircle;
+var CircleArrowUpRightExitIcon = ArrowUpRightFromCircle;
+var CircleBounce = /* @__PURE__ */ createIcon("circle-bounce", void 0, L_CircleBounce);
+var CircleBounceIcon = CircleBounce;
 var CircleCheck = CheckCircle2;
 var CircleCheckBig = CheckCircle;
 var CircleCheckBigIcon = CheckCircle;
@@ -66700,6 +67632,14 @@ var CircleChevronLeft = ChevronLeftCircle;
 var CircleChevronLeftIcon = ChevronLeftCircle;
 var CircleChevronRight = ChevronRightCircle;
 var CircleChevronRightIcon = ChevronRightCircle;
+var CircleChevronsDown = /* @__PURE__ */ createIcon("circle-chevrons-down", void 0, L_CircleChevronsDown);
+var CircleChevronsDownIcon = CircleChevronsDown;
+var CircleChevronsLeft = /* @__PURE__ */ createIcon("circle-chevrons-left", void 0, L_CircleChevronsLeft);
+var CircleChevronsLeftIcon = CircleChevronsLeft;
+var CircleChevronsRight = /* @__PURE__ */ createIcon("circle-chevrons-right", void 0, L_CircleChevronsRight);
+var CircleChevronsRightIcon = CircleChevronsRight;
+var CircleChevronsUp = /* @__PURE__ */ createIcon("circle-chevrons-up", void 0, L_CircleChevronsUp);
+var CircleChevronsUpIcon = CircleChevronsUp;
 var CircleChevronUp = ChevronUpCircle;
 var CircleChevronUpIcon = ChevronUpCircle;
 var CircleDashed = /* @__PURE__ */ createIcon("circle-dashed", IconSvg367, L_CircleDashed);
@@ -66720,8 +67660,14 @@ var CircleEqual = /* @__PURE__ */ createIcon("circle-equal", IconSvg373, L_Circl
 var CircleEqualIcon = CircleEqual;
 var CircleEuro = /* @__PURE__ */ createIcon("circle-euro", void 0, L_CircleEuro);
 var CircleEuroIcon = CircleEuro;
+var CircleExclamationPoint = AlertCircle;
+var CircleExclamationPointIcon = AlertCircle;
 var CircleFadingArrowUp = /* @__PURE__ */ createIcon("circle-fading-arrow-up", IconSvg374, L_CircleFadingArrowUp);
 var CircleFadingArrowUpIcon = CircleFadingArrowUp;
+var CircleFadingCheck = /* @__PURE__ */ createIcon("circle-fading-check", void 0, L_CircleFadingCheck);
+var CircleFadingCheckIcon = CircleFadingCheck;
+var CircleFadingPlay = /* @__PURE__ */ createIcon("circle-fading-play", void 0, L_CircleFadingPlay);
+var CircleFadingPlayIcon = CircleFadingPlay;
 var CircleFadingPlus = /* @__PURE__ */ createIcon("circle-fading-plus", IconSvg375, L_CircleFadingPlus);
 var CircleFadingPlusIcon = CircleFadingPlus;
 var CircleGauge = /* @__PURE__ */ createIcon("circle-gauge", IconSvg376, L_CircleGauge);
@@ -66729,18 +67675,76 @@ var CircleGaugeIcon = CircleGauge;
 var CircleHelp = /* @__PURE__ */ createIcon("circle-help", IconSvg377, L_CircleQuestionMark);
 var CircleHelpIcon = CircleHelp;
 var CircleIcon = Circle;
+var CircleLetterA = /* @__PURE__ */ createIcon("circle-letter-a", void 0, L_CircleLetterA);
+var CircleLetterAIcon = CircleLetterA;
+var CircleLetterB = /* @__PURE__ */ createIcon("circle-letter-b", void 0, L_CircleLetterB);
+var CircleLetterBIcon = CircleLetterB;
+var CircleLetterC = /* @__PURE__ */ createIcon("copyright", IconSvg486, L_CircleLetterC);
+var CircleLetterCIcon = CircleLetterC;
+var CircleLetterD = /* @__PURE__ */ createIcon("circle-letter-d", void 0, L_CircleLetterD);
+var CircleLetterDIcon = CircleLetterD;
+var CircleLetterE = /* @__PURE__ */ createIcon("circle-letter-e", void 0, L_CircleLetterE);
+var CircleLetterEIcon = CircleLetterE;
+var CircleLetterF = /* @__PURE__ */ createIcon("circle-letter-f", void 0, L_CircleLetterF);
+var CircleLetterFIcon = CircleLetterF;
+var CircleLetterG = /* @__PURE__ */ createIcon("circle-letter-g", void 0, L_CircleLetterG);
+var CircleLetterGIcon = CircleLetterG;
+var CircleLetterH = /* @__PURE__ */ createIcon("circle-letter-h", void 0, L_CircleLetterH);
+var CircleLetterHIcon = CircleLetterH;
+var CircleLetterI = /* @__PURE__ */ createIcon("circle-letter-i", void 0, L_CircleLetterI);
+var CircleLetterIIcon = CircleLetterI;
+var CircleLetterJ = /* @__PURE__ */ createIcon("circle-letter-j", void 0, L_CircleLetterJ);
+var CircleLetterJIcon = CircleLetterJ;
+var CircleLetterK = /* @__PURE__ */ createIcon("circle-letter-k", void 0, L_CircleLetterK);
+var CircleLetterKIcon = CircleLetterK;
+var CircleLetterL = /* @__PURE__ */ createIcon("circle-letter-l", void 0, L_CircleLetterL);
+var CircleLetterLIcon = CircleLetterL;
+var CircleLetterM = /* @__PURE__ */ createIcon("circle-letter-m", void 0, L_CircleLetterM);
+var CircleLetterMIcon = CircleLetterM;
+var CircleLetterN = /* @__PURE__ */ createIcon("circle-letter-n", void 0, L_CircleLetterN);
+var CircleLetterNIcon = CircleLetterN;
+var CircleLetterO = /* @__PURE__ */ createIcon("circle-letter-o", void 0, L_CircleLetterO);
+var CircleLetterOIcon = CircleLetterO;
+var CircleLetterP = /* @__PURE__ */ createIcon("circle-parking", IconSvg380, L_CircleLetterP);
+var CircleLetterPIcon = CircleLetterP;
+var CircleLetterPOff = /* @__PURE__ */ createIcon("circle-parking-off", IconSvg381, L_CircleLetterPOff);
+var CircleLetterPOffIcon = CircleLetterPOff;
+var CircleLetterQ = /* @__PURE__ */ createIcon("circle-letter-q", void 0, L_CircleLetterQ);
+var CircleLetterQIcon = CircleLetterQ;
+var CircleLetterR = /* @__PURE__ */ createIcon("circle-letter-r", void 0, L_CircleLetterR);
+var CircleLetterRIcon = CircleLetterR;
+var CircleLetterS = /* @__PURE__ */ createIcon("circle-letter-s", void 0, L_CircleLetterS);
+var CircleLetterSIcon = CircleLetterS;
+var CircleLetterT = /* @__PURE__ */ createIcon("circle-letter-t", void 0, L_CircleLetterT);
+var CircleLetterTIcon = CircleLetterT;
+var CircleLetterU = /* @__PURE__ */ createIcon("circle-letter-u", void 0, L_CircleLetterU);
+var CircleLetterUIcon = CircleLetterU;
+var CircleLetterV = /* @__PURE__ */ createIcon("circle-letter-v", void 0, L_CircleLetterV);
+var CircleLetterVIcon = CircleLetterV;
+var CircleLetterW = /* @__PURE__ */ createIcon("circle-letter-w", void 0, L_CircleLetterW);
+var CircleLetterWIcon = CircleLetterW;
+var CircleLetterX = /* @__PURE__ */ createIcon("circle-letter-x", void 0, L_CircleLetterX);
+var CircleLetterXIcon = CircleLetterX;
+var CircleLetterY = /* @__PURE__ */ createIcon("circle-letter-y", void 0, L_CircleLetterY);
+var CircleLetterYIcon = CircleLetterY;
+var CircleLetterZ = /* @__PURE__ */ createIcon("circle-letter-z", void 0, L_CircleLetterZ);
+var CircleLetterZIcon = CircleLetterZ;
+var CircleList = /* @__PURE__ */ createIcon("circle-list", void 0, L_CircleList);
+var CircleListIcon = CircleList;
 var CircleMinus = /* @__PURE__ */ createIcon("circle-minus", IconSvg378, L_CircleMinus);
 var CircleMinusIcon = CircleMinus;
 var CircleOff = /* @__PURE__ */ createIcon("circle-off", IconSvg379, L_CircleOff);
 var CircleOffIcon = CircleOff;
-var CircleParking = /* @__PURE__ */ createIcon("circle-parking", IconSvg380, L_CircleParking);
-var CircleParkingIcon = CircleParking;
-var CircleParkingOff = /* @__PURE__ */ createIcon("circle-parking-off", IconSvg381, L_CircleParkingOff);
-var CircleParkingOffIcon = CircleParkingOff;
+var CircleParking = CircleLetterP;
+var CircleParkingIcon = CircleLetterP;
+var CircleParkingOff = CircleLetterPOff;
+var CircleParkingOffIcon = CircleLetterPOff;
 var CirclePause = /* @__PURE__ */ createIcon("circle-pause", IconSvg382, L_CirclePause);
 var CirclePauseIcon = CirclePause;
 var CirclePercent = /* @__PURE__ */ createIcon("circle-percent", IconSvg383, L_CirclePercent);
 var CirclePercentIcon = CirclePercent;
+var CirclePersonArmsSpread = /* @__PURE__ */ createIcon("circle-person-arms-spread", void 0, L_CirclePersonArmsSpread);
+var CirclePersonArmsSpreadIcon = CirclePersonArmsSpread;
 var CirclePile = /* @__PURE__ */ createIcon("circle-pile", IconSvg384, L_CirclePile);
 var CirclePileIcon = CirclePile;
 var CirclePlay = /* @__PURE__ */ createIcon("circle-play", IconSvg385, L_CirclePlay);
@@ -66761,6 +67765,8 @@ var CircleSlashedIcon = CircleSlash2;
 var CircleSlashIcon = CircleSlash;
 var CircleSmall = /* @__PURE__ */ createIcon("circle-small", IconSvg391, L_CircleSmall);
 var CircleSmallIcon = CircleSmall;
+var CircleSpeedLines = /* @__PURE__ */ createIcon("circle-speed-lines", void 0, L_CircleSpeedLines);
+var CircleSpeedLinesIcon = CircleSpeedLines;
 var CircleStar = /* @__PURE__ */ createIcon("circle-star", IconSvg392, L_CircleStar);
 var CircleStarIcon = CircleStar;
 var CircleStop = /* @__PURE__ */ createIcon("circle-stop", IconSvg393, L_CircleStop);
@@ -66836,7 +67842,7 @@ var Clock8 = /* @__PURE__ */ createIcon("clock-8", IconSvg424, L_Clock8);
 var Clock8Icon = Clock8;
 var Clock9 = /* @__PURE__ */ createIcon("clock-9", IconSvg425, L_Clock9);
 var Clock9Icon = Clock9;
-var ClockAlert = /* @__PURE__ */ createIcon("clock-alert", IconSvg426, L_ClockAlert);
+var ClockAlert = /* @__PURE__ */ createIcon("clock-alert", IconSvg426, L_ClockExclamationPoint);
 var ClockAlertIcon = ClockAlert;
 var ClockArrowDown = /* @__PURE__ */ createIcon("clock-arrow-down", IconSvg427, L_ClockArrowDown);
 var ClockArrowDownIcon = ClockArrowDown;
@@ -66848,6 +67854,8 @@ var ClockArrowUp = /* @__PURE__ */ createIcon("clock-arrow-up", IconSvg428, L_Cl
 var ClockArrowUpIcon = ClockArrowUp;
 var ClockCheck = /* @__PURE__ */ createIcon("clock-check", IconSvg429, L_ClockCheck);
 var ClockCheckIcon = ClockCheck;
+var ClockExclamationPoint = ClockAlert;
+var ClockExclamationPointIcon = ClockAlert;
 var ClockFading = /* @__PURE__ */ createIcon("clock-fading", IconSvg430, L_ClockFading);
 var ClockFadingIcon = ClockFading;
 var ClockIcon = Clock;
@@ -66856,7 +67864,7 @@ var ClockPlusIcon = ClockPlus;
 var ClosedCaption = /* @__PURE__ */ createIcon("closed-caption", IconSvg432, L_ClosedCaption);
 var ClosedCaptionIcon = ClosedCaption;
 var Cloud = /* @__PURE__ */ createIcon("cloud", IconSvg433, L_Cloud);
-var CloudAlert = /* @__PURE__ */ createIcon("cloud-alert", IconSvg434, L_CloudAlert);
+var CloudAlert = /* @__PURE__ */ createIcon("cloud-alert", IconSvg434, L_CloudExclamationPoint);
 var CloudAlertIcon = CloudAlert;
 var CloudBackup = /* @__PURE__ */ createIcon("cloud-backup", IconSvg435, L_CloudBackup);
 var CloudBackupIcon = CloudBackup;
@@ -66868,6 +67876,8 @@ var CloudDownload = /* @__PURE__ */ createIcon("cloud-download", IconSvg438, L_C
 var CloudDownloadIcon = CloudDownload;
 var CloudDrizzle = /* @__PURE__ */ createIcon("cloud-drizzle", IconSvg439, L_CloudDrizzle);
 var CloudDrizzleIcon = CloudDrizzle;
+var CloudExclamationPoint = CloudAlert;
+var CloudExclamationPointIcon = CloudAlert;
 var CloudFog = /* @__PURE__ */ createIcon("cloud-fog", IconSvg440, L_CloudFog);
 var CloudFogIcon = CloudFog;
 var CloudHail = /* @__PURE__ */ createIcon("cloud-hail", IconSvg441, L_CloudHail);
@@ -66918,6 +67928,10 @@ var CoinsIcon = Coins;
 var Columns = /* @__PURE__ */ createIcon("columns-2", IconSvg461, L_Columns2);
 var Columns2 = Columns;
 var Columns2Icon = Columns;
+var Columns2PlusLeft = /* @__PURE__ */ createIcon("columns-2-plus-left", void 0, L_Columns2PlusLeft);
+var Columns2PlusLeftIcon = Columns2PlusLeft;
+var Columns2PlusRight = /* @__PURE__ */ createIcon("columns-2-plus-right", void 0, L_Columns2PlusRight);
+var Columns2PlusRightIcon = Columns2PlusRight;
 var Columns3 = /* @__PURE__ */ createIcon("columns-3", IconSvg462, L_Columns3);
 var Columns3Cog = /* @__PURE__ */ createIcon("columns-3-cog", IconSvg463, L_Columns3Cog);
 var Columns3CogIcon = Columns3Cog;
@@ -66967,8 +67981,8 @@ var CopyMinus = /* @__PURE__ */ createIcon("copy-minus", IconSvg481, L_CopyMinus
 var CopyMinusIcon = CopyMinus;
 var CopyPlus = /* @__PURE__ */ createIcon("copy-plus", IconSvg482, L_CopyPlus);
 var CopyPlusIcon = CopyPlus;
-var Copyright = /* @__PURE__ */ createIcon("copyright", IconSvg486, L_Copyright);
-var CopyrightIcon = Copyright;
+var Copyright = CircleLetterC;
+var CopyrightIcon = CircleLetterC;
 var CopySlash = /* @__PURE__ */ createIcon("copy-slash", IconSvg483, L_CopySlash);
 var CopySlashIcon = CopySlash;
 var CopyX = /* @__PURE__ */ createIcon("copy-x", IconSvg484, L_CopyX);
@@ -66990,6 +68004,8 @@ var CornerUpLeftIcon = CornerUpLeft;
 var CornerUpRight = /* @__PURE__ */ createIcon("corner-up-right", IconSvg494, L_CornerUpRight);
 var CornerUpRightIcon = CornerUpRight;
 var Cpu = /* @__PURE__ */ createIcon("cpu", IconSvg495, L_Cpu);
+var CpuAi = /* @__PURE__ */ createIcon("cpu-ai", void 0, L_CpuAi);
+var CpuAiIcon = CpuAi;
 var CpuIcon = Cpu;
 var CreativeCommons = /* @__PURE__ */ createIcon("creative-commons", IconSvg496, L_CreativeCommons);
 var CreativeCommonsIcon = CreativeCommons;
@@ -67038,6 +68054,8 @@ var DatabaseBackup = /* @__PURE__ */ createIcon("database-backup", IconSvg509, L
 var DatabaseBackupIcon = DatabaseBackup;
 var DatabaseCheck = /* @__PURE__ */ createIcon("database-check", void 0, L_DatabaseCheck);
 var DatabaseCheckIcon = DatabaseCheck;
+var DatabaseCog = /* @__PURE__ */ createIcon("database-cog", void 0, L_DatabaseCog);
+var DatabaseCogIcon = DatabaseCog;
 var DatabaseIcon = Database;
 var DatabaseMinus = /* @__PURE__ */ createIcon("database-minus", void 0, L_DatabaseMinus);
 var DatabaseMinusIcon = DatabaseMinus;
@@ -67057,6 +68075,12 @@ var Delete = /* @__PURE__ */ createIcon("delete", IconSvg514, L_Delete);
 var DeleteIcon = Delete;
 var Dessert = /* @__PURE__ */ createIcon("dessert", IconSvg515, L_Dessert);
 var DessertIcon = Dessert;
+var DiagramFlowHorizontal = /* @__PURE__ */ createIcon("diagram-flow-horizontal", void 0, L_DiagramFlowHorizontal);
+var DiagramFlowHorizontalIcon = DiagramFlowHorizontal;
+var DiagramFlowVertical = /* @__PURE__ */ createIcon("diagram-flow-vertical", void 0, L_DiagramFlowVertical);
+var DiagramFlowVerticalIcon = DiagramFlowVertical;
+var DiagramSankey = /* @__PURE__ */ createIcon("diagram-sankey", void 0, L_DiagramSankey);
+var DiagramSankeyIcon = DiagramSankey;
 var Diameter = /* @__PURE__ */ createIcon("diameter", IconSvg516, L_Diameter);
 var DiameterIcon = Diameter;
 var Diamond = /* @__PURE__ */ createIcon("diamond", IconSvg517, L_Diamond);
@@ -67091,6 +68115,8 @@ var Disc3Icon = Disc3;
 var DiscAlbum = /* @__PURE__ */ createIcon("disc-album", IconSvg532, L_DiscAlbum);
 var DiscAlbumIcon = DiscAlbum;
 var DiscIcon = Disc;
+var DisplayPort = /* @__PURE__ */ createIcon("display-port", void 0, L_DisplayPort);
+var DisplayPortIcon = DisplayPort;
 var Divide = /* @__PURE__ */ createIcon("divide", IconSvg534, L_Divide);
 var DivideCircle = CircleDivide;
 var DivideCircleIcon = CircleDivide;
@@ -67104,6 +68130,8 @@ var DnaOffIcon = DnaOff;
 var Dock = /* @__PURE__ */ createIcon("dock", IconSvg537, L_Dock);
 var DockIcon = Dock;
 var Dog = /* @__PURE__ */ createIcon("dog", IconSvg538, L_Dog);
+var Doghouse = /* @__PURE__ */ createIcon("doghouse", void 0, L_Doghouse);
+var DoghouseIcon = Doghouse;
 var DogIcon = Dog;
 var DollarSign = /* @__PURE__ */ createIcon("dollar-sign", IconSvg539, L_DollarSign);
 var DollarSignIcon = DollarSign;
@@ -67152,6 +68180,10 @@ var DrumstickIcon = Drumstick;
 var Dumbbell = /* @__PURE__ */ createIcon("dumbbell", IconSvg556, L_Dumbbell);
 var DumbbellIcon = Dumbbell;
 var Ear = /* @__PURE__ */ createIcon("ear", IconSvg557, L_Ear);
+var Earbuds = /* @__PURE__ */ createIcon("earbuds", void 0, L_Earbuds);
+var EarbudsIcon = Earbuds;
+var EarbudsOff = /* @__PURE__ */ createIcon("earbuds-off", void 0, L_EarbudsOff);
+var EarbudsOffIcon = EarbudsOff;
 var EarIcon = Ear;
 var EarOff = /* @__PURE__ */ createIcon("ear-off", IconSvg558, L_EarOff);
 var EarOffIcon = EarOff;
@@ -67173,14 +68205,22 @@ var EggFriedIcon = EggFried;
 var EggIcon = Egg;
 var EggOff = /* @__PURE__ */ createIcon("egg-off", IconSvg564, L_EggOff);
 var EggOffIcon = EggOff;
+var EighthNote = /* @__PURE__ */ createIcon("music-2", IconSvg1057, L_EighthNote);
+var EighthNoteIcon = EighthNote;
+var EighthNotes = /* @__PURE__ */ createIcon("music", IconSvg1056, L_EighthNotes);
+var EighthNotesIcon = EighthNotes;
 var Eject = /* @__PURE__ */ createIcon("eject", void 0, L_Eject);
 var EjectIcon = Eject;
+var Elevator = /* @__PURE__ */ createIcon("elevator", void 0, L_Elevator);
+var ElevatorIcon = Elevator;
 var Ellipse = /* @__PURE__ */ createIcon("ellipse", IconSvg565, L_Ellipse);
 var EllipseIcon = Ellipse;
 var Ellipsis = /* @__PURE__ */ createIcon("ellipsis", IconSvg566, L_Ellipsis);
 var EllipsisIcon = Ellipsis;
 var EllipsisVertical = /* @__PURE__ */ createIcon("ellipsis-vertical", IconSvg567, L_EllipsisVertical);
 var EllipsisVerticalIcon = EllipsisVertical;
+var EmiratiDirham = /* @__PURE__ */ createIcon("emirati-dirham", void 0, L_EmiratiDirham);
+var EmiratiDirhamIcon = EmiratiDirham;
 var Engine = /* @__PURE__ */ createIcon("engine", void 0, L_Engine);
 var EngineIcon = Engine;
 var Equal = /* @__PURE__ */ createIcon("equal", IconSvg568, L_Equal);
@@ -67201,6 +68241,8 @@ var Euro = /* @__PURE__ */ createIcon("euro", IconSvg573, L_Euro);
 var EuroIcon = Euro;
 var EvCharger = /* @__PURE__ */ createIcon("ev-charger", IconSvg574, L_EvCharger);
 var EvChargerIcon = EvCharger;
+var ExclamationMark = /* @__PURE__ */ createIcon("exclamation-mark", void 0, L_ExclamationMark);
+var ExclamationMarkIcon = ExclamationMark;
 var Expand = /* @__PURE__ */ createIcon("expand", IconSvg575, L_Expand);
 var ExpandIcon = Expand;
 var ExternalLink = /* @__PURE__ */ createIcon("external-link", IconSvg576, L_ExternalLink);
@@ -67292,6 +68334,8 @@ var FileCog = /* @__PURE__ */ createIcon("file-cog", IconSvg604, L_FileCog);
 var FileCog2 = FileCog;
 var FileCog2Icon = FileCog;
 var FileCogIcon = FileCog;
+var FileDatabase = /* @__PURE__ */ createIcon("file-database", void 0, L_FileDatabase);
+var FileDatabaseIcon = FileDatabase;
 var FileDiff = /* @__PURE__ */ createIcon("file-diff", IconSvg605, L_FileDiff);
 var FileDiffIcon = FileDiff;
 var FileDigit = /* @__PURE__ */ createIcon("file-digit", IconSvg606, L_FileDigit);
@@ -67379,6 +68423,8 @@ var FileTerminal = /* @__PURE__ */ createIcon("file-terminal", IconSvg633, L_Fil
 var FileTerminalIcon = FileTerminal;
 var FileText = /* @__PURE__ */ createIcon("file-text", IconSvg634, L_FileText);
 var FileTextIcon = FileText;
+var FileTextSparkles = /* @__PURE__ */ createIcon("file-text-sparkles", void 0, L_FileTextSparkles);
+var FileTextSparklesIcon = FileTextSparkles;
 var FileType = /* @__PURE__ */ createIcon("file-type", IconSvg635, L_FileType);
 var FileType2 = /* @__PURE__ */ createIcon("file-type-corner", IconSvg636, L_FileTypeCorner);
 var FileType2Icon = FileType2;
@@ -67451,13 +68497,13 @@ var FlaskConicalOff = /* @__PURE__ */ createIcon("flask-conical-off", IconSvg661
 var FlaskConicalOffIcon = FlaskConicalOff;
 var FlaskRound = /* @__PURE__ */ createIcon("flask-round", IconSvg662, L_FlaskRound);
 var FlaskRoundIcon = FlaskRound;
-var FlipHorizontal = /* @__PURE__ */ createIcon("square-centerline-dashed-horizontal", IconSvg1393, L_SquareCenterlineDashedHorizontal);
-var FlipHorizontal2 = /* @__PURE__ */ createIcon("triangles-centerline-dashed-horizontal", IconSvg1565, L_TrianglesCenterlineDashedHorizontal);
-var FlipHorizontal2Icon = FlipHorizontal2;
+var FlipHorizontal = /* @__PURE__ */ createIcon("square-centerline-dashed-horizontal", IconSvg1393, L_SquareAxisDashedVertical);
+var FlipHorizontal2 = CaretsToAxisDashedHorizontal;
+var FlipHorizontal2Icon = CaretsToAxisDashedHorizontal;
 var FlipHorizontalIcon = FlipHorizontal;
-var FlipVertical = /* @__PURE__ */ createIcon("square-centerline-dashed-vertical", IconSvg1394, L_SquareCenterlineDashedVertical);
-var FlipVertical2 = /* @__PURE__ */ createIcon("triangles-centerline-dashed-vertical", IconSvg1566, L_TrianglesCenterlineDashedVertical);
-var FlipVertical2Icon = FlipVertical2;
+var FlipVertical = /* @__PURE__ */ createIcon("square-centerline-dashed-vertical", IconSvg1394, L_SquareAxisDashedHorizontal);
+var FlipVertical2 = CaretsToAxisDashedVertical;
+var FlipVertical2Icon = CaretsToAxisDashedVertical;
 var FlipVerticalIcon = FlipVertical;
 var Flower = /* @__PURE__ */ createIcon("flower", IconSvg663, L_Flower);
 var Flower2 = /* @__PURE__ */ createIcon("flower-2", IconSvg664, L_Flower2);
@@ -67505,6 +68551,8 @@ var FolderLock = /* @__PURE__ */ createIcon("folder-lock", IconSvg683, L_FolderL
 var FolderLockIcon = FolderLock;
 var FolderMinus = /* @__PURE__ */ createIcon("folder-minus", IconSvg684, L_FolderMinus);
 var FolderMinusIcon = FolderMinus;
+var FolderNetwork = /* @__PURE__ */ createIcon("folder-network", void 0, L_FolderNetwork);
+var FolderNetworkIcon = FolderNetwork;
 var FolderOpen = /* @__PURE__ */ createIcon("folder-open", IconSvg685, L_FolderOpen);
 var FolderOpenDot = /* @__PURE__ */ createIcon("folder-open-dot", IconSvg686, L_FolderOpenDot);
 var FolderOpenDotIcon = FolderOpenDot;
@@ -67514,6 +68562,8 @@ var FolderOutputIcon = FolderOutput;
 var FolderPen = FolderEdit;
 var FolderPenIcon = FolderEdit;
 var FolderPlus = /* @__PURE__ */ createIcon("folder-plus", IconSvg689, L_FolderPlus);
+var FolderPlusCorner = /* @__PURE__ */ createIcon("folder-plus-corner", void 0, L_FolderPlusCorner);
+var FolderPlusCornerIcon = FolderPlusCorner;
 var FolderPlusIcon = FolderPlus;
 var FolderRoot = /* @__PURE__ */ createIcon("folder-root", IconSvg690, L_FolderRoot);
 var FolderRootIcon = FolderRoot;
@@ -67531,12 +68581,20 @@ var FolderTree = /* @__PURE__ */ createIcon("folder-tree", IconSvg695, L_FolderT
 var FolderTreeIcon = FolderTree;
 var FolderUp = /* @__PURE__ */ createIcon("folder-up", IconSvg696, L_FolderUp);
 var FolderUpIcon = FolderUp;
+var FolderUser = /* @__PURE__ */ createIcon("folder-user", void 0, L_FolderUser);
+var FolderUserIcon = FolderUser;
+var FolderUsers = /* @__PURE__ */ createIcon("folder-users", void 0, L_FolderUsers);
+var FolderUsersIcon = FolderUsers;
 var FolderX = /* @__PURE__ */ createIcon("folder-x", IconSvg697, L_FolderX);
 var FolderXIcon = FolderX;
-var FoldHorizontal = /* @__PURE__ */ createIcon("fold-horizontal", IconSvg666, L_FoldHorizontal);
-var FoldHorizontalIcon = FoldHorizontal;
-var FoldVertical = /* @__PURE__ */ createIcon("fold-vertical", IconSvg667, L_FoldVertical);
-var FoldVerticalIcon = FoldVertical;
+var FoldHorizontal = ArrowsToAxisDashedVertical;
+var FoldHorizontalIcon = ArrowsToAxisDashedVertical;
+var FoldVertical = ArrowsToAxisDashedHorizontal;
+var FoldVerticalIcon = ArrowsToAxisDashedHorizontal;
+var Football = /* @__PURE__ */ createIcon("football", void 0, L_Football);
+var FootballHelmet = /* @__PURE__ */ createIcon("football-helmet", void 0, L_FootballHelmet);
+var FootballHelmetIcon = FootballHelmet;
+var FootballIcon = Football;
 var Footprints = /* @__PURE__ */ createIcon("footprints", IconSvg699, L_Footprints);
 var FootprintsIcon = Footprints;
 var ForkKnife = /* @__PURE__ */ createIcon("utensils", IconSvg1617, L_Utensils);
@@ -67654,8 +68712,12 @@ var GlassWaterIcon = GlassWater;
 var Globe = /* @__PURE__ */ createIcon("globe", IconSvg745, L_Globe);
 var Globe2 = Earth;
 var Globe2Icon = Earth;
+var GlobeBan = /* @__PURE__ */ createIcon("globe-ban", void 0, L_GlobeBan);
+var GlobeBanIcon = GlobeBan;
 var GlobeCheck = /* @__PURE__ */ createIcon("globe-check", void 0, L_GlobeCheck);
 var GlobeCheckIcon = GlobeCheck;
+var GlobeClock = /* @__PURE__ */ createIcon("globe-clock", void 0, L_GlobeClock);
+var GlobeClockIcon = GlobeClock;
 var GlobeCode = /* @__PURE__ */ createIcon("globe-code", void 0, L_GlobeCode);
 var GlobeCodeIcon = GlobeCode;
 var GlobeIcon = Globe;
@@ -67663,10 +68725,14 @@ var GlobeLock = /* @__PURE__ */ createIcon("globe-lock", IconSvg746, L_GlobeLock
 var GlobeLockIcon = GlobeLock;
 var GlobeOff = /* @__PURE__ */ createIcon("globe-off", IconSvg747, L_GlobeOff);
 var GlobeOffIcon = GlobeOff;
+var GlobePlus = /* @__PURE__ */ createIcon("globe-plus", void 0, L_GlobePlus);
+var GlobePlusIcon = GlobePlus;
 var GlobeX = /* @__PURE__ */ createIcon("globe-x", IconSvg748, L_GlobeX);
 var GlobeXIcon = GlobeX;
 var Goal = /* @__PURE__ */ createIcon("goal", IconSvg749, L_Goal);
 var GoalIcon = Goal;
+var GolfBall = /* @__PURE__ */ createIcon("golf-ball", void 0, L_GolfBall);
+var GolfBallIcon = GolfBall;
 var Gpu = /* @__PURE__ */ createIcon("gpu", IconSvg750, L_Gpu);
 var GpuIcon = Gpu;
 var Grab = /* @__PURE__ */ createIcon("hand-grab", IconSvg770, L_HandGrab);
@@ -67675,6 +68741,14 @@ var GraduationCap = /* @__PURE__ */ createIcon("graduation-cap", IconSvg751, L_G
 var GraduationCapIcon = GraduationCap;
 var Grape = /* @__PURE__ */ createIcon("grape", IconSvg752, L_Grape);
 var GrapeIcon = Grape;
+var GraphHub = /* @__PURE__ */ createIcon("graph-hub", void 0, L_GraphHub);
+var GraphHubIcon = GraphHub;
+var GraphPath = /* @__PURE__ */ createIcon("graph-path", void 0, L_GraphPath);
+var GraphPathIcon = GraphPath;
+var GraphRing = /* @__PURE__ */ createIcon("graph-ring", void 0, L_GraphRing);
+var GraphRingIcon = GraphRing;
+var GraphStar = /* @__PURE__ */ createIcon("graph-star", void 0, L_GraphStar);
+var GraphStarIcon = GraphStar;
 var Grid = /* @__PURE__ */ createIcon("grid-3-x-3", IconSvg758, L_Grid3x3);
 var Grid2x2 = /* @__PURE__ */ createIcon("grid-2-x-2", IconSvg753, L_Grid2x2);
 var Grid2X2 = Grid2x2;
@@ -67693,12 +68767,24 @@ var Grid2X2X = Grid2x2X;
 var Grid2x2XIcon = Grid2x2X;
 var Grid2X2XIcon = Grid2x2X;
 var Grid3x2 = /* @__PURE__ */ createIcon("grid-3-x-2", IconSvg757, L_Grid3x2);
+var Grid3X2 = Grid3x2;
 var Grid3x2Icon = Grid3x2;
+var Grid3X2Icon = Grid3x2;
 var Grid3x3 = Grid;
 var Grid3X3 = Grid;
 var Grid3x3Icon = Grid;
 var Grid3X3Icon = Grid;
+var Grid3x3Off = /* @__PURE__ */ createIcon("grid-3-x-3-off", void 0, L_Grid3x3Off);
+var Grid3X3Off = Grid3x3Off;
+var Grid3x3OffIcon = Grid3x3Off;
+var Grid3X3OffIcon = Grid3x3Off;
 var GridIcon = Grid;
+var GridLines = /* @__PURE__ */ createIcon("grid-lines", void 0, L_GridLines);
+var GridLinesHorizontal = /* @__PURE__ */ createIcon("grid-lines-horizontal", void 0, L_GridLinesHorizontal);
+var GridLinesHorizontalIcon = GridLinesHorizontal;
+var GridLinesIcon = GridLines;
+var GridLinesVertical = /* @__PURE__ */ createIcon("grid-lines-vertical", void 0, L_GridLinesVertical);
+var GridLinesVerticalIcon = GridLinesVertical;
 var Grip = /* @__PURE__ */ createIcon("grip", IconSvg759, L_Grip);
 var GripHorizontal = /* @__PURE__ */ createIcon("grip-horizontal", IconSvg760, L_GripHorizontal);
 var GripHorizontalIcon = GripHorizontal;
@@ -67710,7 +68796,11 @@ var GroceriesIcon = Groceries;
 var Group = /* @__PURE__ */ createIcon("group", IconSvg762, L_Group);
 var GroupIcon = Group;
 var Guitar = /* @__PURE__ */ createIcon("guitar", IconSvg763, L_Guitar);
+var GuitarElectric = /* @__PURE__ */ createIcon("guitar-electric", void 0, L_GuitarElectric);
+var GuitarElectricIcon = GuitarElectric;
 var GuitarIcon = Guitar;
+var HalfNote = /* @__PURE__ */ createIcon("music-3", IconSvg1058, L_HalfNote);
+var HalfNoteIcon = HalfNote;
 var Ham = /* @__PURE__ */ createIcon("ham", IconSvg764, L_Ham);
 var Hamburger = /* @__PURE__ */ createIcon("hamburger", IconSvg765, L_Hamburger);
 var HamburgerIcon = Hamburger;
@@ -67737,8 +68827,12 @@ var HandMetal = /* @__PURE__ */ createIcon("hand-metal", IconSvg773, L_HandMetal
 var HandMetalIcon = HandMetal;
 var HandPlatter = /* @__PURE__ */ createIcon("hand-platter", IconSvg774, L_HandPlatter);
 var HandPlatterIcon = HandPlatter;
+var HandsFolded = /* @__PURE__ */ createIcon("hands-folded", void 0, L_HandsFolded);
+var HandsFoldedIcon = HandsFolded;
 var Handshake = /* @__PURE__ */ createIcon("handshake", IconSvg776, L_Handshake);
 var HandshakeIcon = Handshake;
+var HandTruck = /* @__PURE__ */ createIcon("hand-truck", void 0, L_HandTruck);
+var HandTruckIcon = HandTruck;
 var HardDrive = /* @__PURE__ */ createIcon("hard-drive", IconSvg777, L_HardDrive);
 var HardDriveDownload = /* @__PURE__ */ createIcon("hard-drive-download", IconSvg778, L_HardDriveDownload);
 var HardDriveDownloadIcon = HardDriveDownload;
@@ -67757,7 +68851,7 @@ var Hd = /* @__PURE__ */ createIcon("hd", IconSvg784, L_Hd);
 var HdIcon = Hd;
 var HdmiPort = /* @__PURE__ */ createIcon("hdmi-port", IconSvg785, L_HdmiPort);
 var HdmiPortIcon = HdmiPort;
-var Heading = /* @__PURE__ */ createIcon("heading", IconSvg786, L_Heading);
+var Heading = /* @__PURE__ */ createIcon("heading", IconSvg786, L_LetterH);
 var Heading1 = /* @__PURE__ */ createIcon("heading-1", IconSvg787, L_Heading1);
 var Heading1Icon = Heading1;
 var Heading2 = /* @__PURE__ */ createIcon("heading-2", IconSvg788, L_Heading2);
@@ -67809,6 +68903,10 @@ var HikingStick = /* @__PURE__ */ createIcon("hiking-stick", void 0, L_HikingSti
 var HikingStickIcon = HikingStick;
 var History = /* @__PURE__ */ createIcon("history", IconSvg807, L_RotateCcwClock);
 var HistoryIcon = History;
+var HockeyStick = /* @__PURE__ */ createIcon("hockey-stick", void 0, L_HockeyStick);
+var HockeyStickIcon = HockeyStick;
+var Hole = /* @__PURE__ */ createIcon("hole", void 0, L_Hole);
+var HoleIcon = Hole;
 var Home = /* @__PURE__ */ createIcon("home", IconSvg808, L_House);
 var HomeIcon = Home;
 var Hop = /* @__PURE__ */ createIcon("hop", IconSvg809, L_Hop);
@@ -67817,6 +68915,8 @@ var HopOff = /* @__PURE__ */ createIcon("hop-off", IconSvg810, L_HopOff);
 var HopOffIcon = HopOff;
 var Hospital = /* @__PURE__ */ createIcon("hospital", IconSvg811, L_Hospital);
 var HospitalIcon = Hospital;
+var HotAirBalloon = /* @__PURE__ */ createIcon("hot-air-balloon", void 0, L_HotAirBalloon);
+var HotAirBalloonIcon = HotAirBalloon;
 var Hotel = /* @__PURE__ */ createIcon("hotel", IconSvg812, L_Hotel);
 var HotelIcon = Hotel;
 var Hourglass = /* @__PURE__ */ createIcon("hourglass", IconSvg813, L_Hourglass);
@@ -67824,6 +68924,10 @@ var HourglassCog = /* @__PURE__ */ createIcon("hourglass-cog", void 0, L_Hourgla
 var HourglassCogIcon = HourglassCog;
 var HourglassIcon = Hourglass;
 var House = Home;
+var HouseArrowLeft = /* @__PURE__ */ createIcon("house-arrow-left", void 0, L_HouseArrowLeft);
+var HouseArrowLeftIcon = HouseArrowLeft;
+var HouseArrowRight = /* @__PURE__ */ createIcon("house-arrow-right", void 0, L_HouseArrowRight);
+var HouseArrowRightIcon = HouseArrowRight;
 var HouseCog = /* @__PURE__ */ createIcon("house-cog", void 0, L_HouseCog);
 var HouseCogIcon = HouseCog;
 var HouseHeart = /* @__PURE__ */ createIcon("house-heart", IconSvg814, L_HouseHeart);
@@ -67832,6 +68936,8 @@ var HouseIcon = Home;
 var HousePlug = /* @__PURE__ */ createIcon("house-plug", IconSvg815, L_HousePlug);
 var HousePlugIcon = HousePlug;
 var HousePlus = /* @__PURE__ */ createIcon("house-plus", IconSvg816, L_HousePlus);
+var HousePlusCenter = /* @__PURE__ */ createIcon("house-plus-center", void 0, L_HousePlusCenter);
+var HousePlusCenterIcon = HousePlusCenter;
 var HousePlusIcon = HousePlus;
 var Houses = /* @__PURE__ */ createIcon("houses", void 0, L_Houses);
 var HousesIcon = Houses;
@@ -67845,6 +68951,10 @@ var IceCreamBowlIcon = IceCream2;
 var IceCreamCone = IceCream;
 var IceCreamConeIcon = IceCream;
 var IceCreamIcon = IceCream;
+var IceHockey = HockeyStick;
+var IceHockeyIcon = HockeyStick;
+var IceSkate = /* @__PURE__ */ createIcon("ice-skate", void 0, L_IceSkate);
+var IceSkateIcon = IceSkate;
 var IdCard = /* @__PURE__ */ createIcon("id-card", IconSvg820, L_IdCard);
 var IdCardIcon = IdCard;
 var IdCardLanyard = /* @__PURE__ */ createIcon("id-card-lanyard", IconSvg821, L_IdCardLanyard);
@@ -67863,6 +68973,8 @@ var ImagePlus = /* @__PURE__ */ createIcon("image-plus", IconSvg827, L_ImagePlus
 var ImagePlusIcon = ImagePlus;
 var Images = /* @__PURE__ */ createIcon("images", IconSvg830, L_Images);
 var ImagesIcon = Images;
+var ImageSparkles = /* @__PURE__ */ createIcon("image-sparkles", void 0, L_ImageSparkles);
+var ImageSparklesIcon = ImageSparkles;
 var ImageUp = /* @__PURE__ */ createIcon("image-up", IconSvg828, L_ImageUp);
 var ImageUpIcon = ImageUp;
 var ImageUpscale = /* @__PURE__ */ createIcon("image-upscale", IconSvg829, L_ImageUpscale);
@@ -67895,6 +69007,8 @@ var IterationCw = /* @__PURE__ */ createIcon("iteration-cw", IconSvg840, L_Itera
 var IterationCwIcon = IterationCw;
 var IvBag = /* @__PURE__ */ createIcon("iv-bag", void 0, L_IvBag);
 var IvBagIcon = IvBag;
+var Jacket = /* @__PURE__ */ createIcon("jacket", void 0, L_Jacket);
+var JacketIcon = Jacket;
 var JapaneseYen = /* @__PURE__ */ createIcon("japanese-yen", IconSvg841, L_JapaneseYen);
 var JapaneseYenIcon = JapaneseYen;
 var Joystick = /* @__PURE__ */ createIcon("joystick", IconSvg842, L_Joystick);
@@ -67949,6 +69063,8 @@ var LaptopMinimal = Laptop2;
 var LaptopMinimalCheck = /* @__PURE__ */ createIcon("laptop-minimal-check", IconSvg862, L_LaptopMinimalCheck);
 var LaptopMinimalCheckIcon = LaptopMinimalCheck;
 var LaptopMinimalIcon = Laptop2;
+var Laser = /* @__PURE__ */ createIcon("laser", void 0, L_Laser);
+var LaserIcon = Laser;
 var Lasso = /* @__PURE__ */ createIcon("lasso", IconSvg863, L_Lasso);
 var LassoIcon = Lasso;
 var LassoSelect = /* @__PURE__ */ createIcon("lasso-select", IconSvg864, L_LassoSelect);
@@ -67986,6 +69102,8 @@ var LayoutGrid = /* @__PURE__ */ createIcon("layout-grid", IconSvg870, L_LayoutG
 var LayoutGridCircles = /* @__PURE__ */ createIcon("layout-grid-circles", void 0, L_LayoutGridCircles);
 var LayoutGridCirclesIcon = LayoutGridCircles;
 var LayoutGridIcon = LayoutGrid;
+var LayoutGridPlus = /* @__PURE__ */ createIcon("layout-grid-plus", void 0, L_LayoutGridPlus);
+var LayoutGridPlusIcon = LayoutGridPlus;
 var LayoutIcon = Layout;
 var LayoutList = /* @__PURE__ */ createIcon("layout-list", IconSvg871, L_LayoutList);
 var LayoutListIcon = LayoutList;
@@ -68007,10 +69125,64 @@ var LensConcaveIcon = LensConcave;
 var LensConvex = /* @__PURE__ */ createIcon("lens-convex", IconSvg879, L_LensConvex);
 var LensConvexIcon = LensConvex;
 var LensIcon = Lens;
+var LetterA = /* @__PURE__ */ createIcon("letter-a", void 0, L_LetterA);
+var LetterAIcon = LetterA;
+var LetterB = Bold;
+var LetterBIcon = Bold;
+var LetterC = /* @__PURE__ */ createIcon("letter-c", void 0, L_LetterC);
+var LetterCIcon = LetterC;
+var LetterD = /* @__PURE__ */ createIcon("letter-d", void 0, L_LetterD);
+var LetterDIcon = LetterD;
+var LetterE = /* @__PURE__ */ createIcon("letter-e", void 0, L_LetterE);
+var LetterEIcon = LetterE;
+var LetterF = /* @__PURE__ */ createIcon("letter-f", void 0, L_LetterF);
+var LetterFIcon = LetterF;
+var LetterG = /* @__PURE__ */ createIcon("letter-g", void 0, L_LetterG);
+var LetterGIcon = LetterG;
+var LetterH = Heading;
+var LetterHIcon = Heading;
+var LetterI = /* @__PURE__ */ createIcon("letter-i", void 0, L_LetterI);
+var LetterIIcon = LetterI;
+var LetterJ = /* @__PURE__ */ createIcon("letter-j", void 0, L_LetterJ);
+var LetterJIcon = LetterJ;
+var LetterK = /* @__PURE__ */ createIcon("letter-k", void 0, L_LetterK);
+var LetterKIcon = LetterK;
+var LetterL = /* @__PURE__ */ createIcon("letter-l", void 0, L_LetterL);
+var LetterLIcon = LetterL;
+var LetterM = /* @__PURE__ */ createIcon("letter-m", void 0, L_LetterM);
+var LetterMIcon = LetterM;
+var LetterN = /* @__PURE__ */ createIcon("letter-n", void 0, L_LetterN);
+var LetterNIcon = LetterN;
+var LetterO = /* @__PURE__ */ createIcon("letter-o", void 0, L_LetterO);
+var LetterOIcon = LetterO;
+var LetterP = /* @__PURE__ */ createIcon("letter-p", void 0, L_LetterP);
+var LetterPIcon = LetterP;
+var LetterQ = /* @__PURE__ */ createIcon("letter-q", void 0, L_LetterQ);
+var LetterQIcon = LetterQ;
+var LetterR = /* @__PURE__ */ createIcon("letter-r", void 0, L_LetterR);
+var LetterRIcon = LetterR;
 var Letters = /* @__PURE__ */ createIcon("letters", void 0, L_Letters);
+var LetterS = /* @__PURE__ */ createIcon("letter-s", void 0, L_LetterS);
 var LettersIcon = Letters;
+var LetterSIcon = LetterS;
+var LetterSpacing = /* @__PURE__ */ createIcon("letter-spacing", void 0, L_LetterSpacing);
+var LetterSpacingIcon = LetterSpacing;
+var LetterT = /* @__PURE__ */ createIcon("letter-t", void 0, L_LetterT);
 var LetterText = /* @__PURE__ */ createIcon("text-initial", IconSvg1511, L_TextInitial);
 var LetterTextIcon = LetterText;
+var LetterTIcon = LetterT;
+var LetterU = /* @__PURE__ */ createIcon("letter-u", void 0, L_LetterU);
+var LetterUIcon = LetterU;
+var LetterV = /* @__PURE__ */ createIcon("letter-v", void 0, L_LetterV);
+var LetterVIcon = LetterV;
+var LetterW = /* @__PURE__ */ createIcon("letter-w", void 0, L_LetterW);
+var LetterWIcon = LetterW;
+var LetterX = /* @__PURE__ */ createIcon("letter-x", void 0, L_LetterX);
+var LetterXIcon = LetterX;
+var LetterY = /* @__PURE__ */ createIcon("letter-y", void 0, L_LetterY);
+var LetterYIcon = LetterY;
+var LetterZ = /* @__PURE__ */ createIcon("letter-z", void 0, L_LetterZ);
+var LetterZIcon = LetterZ;
 var Library = /* @__PURE__ */ createIcon("library", IconSvg880, L_Library);
 var LibraryBig = /* @__PURE__ */ createIcon("library-big", IconSvg881, L_LibraryBig);
 var LibraryBigIcon = LibraryBig;
@@ -68037,16 +69209,30 @@ var LineDotRightHorizontal = /* @__PURE__ */ createIcon("line-dot-right-horizont
 var LineDotRightHorizontalIcon = LineDotRightHorizontal;
 var LineDotTopVertical = /* @__PURE__ */ createIcon("line-dot-top-vertical", void 0, L_LineDotTopVertical);
 var LineDotTopVerticalIcon = LineDotTopVertical;
+var LineHeight = /* @__PURE__ */ createIcon("line-height", void 0, L_LineHeight);
+var LineHeightIcon = LineHeight;
 var LineSquiggle = /* @__PURE__ */ createIcon("line-squiggle", IconSvg887, L_LineSquiggle);
 var LineSquiggleIcon = LineSquiggle;
 var LineStyle = /* @__PURE__ */ createIcon("line-style", void 0, L_LineStyle);
 var LineStyleIcon = LineStyle;
 var Link = /* @__PURE__ */ createIcon("link", IconSvg888, L_Link);
-var Link2 = /* @__PURE__ */ createIcon("link-2", IconSvg889, L_Link2);
+var Link2 = /* @__PURE__ */ createIcon("link-2", IconSvg889, L_LinkHorizontal);
 var Link2Icon = Link2;
-var Link2Off = /* @__PURE__ */ createIcon("link-2-off", IconSvg890, L_Link2Off);
+var Link2Off = /* @__PURE__ */ createIcon("link-2-off", IconSvg890, L_LinkHorizontalOff);
 var Link2OffIcon = Link2Off;
+var LinkBroken = /* @__PURE__ */ createIcon("unlink", IconSvg1590, L_LinkBroken);
+var LinkBrokenIcon = LinkBroken;
+var LinkHorizontal = Link2;
+var LinkHorizontalBroken = /* @__PURE__ */ createIcon("unlink-2", IconSvg1591, L_LinkHorizontalBroken);
+var LinkHorizontalBrokenIcon = LinkHorizontalBroken;
+var LinkHorizontalIcon = Link2;
+var LinkHorizontalOff = Link2Off;
+var LinkHorizontalOffIcon = Link2Off;
 var LinkIcon = Link;
+var LinkInterlocked = /* @__PURE__ */ createIcon("link-interlocked", void 0, L_LinkInterlocked);
+var LinkInterlockedIcon = LinkInterlocked;
+var LinkOff = /* @__PURE__ */ createIcon("link-off", void 0, L_LinkOff);
+var LinkOffIcon = LinkOff;
 var List = /* @__PURE__ */ createIcon("list", IconSvg892, L_List);
 var ListCheck = /* @__PURE__ */ createIcon("list-check", IconSvg893, L_ListCheck);
 var ListCheckIcon = ListCheck;
@@ -68094,6 +69280,8 @@ var ListTreeIcon = ListTree;
 var ListVideo = /* @__PURE__ */ createIcon("list-video", IconSvg911, L_ListVideo);
 var ListVideoIcon = ListVideo;
 var ListX = /* @__PURE__ */ createIcon("list-x", IconSvg912, L_ListX);
+var ListXCorner = /* @__PURE__ */ createIcon("list-x-corner", void 0, L_ListXCorner);
+var ListXCornerIcon = ListXCorner;
 var ListXIcon = ListX;
 var Loader = /* @__PURE__ */ createIcon("loader", IconSvg913, L_Loader);
 var Loader2 = /* @__PURE__ */ createIcon("loader-circle", IconSvg914, L_LoaderCircle);
@@ -68189,8 +69377,16 @@ var LucideAperture = Aperture;
 var LucideApple = Apple;
 var LucideAppWindow = AppWindow;
 var LucideAppWindowMac = AppWindowMac;
+var LucideAppWindowMacMinus = AppWindowMacMinus;
+var LucideAppWindowMacPlus = AppWindowMacPlus;
+var LucideAppWindowMacX = AppWindowMacX;
+var LucideAppWindowMinus = AppWindowMinus;
+var LucideAppWindowPlus = AppWindowPlus;
+var LucideAppWindowX = AppWindowX;
 var LucideArchive = Archive;
-var LucideArchiveRestore = ArchiveRestore;
+var LucideArchiveArrowDown = ArchiveArrowDown;
+var LucideArchiveArrowUp = ArchiveArrowUp;
+var LucideArchiveRestore = ArchiveArrowUp;
 var LucideArchiveX = ArchiveX;
 var LucideAreaChart = AreaChart;
 var LucideArmchair = Armchair;
@@ -68238,6 +69434,14 @@ var LucideArrowRightFromLine = ArrowRightFromLine;
 var LucideArrowRightLeft = ArrowRightLeft;
 var LucideArrowRightSquare = ArrowRightSquare;
 var LucideArrowRightToLine = ArrowRightToLine;
+var LucideArrowsFromAxisDashedHorizontal = ArrowsFromAxisDashedHorizontal;
+var LucideArrowsFromAxisDashedVertical = ArrowsFromAxisDashedVertical;
+var LucideArrowsFromAxisHorizontal = ArrowsFromAxisHorizontal;
+var LucideArrowsFromAxisVertical = ArrowsFromAxisVertical;
+var LucideArrowsToAxisDashedHorizontal = ArrowsToAxisDashedHorizontal;
+var LucideArrowsToAxisDashedVertical = ArrowsToAxisDashedVertical;
+var LucideArrowsToAxisHorizontal = ArrowsToAxisHorizontal;
+var LucideArrowsToAxisVertical = ArrowsToAxisVertical;
 var LucideArrowsUpFromLine = ArrowsUpFromLine;
 var LucideArrowUp = ArrowUp;
 var LucideArrowUp01 = ArrowUp01;
@@ -68264,6 +69468,7 @@ var LucideArrowUpZa = ArrowUpZa;
 var LucideArrowUpZA = ArrowUpZa;
 var LucideAsterisk = Asterisk;
 var LucideAsteriskSquare = AsteriskSquare;
+var LucideAsterism = Asterism;
 var LucideAstroid = Astroid;
 var LucideAtom = Atom;
 var LucideAtSign = AtSign;
@@ -68271,18 +69476,22 @@ var LucideAudioLines = AudioLines;
 var LucideAudioLinesOff = AudioLinesOff;
 var LucideAudioLinesX = AudioLinesX;
 var LucideAudioWaveform = AudioWaveform;
+var LucideAvocado = Avocado;
 var LucideAward = Award;
 var LucideAxe = Axe;
 var LucideAxis3d = Axis3d;
 var LucideAxis3D = Axis3d;
+var LucideAzerbaijaniManat = AzerbaijaniManat;
 var LucideBaby = Baby;
 var LucideBackpack = Backpack;
+var LucideBacon = Bacon;
 var LucideBadge = Badge;
 var LucideBadgeAlert = BadgeAlert;
 var LucideBadgeCent = BadgeCent;
 var LucideBadgeCheck = BadgeCheck;
 var LucideBadgeDollarSign = BadgeDollarSign;
 var LucideBadgeEuro = BadgeEuro;
+var LucideBadgeExclamationPoint = BadgeAlert;
 var LucideBadgeHelp = BadgeHelp;
 var LucideBadgeIndianRupee = BadgeIndianRupee;
 var LucideBadgeInfo = BadgeInfo;
@@ -68297,7 +69506,9 @@ var LucideBadgeSwissFranc = BadgeSwissFranc;
 var LucideBadgeTurkishLira = BadgeTurkishLira;
 var LucideBadgeX = BadgeX;
 var LucideBaggageClaim = BaggageClaim;
+var LucideBalcony = Balcony;
 var LucideBalloon = Balloon;
+var LucideBallWave = BallWave;
 var LucideBan = Ban;
 var LucideBanana = Banana;
 var LucideBandage = Bandage;
@@ -68316,15 +69527,19 @@ var LucideBarChartHorizontal = BarChartHorizontal;
 var LucideBarChartHorizontalBig = BarChartHorizontalBig;
 var LucideBarcode = Barcode;
 var LucideBarrel = Barrel;
+var LucideBaseball = Baseball;
 var LucideBaseline = Baseline;
+var LucideBasketball = Basketball;
 var LucideBath = Bath;
 var LucideBattery = Battery;
 var LucideBatteryCharging = BatteryCharging;
+var LucideBatteryExclamationPoint = BatteryExclamationPoint;
 var LucideBatteryFull = BatteryFull;
 var LucideBatteryLow = BatteryLow;
 var LucideBatteryMedium = BatteryMedium;
 var LucideBatteryPlus = BatteryPlus;
-var LucideBatteryWarning = BatteryWarning;
+var LucideBatteryWarning = BatteryExclamationPoint;
+var LucideBeachBall = BeachBall;
 var LucideBeaker = Beaker;
 var LucideBean = Bean;
 var LucideBeanOff = BeanOff;
@@ -68335,6 +69550,7 @@ var LucideBeef = Beef;
 var LucideBeefOff = BeefOff;
 var LucideBeer = Beer;
 var LucideBeerOff = BeerOff;
+var LucideBelarusianRuble = BelarusianRuble;
 var LucideBell = Bell;
 var LucideBellCheck = BellCheck;
 var LucideBellDot = BellDot;
@@ -68379,6 +69595,7 @@ var LucideBookCheck = BookCheck;
 var LucideBookCopy = BookCopy;
 var LucideBookDashed = BookDashed;
 var LucideBookDown = BookDown;
+var LucideBookExclamationPoint = BookAlert;
 var LucideBookHeadphones = BookHeadphones;
 var LucideBookHeart = BookHeart;
 var LucideBookImage = BookImage;
@@ -68406,18 +69623,29 @@ var LucideBookUser = BookUser;
 var LucideBookX = BookX;
 var LucideBoomBox = BoomBox;
 var LucideBot = Bot;
+var LucideBotCheck = BotCheck;
 var LucideBotMessageSquare = BotMessageSquare;
+var LucideBotMinus = BotMinus;
 var LucideBotOff = BotOff;
+var LucideBotPlus = BotPlus;
 var LucideBottleWine = BottleWine;
+var LucideBotX = BotX;
 var LucideBowArrow = BowArrow;
+var LucideBowlChopsticks = BowlChopsticks;
+var LucideBowling = Bowling;
 var LucideBox = Box;
+var LucideBoxDashed = BoxDashed;
 var LucideBoxes = Boxes;
+var LucideBoxesLinked = BoxesLinked;
+var LucideBoxingGlove = BoxingGlove;
 var LucideBoxSelect = BoxSelect;
 var LucideBraces = Braces;
+var LucideBracesSigma = BracesSigma;
 var LucideBrackets = Brackets;
 var LucideBrain = Brain;
 var LucideBrainCircuit = BrainCircuit;
 var LucideBrainCog = BrainCog;
+var LucideBrainOff = BrainOff;
 var LucideBrickWall = BrickWall;
 var LucideBrickWallFire = BrickWallFire;
 var LucideBrickWallShield = BrickWallShield;
@@ -68437,6 +69665,8 @@ var LucideBubbles = Bubbles;
 var LucideBug = Bug;
 var LucideBugOff = BugOff;
 var LucideBugPlay = BugPlay;
+var LucideBugStop = BugStop;
+var LucideBugX = BugX;
 var LucideBuilding = Building;
 var LucideBuilding2 = Building2;
 var LucideBuildingComplex = Building2;
@@ -68451,9 +69681,12 @@ var LucideCalculator = Calculator;
 var LucideCalendar = Calendar;
 var LucideCalendar1 = Calendar1;
 var LucideCalendarArrowDown = CalendarArrowDown;
+var LucideCalendarArrowLeft = CalendarArrowLeft;
+var LucideCalendarArrowRight = CalendarArrowRight;
 var LucideCalendarArrowUp = CalendarArrowUp;
 var LucideCalendarCheck = CalendarCheck;
 var LucideCalendarCheck2 = CalendarCheck2;
+var LucideCalendarChevronsLeft = CalendarChevronsLeft;
 var LucideCalendarChevronsRight = CalendarChevronsRight;
 var LucideCalendarClock = CalendarClock;
 var LucideCalendarCog = CalendarCog;
@@ -68481,12 +69714,21 @@ var LucideCandyOff = CandyOff;
 var LucideCannabis = Cannabis;
 var LucideCannabisOff = CannabisOff;
 var LucideCanSoda = CanSoda;
+var LucideCap = Cap;
 var LucideCaptions = Captions;
 var LucideCaptionsOff = CaptionsOff;
 var LucideCar = Car;
 var LucideCaravan = Caravan;
 var LucideCarBattery = CarBattery;
 var LucideCardSim = CardSim;
+var LucideCaretsFromAxisDashedHorizontal = CaretsFromAxisDashedHorizontal;
+var LucideCaretsFromAxisDashedVertical = CaretsFromAxisDashedVertical;
+var LucideCaretsFromAxisHorizontal = CaretsFromAxisHorizontal;
+var LucideCaretsFromAxisVertical = CaretsFromAxisVertical;
+var LucideCaretsToAxisDashedHorizontal = CaretsToAxisDashedHorizontal;
+var LucideCaretsToAxisDashedVertical = CaretsToAxisDashedVertical;
+var LucideCaretsToAxisHorizontal = CaretsToAxisHorizontal;
+var LucideCaretsToAxisVertical = CaretsToAxisVertical;
 var LucideCarFront = CarFront;
 var LucideCarrot = Carrot;
 var LucideCarTaxiFront = CarTaxiFront;
@@ -68501,12 +69743,14 @@ var LucideCastle = Castle;
 var LucideCat = Cat;
 var LucideCctv = Cctv;
 var LucideCctvOff = CctvOff;
+var LucideCertificate = Certificate;
 var LucideChartArea = AreaChart;
 var LucideChartBar = BarChartHorizontal;
 var LucideChartBarBig = BarChartHorizontalBig;
 var LucideChartBarDecreasing = ChartBarDecreasing;
 var LucideChartBarIncreasing = ChartBarIncreasing;
 var LucideChartBarStacked = ChartBarStacked;
+var LucideChartBellCurve = ChartBellCurve;
 var LucideChartCandlestick = CandlestickChart;
 var LucideChartColumn = BarChart3;
 var LucideChartColumnBig = BarChartBig;
@@ -68522,6 +69766,8 @@ var LucideChartNoAxesColumnIncreasing = BarChart;
 var LucideChartNoAxesCombined = ChartNoAxesCombined;
 var LucideChartNoAxesGantt = ChartNoAxesGantt;
 var LucideChartPie = ChartPie;
+var LucideChartQuadrant = ChartQuadrant;
+var LucideChartRadar = ChartRadar;
 var LucideChartScatter = ChartScatter;
 var LucideChartSpline = ChartSpline;
 var LucideCheck = Check;
@@ -68531,6 +69777,7 @@ var LucideCheckCircle2 = CheckCircle2;
 var LucideCheckLine = CheckLine;
 var LucideCheckSquare = CheckSquare;
 var LucideCheckSquare2 = CheckSquare2;
+var LucideCheese = Cheese;
 var LucideChefHat = ChefHat;
 var LucideCherry = Cherry;
 var LucideChessBishop = ChessBishop;
@@ -68552,22 +69799,36 @@ var LucideChevronRightCircle = ChevronRightCircle;
 var LucideChevronRightSquare = ChevronRightSquare;
 var LucideChevronsDown = ChevronsDown;
 var LucideChevronsDownUp = ChevronsDownUp;
+var LucideChevronsDownUpOffset = ChevronsDownUpOffset;
+var LucideChevronsFromAxisDashedHorizontal = ChevronsFromAxisDashedHorizontal;
+var LucideChevronsFromAxisDashedVertical = ChevronsFromAxisDashedVertical;
+var LucideChevronsFromAxisHorizontal = ChevronsFromAxisHorizontal;
+var LucideChevronsFromAxisVertical = ChevronsFromAxisVertical;
 var LucideChevronsLeft = ChevronsLeft;
 var LucideChevronsLeftRight = ChevronsLeftRight;
 var LucideChevronsLeftRightEllipsis = ChevronsLeftRightEllipsis;
 var LucideChevronsRight = ChevronsRight;
 var LucideChevronsRightLeft = ChevronsRightLeft;
+var LucideChevronsRightLeftOffset = ChevronsRightLeftOffset;
+var LucideChevronsToAxisDashedHorizontal = ChevronsToAxisDashedHorizontal;
+var LucideChevronsToAxisDashedVertical = ChevronsToAxisDashedVertical;
+var LucideChevronsToAxisHorizontal = ChevronsToAxisHorizontal;
+var LucideChevronsToAxisVertical = ChevronsToAxisVertical;
 var LucideChevronsUp = ChevronsUp;
 var LucideChevronsUpDown = ChevronsUpDown;
 var LucideChevronUp = ChevronUp;
 var LucideChevronUpCircle = ChevronUpCircle;
 var LucideChevronUpSquare = ChevronUpSquare;
+var LucideChocolateBar = ChocolateBar;
 var LucideChurch = Church;
 var LucideCigarette = Cigarette;
 var LucideCigaretteOff = CigaretteOff;
+var LucideCinema = Cinema;
 var LucideCircle = Circle;
 var LucideCircleAlert = AlertCircle;
 var LucideCircleArrowDown = ArrowDownCircle;
+var LucideCircleArrowDownLeftExit = ArrowDownLeftFromCircle;
+var LucideCircleArrowDownRightExit = ArrowDownRightFromCircle;
 var LucideCircleArrowLeft = ArrowLeftCircle;
 var LucideCircleArrowOutDownLeft = ArrowDownLeftFromCircle;
 var LucideCircleArrowOutDownRight = ArrowDownRightFromCircle;
@@ -68575,11 +69836,18 @@ var LucideCircleArrowOutUpLeft = ArrowUpLeftFromCircle;
 var LucideCircleArrowOutUpRight = ArrowUpRightFromCircle;
 var LucideCircleArrowRight = ArrowRightCircle;
 var LucideCircleArrowUp = ArrowUpCircle;
+var LucideCircleArrowUpLeftExit = ArrowUpLeftFromCircle;
+var LucideCircleArrowUpRightExit = ArrowUpRightFromCircle;
+var LucideCircleBounce = CircleBounce;
 var LucideCircleCheck = CheckCircle2;
 var LucideCircleCheckBig = CheckCircle;
 var LucideCircleChevronDown = ChevronDownCircle;
 var LucideCircleChevronLeft = ChevronLeftCircle;
 var LucideCircleChevronRight = ChevronRightCircle;
+var LucideCircleChevronsDown = CircleChevronsDown;
+var LucideCircleChevronsLeft = CircleChevronsLeft;
+var LucideCircleChevronsRight = CircleChevronsRight;
+var LucideCircleChevronsUp = CircleChevronsUp;
 var LucideCircleChevronUp = ChevronUpCircle;
 var LucideCircleDashed = CircleDashed;
 var LucideCircleDashedCheck = CircleDashedCheck;
@@ -68590,16 +69858,48 @@ var LucideCircleDotDashed = CircleDotDashed;
 var LucideCircleEllipsis = CircleEllipsis;
 var LucideCircleEqual = CircleEqual;
 var LucideCircleEuro = CircleEuro;
+var LucideCircleExclamationPoint = AlertCircle;
 var LucideCircleFadingArrowUp = CircleFadingArrowUp;
+var LucideCircleFadingCheck = CircleFadingCheck;
+var LucideCircleFadingPlay = CircleFadingPlay;
 var LucideCircleFadingPlus = CircleFadingPlus;
 var LucideCircleGauge = CircleGauge;
 var LucideCircleHelp = CircleHelp;
+var LucideCircleLetterA = CircleLetterA;
+var LucideCircleLetterB = CircleLetterB;
+var LucideCircleLetterC = CircleLetterC;
+var LucideCircleLetterD = CircleLetterD;
+var LucideCircleLetterE = CircleLetterE;
+var LucideCircleLetterF = CircleLetterF;
+var LucideCircleLetterG = CircleLetterG;
+var LucideCircleLetterH = CircleLetterH;
+var LucideCircleLetterI = CircleLetterI;
+var LucideCircleLetterJ = CircleLetterJ;
+var LucideCircleLetterK = CircleLetterK;
+var LucideCircleLetterL = CircleLetterL;
+var LucideCircleLetterM = CircleLetterM;
+var LucideCircleLetterN = CircleLetterN;
+var LucideCircleLetterO = CircleLetterO;
+var LucideCircleLetterP = CircleLetterP;
+var LucideCircleLetterPOff = CircleLetterPOff;
+var LucideCircleLetterQ = CircleLetterQ;
+var LucideCircleLetterR = CircleLetterR;
+var LucideCircleLetterS = CircleLetterS;
+var LucideCircleLetterT = CircleLetterT;
+var LucideCircleLetterU = CircleLetterU;
+var LucideCircleLetterV = CircleLetterV;
+var LucideCircleLetterW = CircleLetterW;
+var LucideCircleLetterX = CircleLetterX;
+var LucideCircleLetterY = CircleLetterY;
+var LucideCircleLetterZ = CircleLetterZ;
+var LucideCircleList = CircleList;
 var LucideCircleMinus = CircleMinus;
 var LucideCircleOff = CircleOff;
-var LucideCircleParking = CircleParking;
-var LucideCircleParkingOff = CircleParkingOff;
+var LucideCircleParking = CircleLetterP;
+var LucideCircleParkingOff = CircleLetterPOff;
 var LucideCirclePause = CirclePause;
 var LucideCirclePercent = CirclePercent;
+var LucideCirclePersonArmsSpread = CirclePersonArmsSpread;
 var LucideCirclePile = CirclePile;
 var LucideCirclePlay = CirclePlay;
 var LucideCirclePlus = CirclePlus;
@@ -68610,6 +69910,7 @@ var LucideCircleSlash = CircleSlash;
 var LucideCircleSlash2 = CircleSlash2;
 var LucideCircleSlashed = CircleSlash2;
 var LucideCircleSmall = CircleSmall;
+var LucideCircleSpeedLines = CircleSpeedLines;
 var LucideCircleStar = CircleStar;
 var LucideCircleStop = CircleStop;
 var LucideCircleUser = CircleUser;
@@ -68654,6 +69955,7 @@ var LucideClockArrowLeft = ClockArrowLeft;
 var LucideClockArrowRight = ClockArrowRight;
 var LucideClockArrowUp = ClockArrowUp;
 var LucideClockCheck = ClockCheck;
+var LucideClockExclamationPoint = ClockAlert;
 var LucideClockFading = ClockFading;
 var LucideClockPlus = ClockPlus;
 var LucideClosedCaption = ClosedCaption;
@@ -68664,6 +69966,7 @@ var LucideCloudCheck = CloudCheck;
 var LucideCloudCog = CloudCog;
 var LucideCloudDownload = CloudDownload;
 var LucideCloudDrizzle = CloudDrizzle;
+var LucideCloudExclamationPoint = CloudAlert;
 var LucideCloudFog = CloudFog;
 var LucideCloudHail = CloudHail;
 var LucideCloudLightning = CloudLightning;
@@ -68689,6 +69992,8 @@ var LucideCog = Cog;
 var LucideCoins = Coins;
 var LucideColumns = Columns;
 var LucideColumns2 = Columns;
+var LucideColumns2PlusLeft = Columns2PlusLeft;
+var LucideColumns2PlusRight = Columns2PlusRight;
 var LucideColumns3 = Columns3;
 var LucideColumns3Cog = Columns3Cog;
 var LucideColumns4 = Columns4;
@@ -68713,7 +70018,7 @@ var LucideCopyCheck = CopyCheck;
 var LucideCopyleft = Copyleft;
 var LucideCopyMinus = CopyMinus;
 var LucideCopyPlus = CopyPlus;
-var LucideCopyright = Copyright;
+var LucideCopyright = CircleLetterC;
 var LucideCopySlash = CopySlash;
 var LucideCopyX = CopyX;
 var LucideCornerDownLeft = CornerDownLeft;
@@ -68725,6 +70030,7 @@ var LucideCornerRightUp = CornerRightUp;
 var LucideCornerUpLeft = CornerUpLeft;
 var LucideCornerUpRight = CornerUpRight;
 var LucideCpu = Cpu;
+var LucideCpuAi = CpuAi;
 var LucideCreativeCommons = CreativeCommons;
 var LucideCreditCard = CreditCard;
 var LucideCreditCardCheck = CreditCardCheck;
@@ -68749,6 +70055,7 @@ var LucideDatabaseArrowDown = DatabaseArrowDown;
 var LucideDatabaseArrowUp = DatabaseArrowUp;
 var LucideDatabaseBackup = DatabaseBackup;
 var LucideDatabaseCheck = DatabaseCheck;
+var LucideDatabaseCog = DatabaseCog;
 var LucideDatabaseMinus = DatabaseMinus;
 var LucideDatabasePlus = DatabasePlus;
 var LucideDatabaseSearch = DatabaseSearch;
@@ -68758,6 +70065,9 @@ var LucideDecimalsArrowLeft = DecimalsArrowLeft;
 var LucideDecimalsArrowRight = DecimalsArrowRight;
 var LucideDelete = Delete;
 var LucideDessert = Dessert;
+var LucideDiagramFlowHorizontal = DiagramFlowHorizontal;
+var LucideDiagramFlowVertical = DiagramFlowVertical;
+var LucideDiagramSankey = DiagramSankey;
 var LucideDiameter = Diameter;
 var LucideDiamond = Diamond;
 var LucideDiamondMinus = DiamondMinus;
@@ -68775,6 +70085,7 @@ var LucideDisc = Disc;
 var LucideDisc2 = Disc2;
 var LucideDisc3 = Disc3;
 var LucideDiscAlbum = DiscAlbum;
+var LucideDisplayPort = DisplayPort;
 var LucideDivide = Divide;
 var LucideDivideCircle = CircleDivide;
 var LucideDivideSquare = DivideSquare;
@@ -68782,6 +70093,7 @@ var LucideDna = Dna;
 var LucideDnaOff = DnaOff;
 var LucideDock = Dock;
 var LucideDog = Dog;
+var LucideDoghouse = Doghouse;
 var LucideDollarSign = DollarSign;
 var LucideDome = Dome;
 var LucideDonut = Donut;
@@ -68806,6 +70118,8 @@ var LucideDrum = Drum;
 var LucideDrumstick = Drumstick;
 var LucideDumbbell = Dumbbell;
 var LucideEar = Ear;
+var LucideEarbuds = Earbuds;
+var LucideEarbudsOff = EarbudsOff;
 var LucideEarOff = EarOff;
 var LucideEarth = Earth;
 var LucideEarthLock = EarthLock;
@@ -68816,10 +70130,14 @@ var LucideEdit3 = Edit3;
 var LucideEgg = Egg;
 var LucideEggFried = EggFried;
 var LucideEggOff = EggOff;
+var LucideEighthNote = EighthNote;
+var LucideEighthNotes = EighthNotes;
 var LucideEject = Eject;
+var LucideElevator = Elevator;
 var LucideEllipse = Ellipse;
 var LucideEllipsis = Ellipsis;
 var LucideEllipsisVertical = EllipsisVertical;
+var LucideEmiratiDirham = EmiratiDirham;
 var LucideEngine = Engine;
 var LucideEqual = Equal;
 var LucideEqualApproximately = EqualApproximately;
@@ -68830,6 +70148,7 @@ var LucideEraser = Eraser;
 var LucideEthernetPort = EthernetPort;
 var LucideEuro = Euro;
 var LucideEvCharger = EvCharger;
+var LucideExclamationMark = ExclamationMark;
 var LucideExpand = Expand;
 var LucideExternalLink = ExternalLink;
 var LucideEye = Eye;
@@ -68876,6 +70195,7 @@ var LucideFileCode2 = FileCode2;
 var LucideFileCodeCorner = FileCode2;
 var LucideFileCog = FileCog;
 var LucideFileCog2 = FileCog;
+var LucideFileDatabase = FileDatabase;
 var LucideFileDiff = FileDiff;
 var LucideFileDigit = FileDigit;
 var LucideFileDown = FileDown;
@@ -68919,6 +70239,7 @@ var LucideFileStack = FileStack;
 var LucideFileSymlink = FileSymlink;
 var LucideFileTerminal = FileTerminal;
 var LucideFileText = FileText;
+var LucideFileTextSparkles = FileTextSparkles;
 var LucideFileType = FileType;
 var LucideFileType2 = FileType2;
 var LucideFileTypeCorner = FileType2;
@@ -68956,9 +70277,9 @@ var LucideFlaskConical = FlaskConical;
 var LucideFlaskConicalOff = FlaskConicalOff;
 var LucideFlaskRound = FlaskRound;
 var LucideFlipHorizontal = FlipHorizontal;
-var LucideFlipHorizontal2 = FlipHorizontal2;
+var LucideFlipHorizontal2 = CaretsToAxisDashedHorizontal;
 var LucideFlipVertical = FlipVertical;
-var LucideFlipVertical2 = FlipVertical2;
+var LucideFlipVertical2 = CaretsToAxisDashedVertical;
 var LucideFlower = Flower;
 var LucideFlower2 = Flower2;
 var LucideFocus = Focus;
@@ -68982,11 +70303,13 @@ var LucideFolderKanban = FolderKanban;
 var LucideFolderKey = FolderKey;
 var LucideFolderLock = FolderLock;
 var LucideFolderMinus = FolderMinus;
+var LucideFolderNetwork = FolderNetwork;
 var LucideFolderOpen = FolderOpen;
 var LucideFolderOpenDot = FolderOpenDot;
 var LucideFolderOutput = FolderOutput;
 var LucideFolderPen = FolderEdit;
 var LucideFolderPlus = FolderPlus;
+var LucideFolderPlusCorner = FolderPlusCorner;
 var LucideFolderRoot = FolderRoot;
 var LucideFolders = Folders;
 var LucideFolderSearch = FolderSearch;
@@ -68995,9 +70318,13 @@ var LucideFolderSymlink = FolderSymlink;
 var LucideFolderSync = FolderSync;
 var LucideFolderTree = FolderTree;
 var LucideFolderUp = FolderUp;
+var LucideFolderUser = FolderUser;
+var LucideFolderUsers = FolderUsers;
 var LucideFolderX = FolderX;
-var LucideFoldHorizontal = FoldHorizontal;
-var LucideFoldVertical = FoldVertical;
+var LucideFoldHorizontal = ArrowsToAxisDashedVertical;
+var LucideFoldVertical = ArrowsToAxisDashedHorizontal;
+var LucideFootball = Football;
+var LucideFootballHelmet = FootballHelmet;
 var LucideFootprints = Footprints;
 var LucideForkKnife = ForkKnife;
 var LucideForkKnifeCrossed = ForkKnifeCrossed;
@@ -69057,16 +70384,24 @@ var LucideGlasses = Glasses;
 var LucideGlassWater = GlassWater;
 var LucideGlobe = Globe;
 var LucideGlobe2 = Earth;
+var LucideGlobeBan = GlobeBan;
 var LucideGlobeCheck = GlobeCheck;
+var LucideGlobeClock = GlobeClock;
 var LucideGlobeCode = GlobeCode;
 var LucideGlobeLock = GlobeLock;
 var LucideGlobeOff = GlobeOff;
+var LucideGlobePlus = GlobePlus;
 var LucideGlobeX = GlobeX;
 var LucideGoal = Goal;
+var LucideGolfBall = GolfBall;
 var LucideGpu = Gpu;
 var LucideGrab = Grab;
 var LucideGraduationCap = GraduationCap;
 var LucideGrape = Grape;
+var LucideGraphHub = GraphHub;
+var LucideGraphPath = GraphPath;
+var LucideGraphRing = GraphRing;
+var LucideGraphStar = GraphStar;
 var LucideGrid = Grid;
 var LucideGrid2x2 = Grid2x2;
 var LucideGrid2X2 = Grid2x2;
@@ -69077,14 +70412,22 @@ var LucideGrid2X2Plus = Grid2x2Plus;
 var LucideGrid2x2X = Grid2x2X;
 var LucideGrid2X2X = Grid2x2X;
 var LucideGrid3x2 = Grid3x2;
+var LucideGrid3X2 = Grid3x2;
 var LucideGrid3x3 = Grid;
 var LucideGrid3X3 = Grid;
+var LucideGrid3x3Off = Grid3x3Off;
+var LucideGrid3X3Off = Grid3x3Off;
+var LucideGridLines = GridLines;
+var LucideGridLinesHorizontal = GridLinesHorizontal;
+var LucideGridLinesVertical = GridLinesVertical;
 var LucideGrip = Grip;
 var LucideGripHorizontal = GripHorizontal;
 var LucideGripVertical = GripVertical;
 var LucideGroceries = Groceries;
 var LucideGroup = Group;
 var LucideGuitar = Guitar;
+var LucideGuitarElectric = GuitarElectric;
+var LucideHalfNote = HalfNote;
 var LucideHam = Ham;
 var LucideHamburger = Hamburger;
 var LucideHammer = Hammer;
@@ -69098,7 +70441,9 @@ var LucideHandHelping = HandHelping;
 var LucideHandleBottomRight = HandleBottomRight;
 var LucideHandMetal = HandMetal;
 var LucideHandPlatter = HandPlatter;
+var LucideHandsFolded = HandsFolded;
 var LucideHandshake = Handshake;
+var LucideHandTruck = HandTruck;
 var LucideHardDrive = HardDrive;
 var LucideHardDriveDownload = HardDriveDownload;
 var LucideHardDriveUpload = HardDriveUpload;
@@ -69134,24 +70479,32 @@ var LucideHexagon = Hexagon;
 var LucideHighlighter = Highlighter;
 var LucideHikingStick = HikingStick;
 var LucideHistory = History;
+var LucideHockeyStick = HockeyStick;
+var LucideHole = Hole;
 var LucideHome = Home;
 var LucideHop = Hop;
 var LucideHopOff = HopOff;
 var LucideHospital = Hospital;
+var LucideHotAirBalloon = HotAirBalloon;
 var LucideHotel = Hotel;
 var LucideHourglass = Hourglass;
 var LucideHourglassCog = HourglassCog;
 var LucideHouse = Home;
+var LucideHouseArrowLeft = HouseArrowLeft;
+var LucideHouseArrowRight = HouseArrowRight;
 var LucideHouseCog = HouseCog;
 var LucideHouseHeart = HouseHeart;
 var LucideHousePlug = HousePlug;
 var LucideHousePlus = HousePlus;
+var LucideHousePlusCenter = HousePlusCenter;
 var LucideHouses = Houses;
 var LucideHouseWifi = HouseWifi;
 var LucideIceCream = IceCream;
 var LucideIceCream2 = IceCream2;
 var LucideIceCreamBowl = IceCream2;
 var LucideIceCreamCone = IceCream;
+var LucideIceHockey = HockeyStick;
+var LucideIceSkate = IceSkate;
 var LucideIdCard = IdCard;
 var LucideIdCardLanyard = IdCardLanyard;
 var LucideImage = Image;
@@ -69161,6 +70514,7 @@ var LucideImageOff = ImageOff;
 var LucideImagePlay = ImagePlay;
 var LucideImagePlus = ImagePlus;
 var LucideImages = Images;
+var LucideImageSparkles = ImageSparkles;
 var LucideImageUp = ImageUp;
 var LucideImageUpscale = ImageUpscale;
 var LucideImport = Import;
@@ -69177,6 +70531,7 @@ var LucideItalic = Italic;
 var LucideIterationCcw = IterationCcw;
 var LucideIterationCw = IterationCw;
 var LucideIvBag = IvBag;
+var LucideJacket = Jacket;
 var LucideJapaneseYen = JapaneseYen;
 var LucideJoystick = Joystick;
 var LucideKanban = Kanban;
@@ -69204,6 +70559,7 @@ var LucideLaptop = Laptop;
 var LucideLaptop2 = Laptop2;
 var LucideLaptopMinimal = Laptop2;
 var LucideLaptopMinimalCheck = LaptopMinimalCheck;
+var LucideLaser = Laser;
 var LucideLasso = Lasso;
 var LucideLassoSelect = LassoSelect;
 var LucideLaugh = FaceGrinning;
@@ -69223,6 +70579,7 @@ var LucideLayoutDashboard = LayoutDashboard;
 var LucideLayoutFreeform = LayoutFreeform;
 var LucideLayoutGrid = LayoutGrid;
 var LucideLayoutGridCircles = LayoutGridCircles;
+var LucideLayoutGridPlus = LayoutGridPlus;
 var LucideLayoutList = LayoutList;
 var LucideLayoutPanelLeft = LayoutPanelLeft;
 var LucideLayoutPanelTop = LayoutPanelTop;
@@ -69233,8 +70590,35 @@ var LucideLectern = Lectern;
 var LucideLens = Lens;
 var LucideLensConcave = LensConcave;
 var LucideLensConvex = LensConvex;
+var LucideLetterA = LetterA;
+var LucideLetterB = Bold;
+var LucideLetterC = LetterC;
+var LucideLetterD = LetterD;
+var LucideLetterE = LetterE;
+var LucideLetterF = LetterF;
+var LucideLetterG = LetterG;
+var LucideLetterH = Heading;
+var LucideLetterI = LetterI;
+var LucideLetterJ = LetterJ;
+var LucideLetterK = LetterK;
+var LucideLetterL = LetterL;
+var LucideLetterM = LetterM;
+var LucideLetterN = LetterN;
+var LucideLetterO = LetterO;
+var LucideLetterP = LetterP;
+var LucideLetterQ = LetterQ;
+var LucideLetterR = LetterR;
 var LucideLetters = Letters;
+var LucideLetterS = LetterS;
+var LucideLetterSpacing = LetterSpacing;
+var LucideLetterT = LetterT;
 var LucideLetterText = LetterText;
+var LucideLetterU = LetterU;
+var LucideLetterV = LetterV;
+var LucideLetterW = LetterW;
+var LucideLetterX = LetterX;
+var LucideLetterY = LetterY;
+var LucideLetterZ = LetterZ;
 var LucideLibrary = Library;
 var LucideLibraryBig = LibraryBig;
 var LucideLibrarySquare = LibrarySquare;
@@ -69248,11 +70632,18 @@ var LucideLineDotBottomVertical = LineDotBottomVertical;
 var LucideLineDotLeftHorizontal = LineDotLeftHorizontal;
 var LucideLineDotRightHorizontal = LineDotRightHorizontal;
 var LucideLineDotTopVertical = LineDotTopVertical;
+var LucideLineHeight = LineHeight;
 var LucideLineSquiggle = LineSquiggle;
 var LucideLineStyle = LineStyle;
 var LucideLink = Link;
 var LucideLink2 = Link2;
 var LucideLink2Off = Link2Off;
+var LucideLinkBroken = LinkBroken;
+var LucideLinkHorizontal = Link2;
+var LucideLinkHorizontalBroken = LinkHorizontalBroken;
+var LucideLinkHorizontalOff = Link2Off;
+var LucideLinkInterlocked = LinkInterlocked;
+var LucideLinkOff = LinkOff;
 var LucideList = List;
 var LucideListCheck = ListCheck;
 var LucideListChecks = ListChecks;
@@ -69277,6 +70668,7 @@ var LucideListTodo = ListTodo;
 var LucideListTree = ListTree;
 var LucideListVideo = ListVideo;
 var LucideListX = ListX;
+var LucideListXCorner = ListXCorner;
 var LucideLoader = Loader;
 var LucideLoader2 = Loader2;
 var LucideLoaderCircle = Loader2;
@@ -69296,11 +70688,13 @@ var LucideLollipop = Lollipop;
 var LucideLuggage = /* @__PURE__ */ createIcon("luggage", IconSvg927, L_Luggage);
 var LucideMagnet = /* @__PURE__ */ createIcon("magnet", IconSvg928, L_Magnet);
 var LucideMail = /* @__PURE__ */ createIcon("mail", IconSvg929, L_Mail);
+var LucideMailAlert = /* @__PURE__ */ createIcon("mail-warning", IconSvg936, L_MailExclamationPoint);
 var LucideMailBadge = /* @__PURE__ */ createIcon("mail-badge", void 0, L_MailBadge);
 var LucideMailbox = /* @__PURE__ */ createIcon("mailbox", IconSvg938, L_Mailbox);
 var LucideMailCheck = /* @__PURE__ */ createIcon("mail-check", IconSvg930, L_MailCheck);
 var LucideMailClock = /* @__PURE__ */ createIcon("mail-clock", void 0, L_MailClock);
 var LucideMailDot = /* @__PURE__ */ createIcon("mail-dot", void 0, L_MailDot);
+var LucideMailExclamationPoint = LucideMailAlert;
 var LucideMailMinus = /* @__PURE__ */ createIcon("mail-minus", IconSvg931, L_MailMinus);
 var LucideMailOpen = /* @__PURE__ */ createIcon("mail-open", IconSvg932, L_MailOpen);
 var LucideMailPen = /* @__PURE__ */ createIcon("mail-pen", void 0, L_MailPen);
@@ -69309,8 +70703,10 @@ var LucideMailQuestion = /* @__PURE__ */ createIcon("mail-question-mark", IconSv
 var LucideMailQuestionMark = LucideMailQuestion;
 var LucideMails = /* @__PURE__ */ createIcon("mails", IconSvg939, L_Mails);
 var LucideMailSearch = /* @__PURE__ */ createIcon("mail-search", IconSvg935, L_MailSearch);
-var LucideMailWarning = /* @__PURE__ */ createIcon("mail-warning", IconSvg936, L_MailWarning);
+var LucideMailSend = /* @__PURE__ */ createIcon("mail-send", void 0, L_MailSend);
+var LucideMailWarning = LucideMailAlert;
 var LucideMailX = /* @__PURE__ */ createIcon("mail-x", IconSvg937, L_MailX);
+var LucideMango = /* @__PURE__ */ createIcon("mango", void 0, L_Mango);
 var LucideMap = /* @__PURE__ */ createIcon("map", IconSvg940, L_Map);
 var LucideMapMinus = /* @__PURE__ */ createIcon("map-minus", IconSvg941, L_MapMinus);
 var LucideMapPin = /* @__PURE__ */ createIcon("map-pin", IconSvg942, L_MapPin);
@@ -69328,6 +70724,13 @@ var LucideMapPinSearch = /* @__PURE__ */ createIcon("map-pin-search", void 0, L_
 var LucideMapPinX = /* @__PURE__ */ createIcon("map-pin-x", IconSvg952, L_MapPinX);
 var LucideMapPinXInside = /* @__PURE__ */ createIcon("map-pin-x-inside", IconSvg953, L_MapPinXInside);
 var LucideMapPlus = /* @__PURE__ */ createIcon("map-plus", IconSvg955, L_MapPlus);
+var LucideMargin = /* @__PURE__ */ createIcon("margin", void 0, L_Margin);
+var LucideMarginBottom = /* @__PURE__ */ createIcon("margin-bottom", void 0, L_MarginBottom);
+var LucideMarginHorizontal = /* @__PURE__ */ createIcon("margin-horizontal", void 0, L_MarginHorizontal);
+var LucideMarginLeft = /* @__PURE__ */ createIcon("margin-left", void 0, L_MarginLeft);
+var LucideMarginRight = /* @__PURE__ */ createIcon("margin-right", void 0, L_MarginRight);
+var LucideMarginTop = /* @__PURE__ */ createIcon("margin-top", void 0, L_MarginTop);
+var LucideMarginVertical = /* @__PURE__ */ createIcon("margin-vertical", void 0, L_MarginVertical);
 var LucideMars = /* @__PURE__ */ createIcon("mars", IconSvg956, L_Mars);
 var LucideMarsStroke = /* @__PURE__ */ createIcon("mars-stroke", IconSvg957, L_MarsStroke);
 var LucideMartini = /* @__PURE__ */ createIcon("martini", IconSvg958, L_Martini);
@@ -69342,10 +70745,12 @@ var LucideMenu = /* @__PURE__ */ createIcon("menu", IconSvg966, L_Menu);
 var LucideMenuSquare = /* @__PURE__ */ createIcon("square-menu", IconSvg1417, L_SquareMenu);
 var LucideMerge = /* @__PURE__ */ createIcon("merge", IconSvg967, L_Merge);
 var LucideMessageCircle = /* @__PURE__ */ createIcon("message-circle", IconSvg968, L_MessageCircle);
+var LucideMessageCircleAlert = /* @__PURE__ */ createIcon("message-circle-warning", IconSvg978, L_MessageCircleExclamationPoint);
 var LucideMessageCircleCheck = /* @__PURE__ */ createIcon("message-circle-check", IconSvg969, L_MessageCircleCheck);
 var LucideMessageCircleCode = /* @__PURE__ */ createIcon("message-circle-code", IconSvg970, L_MessageCircleCode);
 var LucideMessageCircleDashed = /* @__PURE__ */ createIcon("message-circle-dashed", IconSvg971, L_MessageCircleDashed);
 var LucideMessageCircleDashedCheck = /* @__PURE__ */ createIcon("message-circle-dashed-check", void 0, L_MessageCircleDashedCheck);
+var LucideMessageCircleExclamationPoint = LucideMessageCircleAlert;
 var LucideMessageCircleHeart = /* @__PURE__ */ createIcon("message-circle-heart", IconSvg972, L_MessageCircleHeart);
 var LucideMessageCircleMore = /* @__PURE__ */ createIcon("message-circle-more", IconSvg973, L_MessageCircleMore);
 var LucideMessageCircleOff = /* @__PURE__ */ createIcon("message-circle-off", IconSvg974, L_MessageCircleOff);
@@ -69353,15 +70758,18 @@ var LucideMessageCirclePlus = /* @__PURE__ */ createIcon("message-circle-plus", 
 var LucideMessageCircleQuestion = /* @__PURE__ */ createIcon("message-circle-question", IconSvg976, L_MessageCircleQuestionMark);
 var LucideMessageCircleQuestionMark = LucideMessageCircleQuestion;
 var LucideMessageCircleReply = /* @__PURE__ */ createIcon("message-circle-reply", IconSvg977, L_MessageCircleReply);
-var LucideMessageCircleWarning = /* @__PURE__ */ createIcon("message-circle-warning", IconSvg978, L_MessageCircleWarning);
+var LucideMessageCircleText = /* @__PURE__ */ createIcon("message-circle-text", void 0, L_MessageCircleText);
+var LucideMessageCircleWarning = LucideMessageCircleAlert;
 var LucideMessageCircleX = /* @__PURE__ */ createIcon("message-circle-x", IconSvg979, L_MessageCircleX);
 var LucideMessagesCircle = /* @__PURE__ */ createIcon("messages-circle", void 0, L_MessagesCircle);
 var LucideMessageSquare = /* @__PURE__ */ createIcon("message-square", IconSvg980, L_MessageSquare);
+var LucideMessageSquareAlert = /* @__PURE__ */ createIcon("message-square-warning", IconSvg995, L_MessageSquareExclamationPoint);
 var LucideMessageSquareCheck = /* @__PURE__ */ createIcon("message-square-check", IconSvg981, L_MessageSquareCheck);
 var LucideMessageSquareCode = /* @__PURE__ */ createIcon("message-square-code", IconSvg982, L_MessageSquareCode);
 var LucideMessageSquareDashed = /* @__PURE__ */ createIcon("message-square-dashed", IconSvg983, L_MessageSquareDashed);
 var LucideMessageSquareDiff = /* @__PURE__ */ createIcon("message-square-diff", IconSvg984, L_MessageSquareDiff);
 var LucideMessageSquareDot = /* @__PURE__ */ createIcon("message-square-dot", IconSvg985, L_MessageSquareDot);
+var LucideMessageSquareExclamationPoint = LucideMessageSquareAlert;
 var LucideMessageSquareHeart = /* @__PURE__ */ createIcon("message-square-heart", IconSvg986, L_MessageSquareHeart);
 var LucideMessageSquareLock = /* @__PURE__ */ createIcon("message-square-lock", IconSvg987, L_MessageSquareLock);
 var LucideMessageSquareMore = /* @__PURE__ */ createIcon("message-square-more", IconSvg988, L_MessageSquareMore);
@@ -69371,7 +70779,7 @@ var LucideMessageSquareQuote = /* @__PURE__ */ createIcon("message-square-quote"
 var LucideMessageSquareReply = /* @__PURE__ */ createIcon("message-square-reply", IconSvg992, L_MessageSquareReply);
 var LucideMessageSquareShare = /* @__PURE__ */ createIcon("message-square-share", IconSvg993, L_MessageSquareShare);
 var LucideMessageSquareText = /* @__PURE__ */ createIcon("message-square-text", IconSvg994, L_MessageSquareText);
-var LucideMessageSquareWarning = /* @__PURE__ */ createIcon("message-square-warning", IconSvg995, L_MessageSquareWarning);
+var LucideMessageSquareWarning = LucideMessageSquareAlert;
 var LucideMessageSquareX = /* @__PURE__ */ createIcon("message-square-x", IconSvg996, L_MessageSquareX);
 var LucideMessagesSquare = /* @__PURE__ */ createIcon("messages-square", IconSvg997, L_MessagesSquare);
 var LucideMetronome = /* @__PURE__ */ createIcon("metronome", IconSvg998, L_Metronome);
@@ -69396,6 +70804,7 @@ var LucideMinusSquare = /* @__PURE__ */ createIcon("square-minus", IconSvg1418, 
 var LucideMirrorRectangular = /* @__PURE__ */ createIcon("mirror-rectangular", IconSvg1012, L_MirrorRectangular);
 var LucideMirrorRound = /* @__PURE__ */ createIcon("mirror-round", IconSvg1013, L_MirrorRound);
 var LucideMonitor = /* @__PURE__ */ createIcon("monitor", IconSvg1014, L_Monitor);
+var LucideMonitorActivity = /* @__PURE__ */ createIcon("monitor-activity", void 0, L_MonitorActivity);
 var LucideMonitorCheck = /* @__PURE__ */ createIcon("monitor-check", IconSvg1015, L_MonitorCheck);
 var LucideMonitorCloud = /* @__PURE__ */ createIcon("monitor-cloud", IconSvg1016, L_MonitorCloud);
 var LucideMonitorCog = /* @__PURE__ */ createIcon("monitor-cog", IconSvg1017, L_MonitorCog);
@@ -69413,11 +70822,13 @@ var LucideMonitorX = /* @__PURE__ */ createIcon("monitor-x", IconSvg1027, L_Moni
 var LucideMoon = /* @__PURE__ */ createIcon("moon", IconSvg1028, L_Moon);
 var LucideMoonStar = /* @__PURE__ */ createIcon("moon-star", IconSvg1029, L_MoonStar);
 var LucideMop = /* @__PURE__ */ createIcon("mop", void 0, L_Mop);
+var LucideMoped = /* @__PURE__ */ createIcon("moped", void 0, L_Moped);
 var LucideMopSparkles = /* @__PURE__ */ createIcon("mop-sparkles", void 0, L_MopSparkles);
 var LucideMoreHorizontal = Ellipsis;
 var LucideMoreVertical = EllipsisVertical;
 var LucideMosque = /* @__PURE__ */ createIcon("mosque", void 0, L_Mosque);
 var LucideMotorbike = /* @__PURE__ */ createIcon("motorbike", IconSvg1030, L_Motorbike);
+var LucideMoundShovel = /* @__PURE__ */ createIcon("mound-shovel", void 0, L_MoundShovel);
 var LucideMountain = /* @__PURE__ */ createIcon("mountain", IconSvg1031, L_Mountain);
 var LucideMountainSnow = /* @__PURE__ */ createIcon("mountain-snow", IconSvg1032, L_MountainSnow);
 var LucideMouse = /* @__PURE__ */ createIcon("mouse", IconSvg1033, L_Mouse);
@@ -69447,19 +70858,22 @@ var LucideMoveUp = /* @__PURE__ */ createIcon("move-up", IconSvg1052, L_MoveUp);
 var LucideMoveUpLeft = /* @__PURE__ */ createIcon("move-up-left", IconSvg1053, L_MoveUpLeft);
 var LucideMoveUpRight = /* @__PURE__ */ createIcon("move-up-right", IconSvg1054, L_MoveUpRight);
 var LucideMoveVertical = /* @__PURE__ */ createIcon("move-vertical", IconSvg1055, L_MoveVertical);
-var LucideMSquare = /* @__PURE__ */ createIcon("square-m", IconSvg1416, L_SquareM);
-var LucideMusic = /* @__PURE__ */ createIcon("music", IconSvg1056, L_Music);
-var LucideMusic2 = /* @__PURE__ */ createIcon("music-2", IconSvg1057, L_Music2);
-var LucideMusic3 = /* @__PURE__ */ createIcon("music-3", IconSvg1058, L_Music3);
-var LucideMusic4 = /* @__PURE__ */ createIcon("music-4", IconSvg1059, L_Music4);
+var LucideMSquare = /* @__PURE__ */ createIcon("square-m", IconSvg1416, L_SquareLetterM);
+var LucideMusic = EighthNotes;
+var LucideMusic2 = EighthNote;
+var LucideMusic3 = HalfNote;
+var LucideMusic4 = /* @__PURE__ */ createIcon("music-4", IconSvg1059, L_SixteenthNotes);
 var LucideNavigation = /* @__PURE__ */ createIcon("navigation", IconSvg1060, L_Navigation);
-var LucideNavigation2 = /* @__PURE__ */ createIcon("navigation-2", IconSvg1061, L_Navigation2);
-var LucideNavigation2Off = /* @__PURE__ */ createIcon("navigation-2-off", IconSvg1062, L_Navigation2Off);
+var LucideNavigation2 = /* @__PURE__ */ createIcon("navigation-2", IconSvg1061, L_NavigationVertical);
+var LucideNavigation2Off = /* @__PURE__ */ createIcon("navigation-2-off", IconSvg1062, L_NavigationVerticalOff);
 var LucideNavigationOff = /* @__PURE__ */ createIcon("navigation-off", IconSvg1063, L_NavigationOff);
+var LucideNavigationVertical = LucideNavigation2;
+var LucideNavigationVerticalOff = LucideNavigation2Off;
 var LucideNepaliRupee = /* @__PURE__ */ createIcon("nepali-rupee", void 0, L_NepaliRupee);
 var LucideNetwork = /* @__PURE__ */ createIcon("network", IconSvg1064, L_Network);
 var LucideNewspaper = /* @__PURE__ */ createIcon("newspaper", IconSvg1065, L_Newspaper);
 var LucideNfc = /* @__PURE__ */ createIcon("nfc", IconSvg1066, L_Nfc);
+var LucideNigerianNaira = /* @__PURE__ */ createIcon("nigerian-naira", void 0, L_NigerianNaira);
 var LucideNonBinary = /* @__PURE__ */ createIcon("non-binary", IconSvg1067, L_NonBinary);
 var LucideNotebook = /* @__PURE__ */ createIcon("notebook", IconSvg1068, L_Notebook);
 var LucideNotebookDot = /* @__PURE__ */ createIcon("notebook-dot", void 0, L_NotebookDot);
@@ -69468,30 +70882,37 @@ var LucideNotebookTabs = /* @__PURE__ */ createIcon("notebook-tabs", IconSvg1070
 var LucideNotebookText = /* @__PURE__ */ createIcon("notebook-text", IconSvg1071, L_NotebookText);
 var LucideNotepadText = /* @__PURE__ */ createIcon("notepad-text", IconSvg1072, L_NotepadText);
 var LucideNotepadTextDashed = /* @__PURE__ */ createIcon("notepad-text-dashed", IconSvg1073, L_NotepadTextDashed);
+var LucideNumbers = /* @__PURE__ */ createIcon("numbers", void 0, L_Numbers);
 var LucideNut = /* @__PURE__ */ createIcon("nut", IconSvg1074, L_Nut);
 var LucideNutOff = /* @__PURE__ */ createIcon("nut-off", IconSvg1075, L_NutOff);
 var LucideOctagon = /* @__PURE__ */ createIcon("octagon", IconSvg1076, L_Octagon);
 var LucideOctagonAlert = AlertOctagon;
+var LucideOctagonExclamationPoint = AlertOctagon;
 var LucideOctagonMinus = /* @__PURE__ */ createIcon("octagon-minus", IconSvg1078, L_OctagonMinus);
 var LucideOctagonPause = /* @__PURE__ */ createIcon("octagon-pause", IconSvg1079, L_OctagonPause);
 var LucideOctagonX = /* @__PURE__ */ createIcon("octagon-x", IconSvg1080, L_OctagonX);
 var LucideOmega = /* @__PURE__ */ createIcon("omega", IconSvg1081, L_Omega);
+var LucideOpacity = /* @__PURE__ */ createIcon("opacity", void 0, L_Opacity);
 var LucideOption = /* @__PURE__ */ createIcon("option", IconSvg1082, L_Option);
 var LucideOrbit = /* @__PURE__ */ createIcon("orbit", IconSvg1083, L_Orbit);
 var LucideOrigami = /* @__PURE__ */ createIcon("origami", IconSvg1084, L_Origami);
 var LucideOutdent = IndentDecrease;
 var LucidePackage = /* @__PURE__ */ createIcon("package", IconSvg1085, L_Package);
 var LucidePackage2 = /* @__PURE__ */ createIcon("package-2", IconSvg1086, L_Package2);
+var LucidePackageArrowBendUpLeft = /* @__PURE__ */ createIcon("package-arrow-bend-up-left", void 0, L_PackageArrowBendUpLeft);
 var LucidePackageCheck = /* @__PURE__ */ createIcon("package-check", IconSvg1087, L_PackageCheck);
 var LucidePackageMinus = /* @__PURE__ */ createIcon("package-minus", IconSvg1088, L_PackageMinus);
 var LucidePackageOpen = /* @__PURE__ */ createIcon("package-open", IconSvg1089, L_PackageOpen);
+var LucidePackagePen = /* @__PURE__ */ createIcon("package-pen", void 0, L_PackagePen);
 var LucidePackagePlus = /* @__PURE__ */ createIcon("package-plus", IconSvg1090, L_PackagePlus);
+var LucidePackageQuestionMark = /* @__PURE__ */ createIcon("package-question-mark", void 0, L_PackageQuestionMark);
 var LucidePackageSearch = /* @__PURE__ */ createIcon("package-search", IconSvg1091, L_PackageSearch);
 var LucidePackageX = /* @__PURE__ */ createIcon("package-x", IconSvg1092, L_PackageX);
 var LucidePaintbrush = /* @__PURE__ */ createIcon("paintbrush", IconSvg1095, L_Paintbrush);
 var LucidePaintbrush2 = /* @__PURE__ */ createIcon("paintbrush-vertical", IconSvg1096, L_PaintbrushVertical);
 var LucidePaintbrushVertical = LucidePaintbrush2;
 var LucidePaintBucket = /* @__PURE__ */ createIcon("paint-bucket", IconSvg1093, L_PaintBucket);
+var LucidePaintGun = /* @__PURE__ */ createIcon("paint-gun", void 0, L_PaintGun);
 var LucidePaintRoller = /* @__PURE__ */ createIcon("paint-roller", IconSvg1094, L_PaintRoller);
 var LucidePalette = /* @__PURE__ */ createIcon("palette", IconSvg1097, L_Palette);
 var LucidePalmtree = /* @__PURE__ */ createIcon("tree-palm", IconSvg1555, L_TreePalm);
@@ -69528,11 +70949,11 @@ var LucidePaperclip = /* @__PURE__ */ createIcon("paperclip", IconSvg1120, L_Pap
 var LucideParasol = /* @__PURE__ */ createIcon("parasol", void 0, L_Parasol);
 var LucideParentheses = /* @__PURE__ */ createIcon("parentheses", IconSvg1121, L_Parentheses);
 var LucidePark = /* @__PURE__ */ createIcon("park", void 0, L_Park);
-var LucideParkingCircle = CircleParking;
-var LucideParkingCircleOff = CircleParkingOff;
+var LucideParkingCircle = CircleLetterP;
+var LucideParkingCircleOff = CircleLetterPOff;
 var LucideParkingMeter = /* @__PURE__ */ createIcon("parking-meter", IconSvg1122, L_ParkingMeter);
-var LucideParkingSquare = /* @__PURE__ */ createIcon("square-parking", IconSvg1420, L_SquareParking);
-var LucideParkingSquareOff = /* @__PURE__ */ createIcon("square-parking-off", IconSvg1421, L_SquareParkingOff);
+var LucideParkingSquare = /* @__PURE__ */ createIcon("square-parking", IconSvg1420, L_SquareLetterP);
+var LucideParkingSquareOff = /* @__PURE__ */ createIcon("square-parking-off", IconSvg1421, L_SquareLetterPOff);
 var LucidePartyPopper = /* @__PURE__ */ createIcon("party-popper", IconSvg1123, L_PartyPopper);
 var LucidePause = /* @__PURE__ */ createIcon("pause", IconSvg1124, L_Pause);
 var LucidePauseCircle = CirclePause;
@@ -69555,7 +70976,22 @@ var LucidePercent = /* @__PURE__ */ createIcon("percent", IconSvg1136, L_Percent
 var LucidePercentCircle = CirclePercent;
 var LucidePercentDiamond = DiamondPercent;
 var LucidePercentSquare = /* @__PURE__ */ createIcon("square-percent", IconSvg1424, L_SquarePercent);
-var LucidePersonStanding = /* @__PURE__ */ createIcon("person-standing", IconSvg1137, L_PersonStanding);
+var LucidePerfumeBottle = /* @__PURE__ */ createIcon("perfume-bottle", void 0, L_PerfumeBottle);
+var LucidePerson = /* @__PURE__ */ createIcon("person", void 0, L_Person);
+var LucidePersonArmsSpread = /* @__PURE__ */ createIcon("person-standing", IconSvg1137, L_PersonArmsSpread);
+var LucidePersonCycling = Bike;
+var LucidePersonEllipse = /* @__PURE__ */ createIcon("person-ellipse", void 0, L_PersonEllipse);
+var LucidePersonHeight = /* @__PURE__ */ createIcon("person-height", void 0, L_PersonHeight);
+var LucidePersonRunning = /* @__PURE__ */ createIcon("person-running", void 0, L_PersonRunning);
+var LucidePersonsHoldingHands = /* @__PURE__ */ createIcon("persons-holding-hands", void 0, L_PersonsHoldingHands);
+var LucidePersonSitting = /* @__PURE__ */ createIcon("person-sitting", void 0, L_PersonSitting);
+var LucidePersonStanding = LucidePersonArmsSpread;
+var LucidePersonSwimming = /* @__PURE__ */ createIcon("person-swimming", void 0, L_PersonSwimming);
+var LucidePersonWalking = /* @__PURE__ */ createIcon("person-walking", void 0, L_PersonWalking);
+var LucidePersonWalkingCane = /* @__PURE__ */ createIcon("person-walking-cane", void 0, L_PersonWalkingCane);
+var LucidePersonWalkingStick = /* @__PURE__ */ createIcon("person-walking-stick", void 0, L_PersonWalkingStick);
+var LucidePersonWheelchair = /* @__PURE__ */ createIcon("person-wheelchair", void 0, L_PersonWheelchair);
+var LucidePersonWheelchairMobility = Accessibility;
 var LucidePhi = /* @__PURE__ */ createIcon("phi", void 0, L_Phi);
 var LucidePhilippinePeso = /* @__PURE__ */ createIcon("philippine-peso", IconSvg1138, L_PhilippinePeso);
 var LucidePhone = /* @__PURE__ */ createIcon("phone", IconSvg1139, L_Phone);
@@ -69586,6 +71022,7 @@ var LucidePiSquare = /* @__PURE__ */ createIcon("square-pi", IconSvg1425, L_Squa
 var LucidePizza = /* @__PURE__ */ createIcon("pizza", IconSvg1160, L_Pizza);
 var LucidePlane = /* @__PURE__ */ createIcon("plane", IconSvg1161, L_Plane);
 var LucidePlaneLanding = /* @__PURE__ */ createIcon("plane-landing", IconSvg1162, L_PlaneLanding);
+var LucidePlaneOff = /* @__PURE__ */ createIcon("plane-off", void 0, L_PlaneOff);
 var LucidePlaneTakeoff = /* @__PURE__ */ createIcon("plane-takeoff", IconSvg1163, L_PlaneTakeoff);
 var LucidePlantPot = /* @__PURE__ */ createIcon("plant-pot", void 0, L_PlantPot);
 var LucidePlay = /* @__PURE__ */ createIcon("play", IconSvg1164, L_Play);
@@ -69617,6 +71054,7 @@ var LucidePowerSquare = /* @__PURE__ */ createIcon("square-power", IconSvg1429, 
 var LucidePresentation = /* @__PURE__ */ createIcon("presentation", IconSvg1177, L_Presentation);
 var LucidePrinter = /* @__PURE__ */ createIcon("printer", IconSvg1178, L_Printer);
 var LucidePrinter3d = /* @__PURE__ */ createIcon("printer-3d", void 0, L_Printer3d);
+var LucidePrinter3D = LucidePrinter3d;
 var LucidePrinterCheck = /* @__PURE__ */ createIcon("printer-check", IconSvg1179, L_PrinterCheck);
 var LucidePrinterX = /* @__PURE__ */ createIcon("printer-x", IconSvg1180, L_PrinterX);
 var LucideProjector = /* @__PURE__ */ createIcon("projector", IconSvg1181, L_Projector);
@@ -69624,6 +71062,7 @@ var LucideProportions = /* @__PURE__ */ createIcon("proportions", IconSvg1182, L
 var LucidePuzzle = /* @__PURE__ */ createIcon("puzzle", IconSvg1183, L_Puzzle);
 var LucidePyramid = /* @__PURE__ */ createIcon("pyramid", IconSvg1184, L_Pyramid);
 var LucideQrCode = /* @__PURE__ */ createIcon("qr-code", IconSvg1185, L_QrCode);
+var LucideQuestionMark = /* @__PURE__ */ createIcon("question-mark", void 0, L_QuestionMark);
 var LucideQuote = /* @__PURE__ */ createIcon("quote", IconSvg1186, L_Quote);
 var LucideRabbit = /* @__PURE__ */ createIcon("rabbit", IconSvg1187, L_Rabbit);
 var LucideRadar = /* @__PURE__ */ createIcon("radar", IconSvg1188, L_Radar);
@@ -69651,7 +71090,11 @@ var LucideRectangleCircle = /* @__PURE__ */ createIcon("rectangle-circle", IconS
 var LucideRectangleEllipsis = FormInput;
 var LucideRectangleGoggles = /* @__PURE__ */ createIcon("rectangle-goggles", IconSvg1210, L_RectangleGoggles);
 var LucideRectangleHorizontal = /* @__PURE__ */ createIcon("rectangle-horizontal", IconSvg1211, L_RectangleHorizontal);
+var LucideRectangleHorizontalPlay = /* @__PURE__ */ createIcon("rectangle-horizontal-play", void 0, L_RectangleHorizontalPlay);
+var LucideRectangleHorizontalPlus = /* @__PURE__ */ createIcon("rectangle-horizontal-plus", void 0, L_RectangleHorizontalPlus);
+var LucideRectangleLandscapePlay = LucideRectangleHorizontalPlay;
 var LucideRectangleVertical = /* @__PURE__ */ createIcon("rectangle-vertical", IconSvg1212, L_RectangleVertical);
+var LucideRectangleVerticalArrowDown = /* @__PURE__ */ createIcon("rectangle-vertical-arrow-down", void 0, L_RectangleVerticalArrowDown);
 var LucideRecycle = /* @__PURE__ */ createIcon("recycle", IconSvg1213, L_Recycle);
 var LucideRedo = /* @__PURE__ */ createIcon("redo", IconSvg1214, L_Redo);
 var LucideRedo2 = /* @__PURE__ */ createIcon("redo-2", IconSvg1215, L_Redo2);
@@ -69691,10 +71134,13 @@ var LucideRotateCwClock = /* @__PURE__ */ createIcon("rotate-cw-clock", void 0, 
 var LucideRotateCwFadingClock = /* @__PURE__ */ createIcon("rotate-cw-fading-clock", void 0, L_RotateCwFadingClock);
 var LucideRotateCwSquare = /* @__PURE__ */ createIcon("rotate-cw-square", IconSvg1242, L_RotateCwSquare);
 var LucideRoute = /* @__PURE__ */ createIcon("route", IconSvg1243, L_Route);
+var LucideRouteArrowRight = /* @__PURE__ */ createIcon("route-arrow-right", void 0, L_RouteArrowRight);
 var LucideRouteOff = /* @__PURE__ */ createIcon("route-off", IconSvg1244, L_RouteOff);
 var LucideRouter = /* @__PURE__ */ createIcon("router", IconSvg1245, L_Router);
 var LucideRows = /* @__PURE__ */ createIcon("rows-2", IconSvg1246, L_Rows2);
 var LucideRows2 = LucideRows;
+var LucideRows2PlusBottom = /* @__PURE__ */ createIcon("rows-2-plus-bottom", void 0, L_Rows2PlusBottom);
+var LucideRows2PlusTop = /* @__PURE__ */ createIcon("rows-2-plus-top", void 0, L_Rows2PlusTop);
 var LucideRows3 = LucidePanelsTopBottom;
 var LucideRows4 = /* @__PURE__ */ createIcon("rows-4", IconSvg1248, L_Rows4);
 var LucideRss = /* @__PURE__ */ createIcon("rss", IconSvg1249, L_Rss);
@@ -69741,13 +71187,16 @@ var LucideScratchBlocks = /* @__PURE__ */ createIcon("scratch-blocks", void 0, L
 var LucideScreenShare = /* @__PURE__ */ createIcon("screen-share", IconSvg1278, L_ScreenShare);
 var LucideScreenShareOff = /* @__PURE__ */ createIcon("screen-share-off", IconSvg1279, L_ScreenShareOff);
 var LucideScrew = /* @__PURE__ */ createIcon("screw", void 0, L_Screw);
+var LucideScrewdriver = /* @__PURE__ */ createIcon("screwdriver", void 0, L_Screwdriver);
 var LucideScroll = /* @__PURE__ */ createIcon("scroll", IconSvg1280, L_Scroll);
 var LucideScrollText = /* @__PURE__ */ createIcon("scroll-text", IconSvg1281, L_ScrollText);
 var LucideSearch = /* @__PURE__ */ createIcon("search", IconSvg1282, L_Search);
-var LucideSearchAlert = /* @__PURE__ */ createIcon("search-alert", IconSvg1283, L_SearchAlert);
+var LucideSearchAlert = /* @__PURE__ */ createIcon("search-alert", IconSvg1283, L_SearchExclamationPoint);
 var LucideSearchCheck = /* @__PURE__ */ createIcon("search-check", IconSvg1284, L_SearchCheck);
 var LucideSearchCode = /* @__PURE__ */ createIcon("search-code", IconSvg1285, L_SearchCode);
+var LucideSearchExclamationPoint = LucideSearchAlert;
 var LucideSearchSlash = /* @__PURE__ */ createIcon("search-slash", IconSvg1286, L_SearchSlash);
+var LucideSearchSparkles = /* @__PURE__ */ createIcon("search-sparkles", void 0, L_SearchSparkles);
 var LucideSearchX = /* @__PURE__ */ createIcon("search-x", IconSvg1287, L_SearchX);
 var LucideSection = /* @__PURE__ */ createIcon("section", IconSvg1288, L_Section);
 var LucideSend = /* @__PURE__ */ createIcon("send", IconSvg1289, L_Send);
@@ -69759,6 +71208,7 @@ var LucideSeparatorVertical = /* @__PURE__ */ createIcon("separator-vertical", I
 var LucideServer = /* @__PURE__ */ createIcon("server", IconSvg1294, L_Server);
 var LucideServerCog = /* @__PURE__ */ createIcon("server-cog", IconSvg1295, L_ServerCog);
 var LucideServerCrash = /* @__PURE__ */ createIcon("server-crash", IconSvg1296, L_ServerCrash);
+var LucideServerNas = /* @__PURE__ */ createIcon("server-nas", void 0, L_ServerNas);
 var LucideServerOff = /* @__PURE__ */ createIcon("server-off", IconSvg1297, L_ServerOff);
 var LucideServerPlus = /* @__PURE__ */ createIcon("server-plus", void 0, L_ServerPlus);
 var LucideSettings = /* @__PURE__ */ createIcon("settings", IconSvg1298, L_Settings);
@@ -69770,13 +71220,14 @@ var LucideSheet = /* @__PURE__ */ createIcon("sheet", IconSvg1303, L_Sheet);
 var LucideShell = /* @__PURE__ */ createIcon("shell", IconSvg1304, L_Shell);
 var LucideShelvingUnit = /* @__PURE__ */ createIcon("shelving-unit", IconSvg1305, L_ShelvingUnit);
 var LucideShield = /* @__PURE__ */ createIcon("shield", IconSvg1306, L_Shield);
-var LucideShieldAlert = /* @__PURE__ */ createIcon("shield-alert", IconSvg1307, L_ShieldAlert);
+var LucideShieldAlert = /* @__PURE__ */ createIcon("shield-alert", IconSvg1307, L_ShieldExclamationPoint);
 var LucideShieldBan = /* @__PURE__ */ createIcon("shield-ban", IconSvg1308, L_ShieldBan);
 var LucideShieldCheck = /* @__PURE__ */ createIcon("shield-check", IconSvg1309, L_ShieldCheck);
 var LucideShieldClose = /* @__PURE__ */ createIcon("shield-x", IconSvg1317, L_ShieldX);
 var LucideShieldCog = /* @__PURE__ */ createIcon("shield-cog", void 0, L_ShieldCog);
 var LucideShieldCogCorner = /* @__PURE__ */ createIcon("shield-cog-corner", void 0, L_ShieldCogCorner);
 var LucideShieldEllipsis = /* @__PURE__ */ createIcon("shield-ellipsis", IconSvg1310, L_ShieldEllipsis);
+var LucideShieldExclamationPoint = LucideShieldAlert;
 var LucideShieldHalf = /* @__PURE__ */ createIcon("shield-half", IconSvg1311, L_ShieldHalf);
 var LucideShieldHouse = /* @__PURE__ */ createIcon("shield-house", void 0, L_ShieldHouse);
 var LucideShieldKeyhole = /* @__PURE__ */ createIcon("shield-keyhole", void 0, L_ShieldKeyhole);
@@ -69805,6 +71256,7 @@ var LucideShrimpOff = /* @__PURE__ */ createIcon("shrimp-off", void 0, L_ShrimpO
 var LucideShrink = /* @__PURE__ */ createIcon("shrink", IconSvg1328, L_Shrink);
 var LucideShrub = /* @__PURE__ */ createIcon("shrub", IconSvg1329, L_Shrub);
 var LucideShuffle = /* @__PURE__ */ createIcon("shuffle", IconSvg1330, L_Shuffle);
+var LucideShuttlecock = /* @__PURE__ */ createIcon("shuttlecock", void 0, L_Shuttlecock);
 var LucideSidebar = LucidePanelLeft;
 var LucideSidebarClose = LucidePanelLeftClose;
 var LucideSidebarOpen = LucidePanelLeftOpen;
@@ -69819,6 +71271,8 @@ var LucideSignature = /* @__PURE__ */ createIcon("signature", IconSvg1337, L_Sig
 var LucideSignpost = /* @__PURE__ */ createIcon("signpost", IconSvg1338, L_Signpost);
 var LucideSignpostBig = /* @__PURE__ */ createIcon("signpost-big", IconSvg1339, L_SignpostBig);
 var LucideSiren = /* @__PURE__ */ createIcon("siren", IconSvg1340, L_Siren);
+var LucideSirenOff = /* @__PURE__ */ createIcon("siren-off", void 0, L_SirenOff);
+var LucideSixteenthNotes = LucideMusic4;
 var LucideSkipBack = /* @__PURE__ */ createIcon("skip-back", IconSvg1341, L_SkipBack);
 var LucideSkipForward = /* @__PURE__ */ createIcon("skip-forward", IconSvg1342, L_SkipForward);
 var LucideSkull = /* @__PURE__ */ createIcon("skull", IconSvg1343, L_Skull);
@@ -69831,6 +71285,7 @@ var LucideSlidersVertical = LucideSliders;
 var LucideSmartphone = /* @__PURE__ */ createIcon("smartphone", IconSvg1348, L_Smartphone);
 var LucideSmartphoneCharging = /* @__PURE__ */ createIcon("smartphone-charging", IconSvg1349, L_SmartphoneCharging);
 var LucideSmartphoneNfc = /* @__PURE__ */ createIcon("smartphone-nfc", IconSvg1350, L_SmartphoneNfc);
+var LucideSmartphoneUserRound = /* @__PURE__ */ createIcon("smartphone-user-round", void 0, L_SmartphoneUserRound);
 var LucideSmile = FaceSlightlySmiling;
 var LucideSmilePlus = FaceSlightlySmilingPlus;
 var LucideSnail = /* @__PURE__ */ createIcon("snail", IconSvg1353, L_Snail);
@@ -69852,8 +71307,8 @@ var LucideSpellCheck2 = /* @__PURE__ */ createIcon("spell-check-2", IconSvg1366,
 var LucideSpline = /* @__PURE__ */ createIcon("spline", IconSvg1367, L_Spline);
 var LucideSplinePointer = /* @__PURE__ */ createIcon("spline-pointer", IconSvg1368, L_SplinePointer);
 var LucideSplit = /* @__PURE__ */ createIcon("split", IconSvg1369, L_Split);
-var LucideSplitSquareHorizontal = /* @__PURE__ */ createIcon("square-split-horizontal", IconSvg1435, L_SquareSplitHorizontal);
-var LucideSplitSquareVertical = /* @__PURE__ */ createIcon("square-split-vertical", IconSvg1436, L_SquareSplitVertical);
+var LucideSplitSquareHorizontal = /* @__PURE__ */ createIcon("square-split-horizontal", IconSvg1435, L_SquareAxisVertical);
+var LucideSplitSquareVertical = /* @__PURE__ */ createIcon("square-split-vertical", IconSvg1436, L_SquareAxisHorizontal);
 var LucideSpool = /* @__PURE__ */ createIcon("spool", IconSvg1370, L_Spool);
 var LucideSportShoe = /* @__PURE__ */ createIcon("sport-shoe", void 0, L_SportShoe);
 var LucideSpotlight = /* @__PURE__ */ createIcon("spotlight", IconSvg1371, L_Spotlight);
@@ -69862,9 +71317,17 @@ var LucideSprout = /* @__PURE__ */ createIcon("sprout", IconSvg1373, L_Sprout);
 var LucideSquare = /* @__PURE__ */ createIcon("square", IconSvg1374, L_Square);
 var LucideSquareActivity = ActivitySquare;
 var LucideSquareArrowDown = ArrowDownSquare;
+var LucideSquareArrowDownEnter = /* @__PURE__ */ createIcon("square-arrow-down-enter", void 0, L_SquareArrowDownEnter);
+var LucideSquareArrowDownExit = /* @__PURE__ */ createIcon("square-arrow-down-exit", void 0, L_SquareArrowDownExit);
 var LucideSquareArrowDownLeft = ArrowDownLeftSquare;
+var LucideSquareArrowDownLeftEnter = /* @__PURE__ */ createIcon("square-arrow-down-left-enter", void 0, L_SquareArrowDownLeftEnter);
+var LucideSquareArrowDownLeftExit = ArrowDownLeftFromSquare;
 var LucideSquareArrowDownRight = ArrowDownRightSquare;
+var LucideSquareArrowDownRightEnter = /* @__PURE__ */ createIcon("square-arrow-down-right-enter", void 0, L_SquareArrowDownRightEnter);
+var LucideSquareArrowDownRightExit = ArrowDownRightFromSquare;
 var LucideSquareArrowLeft = ArrowLeftSquare;
+var LucideSquareArrowLeftEnter = /* @__PURE__ */ createIcon("square-arrow-left-enter", void 0, L_SquareArrowLeftEnter);
+var LucideSquareArrowLeftExit = /* @__PURE__ */ createIcon("square-arrow-left-exit", void 0, L_SquareArrowLeftExit);
 var LucideSquareArrowOutDownLeft = ArrowDownLeftFromSquare;
 var LucideSquareArrowOutDownRight = ArrowDownRightFromSquare;
 var LucideSquareArrowOutUpLeft = ArrowUpLeftFromSquare;
@@ -69873,9 +71336,19 @@ var LucideSquareArrowRight = ArrowRightSquare;
 var LucideSquareArrowRightEnter = /* @__PURE__ */ createIcon("square-arrow-right-enter", IconSvg1385, L_SquareArrowRightEnter);
 var LucideSquareArrowRightExit = /* @__PURE__ */ createIcon("square-arrow-right-exit", IconSvg1386, L_SquareArrowRightExit);
 var LucideSquareArrowUp = ArrowUpSquare;
+var LucideSquareArrowUpEnter = /* @__PURE__ */ createIcon("square-arrow-up-enter", void 0, L_SquareArrowUpEnter);
+var LucideSquareArrowUpExit = /* @__PURE__ */ createIcon("square-arrow-up-exit", void 0, L_SquareArrowUpExit);
 var LucideSquareArrowUpLeft = ArrowUpLeftSquare;
+var LucideSquareArrowUpLeftEnter = /* @__PURE__ */ createIcon("square-arrow-up-left-enter", void 0, L_SquareArrowUpLeftEnter);
+var LucideSquareArrowUpLeftExit = ArrowUpLeftFromSquare;
 var LucideSquareArrowUpRight = ArrowUpRightSquare;
+var LucideSquareArrowUpRightEnter = /* @__PURE__ */ createIcon("square-arrow-up-right-enter", void 0, L_SquareArrowUpRightEnter);
+var LucideSquareArrowUpRightExit = ArrowUpRightFromSquare;
 var LucideSquareAsterisk = AsteriskSquare;
+var LucideSquareAxisDashedHorizontal = FlipVertical;
+var LucideSquareAxisDashedVertical = FlipHorizontal;
+var LucideSquareAxisHorizontal = LucideSplitSquareVertical;
+var LucideSquareAxisVertical = LucideSplitSquareHorizontal;
 var LucideSquareBookmark = Album;
 var LucideSquareBottomDashedScissors = LucideScissorsSquareDashedBottom;
 var LucideSquareCenterlineDashedHorizontal = FlipHorizontal;
@@ -69886,6 +71359,10 @@ var LucideSquareCheckBig = CheckSquare;
 var LucideSquareChevronDown = ChevronDownSquare;
 var LucideSquareChevronLeft = ChevronLeftSquare;
 var LucideSquareChevronRight = ChevronRightSquare;
+var LucideSquareChevronsDown = /* @__PURE__ */ createIcon("square-chevrons-down", void 0, L_SquareChevronsDown);
+var LucideSquareChevronsLeft = /* @__PURE__ */ createIcon("square-chevrons-left", void 0, L_SquareChevronsLeft);
+var LucideSquareChevronsRight = /* @__PURE__ */ createIcon("square-chevrons-right", void 0, L_SquareChevronsRight);
+var LucideSquareChevronsUp = /* @__PURE__ */ createIcon("square-chevrons-up", void 0, L_SquareChevronsUp);
 var LucideSquareChevronUp = ChevronUpSquare;
 var LucideSquareCode = CodeSquare;
 var LucideSquareDashed = BoxSelect;
@@ -69894,6 +71371,7 @@ var LucideSquareDashedBottomCode = /* @__PURE__ */ createIcon("square-dashed-bot
 var LucideSquareDashedKanban = KanbanSquareDashed;
 var LucideSquareDashedMousePointer = LucideMousePointerSquareDashed;
 var LucideSquareDashedPlus = /* @__PURE__ */ createIcon("square-dashed-plus", void 0, L_SquareDashedPlus);
+var LucideSquareDashedSearch = /* @__PURE__ */ createIcon("square-dashed-search", void 0, L_SquareDashedSearch);
 var LucideSquareDashedText = /* @__PURE__ */ createIcon("square-dashed-text", IconSvg1408, L_SquareDashedText);
 var LucideSquareDashedTopSolid = /* @__PURE__ */ createIcon("square-dashed-top-solid", IconSvg1409, L_SquareDashedTopSolid);
 var LucideSquareDashedX = /* @__PURE__ */ createIcon("square-dashed-x", void 0, L_SquareDashedX);
@@ -69906,12 +71384,48 @@ var LucideSquareExclamationPoint = /* @__PURE__ */ createIcon("square-exclamatio
 var LucideSquareFunction = FunctionSquare;
 var LucideSquareGanttChart = GanttChartSquare;
 var LucideSquareKanban = KanbanSquare;
+var LucideSquareKanbanPlus = /* @__PURE__ */ createIcon("square-kanban-plus", void 0, L_SquareKanbanPlus);
+var LucideSquareLetterA = /* @__PURE__ */ createIcon("square-letter-a", void 0, L_SquareLetterA);
+var LucideSquareLetterB = /* @__PURE__ */ createIcon("square-letter-b", void 0, L_SquareLetterB);
+var LucideSquareLetterC = /* @__PURE__ */ createIcon("square-letter-c", void 0, L_SquareLetterC);
+var LucideSquareLetterD = /* @__PURE__ */ createIcon("square-letter-d", void 0, L_SquareLetterD);
+var LucideSquareLetterE = /* @__PURE__ */ createIcon("square-letter-e", void 0, L_SquareLetterE);
+var LucideSquareLetterF = /* @__PURE__ */ createIcon("square-letter-f", void 0, L_SquareLetterF);
+var LucideSquareLetterG = /* @__PURE__ */ createIcon("square-letter-g", void 0, L_SquareLetterG);
+var LucideSquareLetterH = /* @__PURE__ */ createIcon("square-letter-h", void 0, L_SquareLetterH);
+var LucideSquareLetterI = /* @__PURE__ */ createIcon("square-letter-i", void 0, L_SquareLetterI);
+var LucideSquareLetterJ = /* @__PURE__ */ createIcon("square-letter-j", void 0, L_SquareLetterJ);
+var LucideSquareLetterK = /* @__PURE__ */ createIcon("square-letter-k", void 0, L_SquareLetterK);
+var LucideSquareLetterL = /* @__PURE__ */ createIcon("square-letter-l", void 0, L_SquareLetterL);
+var LucideSquareLetterM = LucideMSquare;
+var LucideSquareLetterN = /* @__PURE__ */ createIcon("square-letter-n", void 0, L_SquareLetterN);
+var LucideSquareLetterO = /* @__PURE__ */ createIcon("square-letter-o", void 0, L_SquareLetterO);
+var LucideSquareLetterP = LucideParkingSquare;
+var LucideSquareLetterPOff = LucideParkingSquareOff;
+var LucideSquareLetterQ = /* @__PURE__ */ createIcon("square-letter-q", void 0, L_SquareLetterQ);
+var LucideSquareLetterR = /* @__PURE__ */ createIcon("square-letter-r", void 0, L_SquareLetterR);
+var LucideSquareLetterS = /* @__PURE__ */ createIcon("square-letter-s", void 0, L_SquareLetterS);
+var LucideSquareLetterT = /* @__PURE__ */ createIcon("square-letter-t", void 0, L_SquareLetterT);
+var LucideSquareLetterU = /* @__PURE__ */ createIcon("square-letter-u", void 0, L_SquareLetterU);
+var LucideSquareLetterV = /* @__PURE__ */ createIcon("square-letter-v", void 0, L_SquareLetterV);
+var LucideSquareLetterW = /* @__PURE__ */ createIcon("square-letter-w", void 0, L_SquareLetterW);
+var LucideSquareLetterX = /* @__PURE__ */ createIcon("square-letter-x", void 0, L_SquareLetterX);
+var LucideSquareLetterY = /* @__PURE__ */ createIcon("square-letter-y", void 0, L_SquareLetterY);
+var LucideSquareLetterZ = /* @__PURE__ */ createIcon("square-letter-z", void 0, L_SquareLetterZ);
 var LucideSquareLibrary = LibrarySquare;
+var LucideSquareList = /* @__PURE__ */ createIcon("square-list", void 0, L_SquareList);
 var LucideSquareM = LucideMSquare;
 var LucideSquareMenu = LucideMenuSquare;
 var LucideSquareMinus = LucideMinusSquare;
 var LucideSquareMousePointer = Inspect;
 var LucideSquareOff = /* @__PURE__ */ createIcon("square-off", void 0, L_SquareOff);
+var LucideSquarePadding = /* @__PURE__ */ createIcon("square-padding", void 0, L_SquarePadding);
+var LucideSquarePaddingBottom = /* @__PURE__ */ createIcon("square-padding-bottom", void 0, L_SquarePaddingBottom);
+var LucideSquarePaddingHorizontal = /* @__PURE__ */ createIcon("square-padding-horizontal", void 0, L_SquarePaddingHorizontal);
+var LucideSquarePaddingLeft = /* @__PURE__ */ createIcon("square-padding-left", void 0, L_SquarePaddingLeft);
+var LucideSquarePaddingRight = /* @__PURE__ */ createIcon("square-padding-right", void 0, L_SquarePaddingRight);
+var LucideSquarePaddingTop = /* @__PURE__ */ createIcon("square-padding-top", void 0, L_SquarePaddingTop);
+var LucideSquarePaddingVertical = /* @__PURE__ */ createIcon("square-padding-vertical", void 0, L_SquarePaddingVertical);
 var LucideSquareParking = LucideParkingSquare;
 var LucideSquareParkingOff = LucideParkingSquareOff;
 var LucideSquarePause = /* @__PURE__ */ createIcon("square-pause", IconSvg1422, L_SquarePause);
@@ -69921,6 +71435,7 @@ var LucideSquarePi = LucidePiSquare;
 var LucideSquarePilcrow = LucidePilcrowSquare;
 var LucideSquarePlay = LucidePlaySquare;
 var LucideSquarePlus = LucidePlusSquare;
+var LucideSquarePlusCorner = /* @__PURE__ */ createIcon("square-plus-corner", void 0, L_SquarePlusCorner);
 var LucideSquarePower = LucidePowerSquare;
 var LucideSquareRadical = /* @__PURE__ */ createIcon("square-radical", IconSvg1430, L_SquareRadical);
 var LucideSquareRoundCorner = /* @__PURE__ */ createIcon("square-round-corner", IconSvg1431, L_SquareRoundCorner);
@@ -69940,12 +71455,23 @@ var LucideSquareStop = /* @__PURE__ */ createIcon("square-stop", IconSvg1440, L_
 var LucideSquaresUnite = /* @__PURE__ */ createIcon("squares-unite", IconSvg1448, L_SquaresUnite);
 var LucideSquareTerminal = /* @__PURE__ */ createIcon("square-terminal", IconSvg1441, L_SquareTerminal);
 var LucideSquareText = /* @__PURE__ */ createIcon("square-text", void 0, L_SquareText);
+var LucideSquareTextAlignBottomCenter = /* @__PURE__ */ createIcon("square-text-align-bottom-center", void 0, L_SquareTextAlignBottomCenter);
+var LucideSquareTextAlignBottomLeft = /* @__PURE__ */ createIcon("square-text-align-bottom-left", void 0, L_SquareTextAlignBottomLeft);
+var LucideSquareTextAlignBottomRight = /* @__PURE__ */ createIcon("square-text-align-bottom-right", void 0, L_SquareTextAlignBottomRight);
+var LucideSquareTextAlignMiddleCenter = /* @__PURE__ */ createIcon("square-text-align-middle-center", void 0, L_SquareTextAlignMiddleCenter);
+var LucideSquareTextAlignMiddleLeft = /* @__PURE__ */ createIcon("square-text-align-middle-left", void 0, L_SquareTextAlignMiddleLeft);
+var LucideSquareTextAlignMiddleRight = /* @__PURE__ */ createIcon("square-text-align-middle-right", void 0, L_SquareTextAlignMiddleRight);
+var LucideSquareTextAlignTopCenter = /* @__PURE__ */ createIcon("square-text-align-top-center", void 0, L_SquareTextAlignTopCenter);
+var LucideSquareTextAlignTopLeft = /* @__PURE__ */ createIcon("square-text-align-top-left", void 0, L_SquareTextAlignTopLeft);
+var LucideSquareTextAlignTopRight = /* @__PURE__ */ createIcon("square-text-align-top-right", void 0, L_SquareTextAlignTopRight);
 var LucideSquareUser = /* @__PURE__ */ createIcon("square-user", IconSvg1442, L_SquareUser);
 var LucideSquareUserRound = /* @__PURE__ */ createIcon("square-user-round", IconSvg1443, L_SquareUserRound);
 var LucideSquareX = /* @__PURE__ */ createIcon("square-x", IconSvg1444, L_SquareX);
 var LucideSquircle = /* @__PURE__ */ createIcon("squircle", IconSvg1449, L_Squircle);
 var LucideSquircleDashed = /* @__PURE__ */ createIcon("squircle-dashed", IconSvg1450, L_SquircleDashed);
 var LucideSquirrel = /* @__PURE__ */ createIcon("squirrel", IconSvg1451, L_Squirrel);
+var LucideStairsArrowDownLeft = /* @__PURE__ */ createIcon("stairs-arrow-down-left", void 0, L_StairsArrowDownLeft);
+var LucideStairsArrowUpRight = /* @__PURE__ */ createIcon("stairs-arrow-up-right", void 0, L_StairsArrowUpRight);
 var LucideStamp = /* @__PURE__ */ createIcon("stamp", IconSvg1452, L_Stamp);
 var LucideStar = /* @__PURE__ */ createIcon("star", IconSvg1453, L_Star);
 var LucideStarCheck = /* @__PURE__ */ createIcon("star-check", void 0, L_StarCheck);
@@ -69955,6 +71481,7 @@ var LucideStarOff = /* @__PURE__ */ createIcon("star-off", IconSvg1455, L_StarOf
 var LucideStarPlus = /* @__PURE__ */ createIcon("star-plus", void 0, L_StarPlus);
 var LucideStars = LucideSparkles;
 var LucideStarX = /* @__PURE__ */ createIcon("star-x", void 0, L_StarX);
+var LucideSteeringWheel = /* @__PURE__ */ createIcon("steering-wheel", void 0, L_SteeringWheel);
 var LucideStepBack = /* @__PURE__ */ createIcon("step-back", IconSvg1456, L_StepBack);
 var LucideStepForward = /* @__PURE__ */ createIcon("step-forward", IconSvg1457, L_StepForward);
 var LucideStethoscope = /* @__PURE__ */ createIcon("stethoscope", IconSvg1458, L_Stethoscope);
@@ -69972,6 +71499,13 @@ var LucideStore = /* @__PURE__ */ createIcon("store", IconSvg1462, L_Store);
 var LucideStretchHorizontal = /* @__PURE__ */ createIcon("stretch-horizontal", IconSvg1463, L_StretchHorizontal);
 var LucideStretchVertical = /* @__PURE__ */ createIcon("stretch-vertical", IconSvg1464, L_StretchVertical);
 var LucideStrikethrough = /* @__PURE__ */ createIcon("strikethrough", IconSvg1465, L_Strikethrough);
+var LucideStrokeLineCapButt = /* @__PURE__ */ createIcon("stroke-line-cap-butt", void 0, L_StrokeLineCapButt);
+var LucideStrokeLineCapRound = /* @__PURE__ */ createIcon("stroke-line-cap-round", void 0, L_StrokeLineCapRound);
+var LucideStrokeLineCapSquare = /* @__PURE__ */ createIcon("stroke-line-cap-square", void 0, L_StrokeLineCapSquare);
+var LucideStrokeLineJoinBevel = /* @__PURE__ */ createIcon("stroke-line-join-bevel", void 0, L_StrokeLineJoinBevel);
+var LucideStrokeLineJoinMiter = /* @__PURE__ */ createIcon("stroke-line-join-miter", void 0, L_StrokeLineJoinMiter);
+var LucideStrokeLineJoinRound = /* @__PURE__ */ createIcon("stroke-line-join-round", void 0, L_StrokeLineJoinRound);
+var LucideStrokeWidth = /* @__PURE__ */ createIcon("stroke-width", void 0, L_StrokeWidth);
 var LucideSubscript = /* @__PURE__ */ createIcon("subscript", IconSvg1466, L_Subscript);
 var LucideSubtitles = Captions;
 var LucideSummary = /* @__PURE__ */ createIcon("summary", void 0, L_Summary);
@@ -69999,6 +71533,7 @@ var LucideTableOfContents = /* @__PURE__ */ createIcon("table-of-contents", Icon
 var LucideTableProperties = /* @__PURE__ */ createIcon("table-properties", IconSvg1487, L_TableProperties);
 var LucideTableRowsSplit = /* @__PURE__ */ createIcon("table-rows-split", IconSvg1488, L_TableRowsSplit);
 var LucideTablet = /* @__PURE__ */ createIcon("tablet", IconSvg1489, L_Tablet);
+var LucideTableTennis = /* @__PURE__ */ createIcon("table-tennis", void 0, L_TableTennis);
 var LucideTablets = /* @__PURE__ */ createIcon("tablets", IconSvg1491, L_Tablets);
 var LucideTabletSmartphone = /* @__PURE__ */ createIcon("tablet-smartphone", IconSvg1490, L_TabletSmartphone);
 var LucideTag = /* @__PURE__ */ createIcon("tag", IconSvg1492, L_Tag);
@@ -70013,6 +71548,7 @@ var LucideTally5 = /* @__PURE__ */ createIcon("tally-5", IconSvg1498, L_Tally5);
 var LucideTangent = /* @__PURE__ */ createIcon("tangent", IconSvg1499, L_Tangent);
 var LucideTarget = /* @__PURE__ */ createIcon("target", IconSvg1500, L_Target);
 var LucideTelescope = /* @__PURE__ */ createIcon("telescope", IconSvg1501, L_Telescope);
+var LucideTennisBall = /* @__PURE__ */ createIcon("tennis-ball", void 0, L_TennisBall);
 var LucideTent = /* @__PURE__ */ createIcon("tent", IconSvg1502, L_Tent);
 var LucideTentTree = /* @__PURE__ */ createIcon("tent-tree", IconSvg1503, L_TentTree);
 var LucideTerminal = /* @__PURE__ */ createIcon("terminal", IconSvg1504, L_Terminal);
@@ -70032,6 +71568,7 @@ var LucideTextAlignStart = AlignLeft;
 var LucideTextCursor = /* @__PURE__ */ createIcon("text-cursor", IconSvg1509, L_TextCursor);
 var LucideTextCursorInput = /* @__PURE__ */ createIcon("text-cursor-input", IconSvg1510, L_TextCursorInput);
 var LucideTextInitial = LetterText;
+var LucideTextPen = /* @__PURE__ */ createIcon("text-pen", void 0, L_TextPen);
 var LucideTextQuote = /* @__PURE__ */ createIcon("text-quote", IconSvg1512, L_TextQuote);
 var LucideTextSearch = /* @__PURE__ */ createIcon("text-search", IconSvg1513, L_TextSearch);
 var LucideTextSelect = LucideSquareDashedText;
@@ -70060,6 +71597,7 @@ var LucideTimerReset = /* @__PURE__ */ createIcon("timer-reset", IconSvg1532, L_
 var LucideToggleLeft = /* @__PURE__ */ createIcon("toggle-left", IconSvg1533, L_ToggleLeft);
 var LucideToggleRight = /* @__PURE__ */ createIcon("toggle-right", IconSvg1534, L_ToggleRight);
 var LucideToilet = /* @__PURE__ */ createIcon("toilet", IconSvg1535, L_Toilet);
+var LucideTombstone = /* @__PURE__ */ createIcon("tombstone", void 0, L_Tombstone);
 var LucideToolbox = /* @__PURE__ */ createIcon("toolbox", IconSvg1537, L_Toolbox);
 var LucideToolCase = /* @__PURE__ */ createIcon("tool-case", IconSvg1536, L_ToolCase);
 var LucideToothbrush = /* @__PURE__ */ createIcon("toothbrush", void 0, L_Toothbrush);
@@ -70077,11 +71615,13 @@ var LucideTrailer = /* @__PURE__ */ createIcon("trailer", void 0, L_Trailer);
 var LucideTrain = /* @__PURE__ */ createIcon("tram-front", IconSvg1550, L_TramFront);
 var LucideTrainFront = /* @__PURE__ */ createIcon("train-front", IconSvg1547, L_TrainFront);
 var LucideTrainFrontTunnel = /* @__PURE__ */ createIcon("train-front-tunnel", IconSvg1548, L_TrainFrontTunnel);
+var LucideTrainHighSpeed = /* @__PURE__ */ createIcon("train-high-speed", void 0, L_TrainHighSpeed);
 var LucideTrainTrack = /* @__PURE__ */ createIcon("train-track", IconSvg1549, L_TrainTrack);
 var LucideTramFront = LucideTrain;
 var LucideTransgender = /* @__PURE__ */ createIcon("transgender", IconSvg1551, L_Transgender);
 var LucideTrash = /* @__PURE__ */ createIcon("trash-2", IconSvg1553, L_Trash);
 var LucideTrash2 = LucideTrash;
+var LucideTrashLeaf = /* @__PURE__ */ createIcon("trash-leaf", void 0, L_TrashLeaf);
 var LucideTrashOff = /* @__PURE__ */ createIcon("trash-off", void 0, L_TrashOff);
 var LucideTreeDeciduous = /* @__PURE__ */ createIcon("tree-deciduous", IconSvg1554, L_TreeDeciduous);
 var LucideTreePalm = LucidePalmtree;
@@ -70093,9 +71633,10 @@ var LucideTrendingUpDown = /* @__PURE__ */ createIcon("trending-up-down", IconSv
 var LucideTriangle = /* @__PURE__ */ createIcon("triangle", IconSvg1561, L_Triangle);
 var LucideTriangleAlert = AlertTriangle;
 var LucideTriangleDashed = /* @__PURE__ */ createIcon("triangle-dashed", IconSvg1563, L_TriangleDashed);
+var LucideTriangleExclamationPoint = AlertTriangle;
 var LucideTriangleRight = /* @__PURE__ */ createIcon("triangle-right", IconSvg1564, L_TriangleRight);
-var LucideTrianglesCenterlineDashedHorizontal = FlipHorizontal2;
-var LucideTrianglesCenterlineDashedVertical = FlipVertical2;
+var LucideTrianglesCenterlineDashedHorizontal = CaretsToAxisDashedHorizontal;
+var LucideTrianglesCenterlineDashedVertical = CaretsToAxisDashedVertical;
 var LucideTrophy = /* @__PURE__ */ createIcon("trophy", IconSvg1567, L_Trophy);
 var LucideTruck = /* @__PURE__ */ createIcon("truck", IconSvg1568, L_Truck);
 var LucideTruckElectric = /* @__PURE__ */ createIcon("truck-electric", IconSvg1569, L_TruckElectric);
@@ -70115,12 +71656,12 @@ var LucideUnderline = /* @__PURE__ */ createIcon("underline", IconSvg1582, L_Und
 var LucideUndo = /* @__PURE__ */ createIcon("undo", IconSvg1583, L_Undo);
 var LucideUndo2 = /* @__PURE__ */ createIcon("undo-2", IconSvg1584, L_Undo2);
 var LucideUndoDot = /* @__PURE__ */ createIcon("undo-dot", IconSvg1585, L_UndoDot);
-var LucideUnfoldHorizontal = /* @__PURE__ */ createIcon("unfold-horizontal", IconSvg1586, L_UnfoldHorizontal);
-var LucideUnfoldVertical = /* @__PURE__ */ createIcon("unfold-vertical", IconSvg1587, L_UnfoldVertical);
+var LucideUnfoldHorizontal = ArrowsFromAxisDashedVertical;
+var LucideUnfoldVertical = ArrowsFromAxisDashedHorizontal;
 var LucideUngroup = /* @__PURE__ */ createIcon("ungroup", IconSvg1588, L_Ungroup);
 var LucideUniversity = LucideSchool2;
-var LucideUnlink = /* @__PURE__ */ createIcon("unlink", IconSvg1590, L_Unlink);
-var LucideUnlink2 = /* @__PURE__ */ createIcon("unlink-2", IconSvg1591, L_Unlink2);
+var LucideUnlink = LinkBroken;
+var LucideUnlink2 = LinkHorizontalBroken;
 var LucideUnlock = LockOpen;
 var LucideUnlockKeyhole = LockKeyholeOpen;
 var LucideUnplug = /* @__PURE__ */ createIcon("unplug", IconSvg1592, L_Unplug);
@@ -70136,6 +71677,7 @@ var LucideUserCircle = CircleUser;
 var LucideUserCircle2 = CircleUserRound;
 var LucideUserCog = /* @__PURE__ */ createIcon("user-cog", IconSvg1597, L_UserCog);
 var LucideUserCog2 = /* @__PURE__ */ createIcon("user-round-cog", IconSvg1605, L_UserRoundCog);
+var LucideUserExclamationPoint = /* @__PURE__ */ createIcon("user-exclamation-point", void 0, L_UserExclamationPoint);
 var LucideUserGroup = /* @__PURE__ */ createIcon("user-group", void 0, L_UserGroup);
 var LucideUserKey = /* @__PURE__ */ createIcon("user-key", IconSvg1598, L_UserKey);
 var LucideUserLock = /* @__PURE__ */ createIcon("user-lock", IconSvg1599, L_UserLock);
@@ -70147,22 +71689,28 @@ var LucideUserPlus2 = /* @__PURE__ */ createIcon("user-round-plus", IconSvg1609,
 var LucideUserRound = LucideUser2;
 var LucideUserRoundArrowLeft = /* @__PURE__ */ createIcon("user-round-arrow-left", void 0, L_UserRoundArrowLeft);
 var LucideUserRoundCheck = LucideUserCheck2;
+var LucideUserRoundClock = /* @__PURE__ */ createIcon("user-round-clock", void 0, L_UserRoundClock);
 var LucideUserRoundCog = LucideUserCog2;
+var LucideUserRoundExclamationPoint = /* @__PURE__ */ createIcon("user-round-exclamation-point", void 0, L_UserRoundExclamationPoint);
 var LucideUserRoundGroup = /* @__PURE__ */ createIcon("user-round-group", void 0, L_UserRoundGroup);
 var LucideUserRoundKey = /* @__PURE__ */ createIcon("user-round-key", IconSvg1606, L_UserRoundKey);
 var LucideUserRoundMinus = LucideUserMinus2;
 var LucideUserRoundPen = /* @__PURE__ */ createIcon("user-round-pen", IconSvg1608, L_UserRoundPen);
 var LucideUserRoundPlus = LucideUserPlus2;
 var LucideUserRoundSearch = /* @__PURE__ */ createIcon("user-round-search", IconSvg1610, L_UserRoundSearch);
+var LucideUserRoundShield = /* @__PURE__ */ createIcon("user-round-shield", void 0, L_UserRoundShield);
 var LucideUserRoundStar = /* @__PURE__ */ createIcon("user-round-star", void 0, L_UserRoundStar);
+var LucideUserRoundStethoscope = /* @__PURE__ */ createIcon("user-round-stethoscope", void 0, L_UserRoundStethoscope);
 var LucideUserRoundX = /* @__PURE__ */ createIcon("user-round-x", IconSvg1611, L_UserRoundX);
 var LucideUsers = /* @__PURE__ */ createIcon("users", IconSvg1615, L_Users);
 var LucideUsers2 = /* @__PURE__ */ createIcon("users-round", IconSvg1616, L_UsersRound);
+var LucideUsersCollaboration = /* @__PURE__ */ createIcon("users-collaboration", void 0, L_UsersCollaboration);
 var LucideUserSearch = /* @__PURE__ */ createIcon("user-search", IconSvg1612, L_UserSearch);
 var LucideUserShield = /* @__PURE__ */ createIcon("user-shield", void 0, L_UserShield);
 var LucideUserSquare = LucideSquareUser;
 var LucideUserSquare2 = LucideSquareUserRound;
 var LucideUsersRound = LucideUsers2;
+var LucideUsersRoundCollaboration = /* @__PURE__ */ createIcon("users-round-collaboration", void 0, L_UsersRoundCollaboration);
 var LucideUserStar = /* @__PURE__ */ createIcon("user-star", IconSvg1613, L_UserStar);
 var LucideUserX = /* @__PURE__ */ createIcon("user-x", IconSvg1614, L_UserX);
 var LucideUserX2 = LucideUserRoundX;
@@ -70204,6 +71752,7 @@ var LucideWand = /* @__PURE__ */ createIcon("wand", IconSvg1645, L_Wand);
 var LucideWand2 = /* @__PURE__ */ createIcon("wand-sparkles", IconSvg1646, L_WandSparkles);
 var LucideWandSparkles = LucideWand2;
 var LucideWarehouse = /* @__PURE__ */ createIcon("warehouse", IconSvg1647, L_Warehouse);
+var LucideWarehouseWaves = /* @__PURE__ */ createIcon("warehouse-waves", void 0, L_WarehouseWaves);
 var LucideWashingMachine = /* @__PURE__ */ createIcon("washing-machine", IconSvg1648, L_WashingMachine);
 var LucideWatch = /* @__PURE__ */ createIcon("watch", IconSvg1649, L_Watch);
 var LucideWaves = /* @__PURE__ */ createIcon("waves", IconSvg1650, L_WavesHorizontal);
@@ -70269,6 +71818,8 @@ var LuggageIcon = LucideLuggage;
 var Magnet = LucideMagnet;
 var MagnetIcon = LucideMagnet;
 var Mail = LucideMail;
+var MailAlert = LucideMailAlert;
+var MailAlertIcon = LucideMailAlert;
 var MailBadge = LucideMailBadge;
 var MailBadgeIcon = LucideMailBadge;
 var Mailbox = LucideMailbox;
@@ -70279,6 +71830,8 @@ var MailClock = LucideMailClock;
 var MailClockIcon = LucideMailClock;
 var MailDot = LucideMailDot;
 var MailDotIcon = LucideMailDot;
+var MailExclamationPoint = LucideMailAlert;
+var MailExclamationPointIcon = LucideMailAlert;
 var MailIcon = LucideMail;
 var MailMinus = LucideMailMinus;
 var MailMinusIcon = LucideMailMinus;
@@ -70295,11 +71848,15 @@ var MailQuestionMarkIcon = LucideMailQuestion;
 var Mails = LucideMails;
 var MailSearch = LucideMailSearch;
 var MailSearchIcon = LucideMailSearch;
+var MailSend = LucideMailSend;
+var MailSendIcon = LucideMailSend;
 var MailsIcon = LucideMails;
-var MailWarning = LucideMailWarning;
-var MailWarningIcon = LucideMailWarning;
+var MailWarning = LucideMailAlert;
+var MailWarningIcon = LucideMailAlert;
 var MailX = LucideMailX;
 var MailXIcon = LucideMailX;
+var Mango = LucideMango;
+var MangoIcon = LucideMango;
 var Map = LucideMap;
 var MapIcon = LucideMap;
 var MapMinus = LucideMapMinus;
@@ -70334,6 +71891,20 @@ var MapPinXInside = LucideMapPinXInside;
 var MapPinXInsideIcon = LucideMapPinXInside;
 var MapPlus = LucideMapPlus;
 var MapPlusIcon = LucideMapPlus;
+var Margin = LucideMargin;
+var MarginBottom = LucideMarginBottom;
+var MarginBottomIcon = LucideMarginBottom;
+var MarginHorizontal = LucideMarginHorizontal;
+var MarginHorizontalIcon = LucideMarginHorizontal;
+var MarginIcon = LucideMargin;
+var MarginLeft = LucideMarginLeft;
+var MarginLeftIcon = LucideMarginLeft;
+var MarginRight = LucideMarginRight;
+var MarginRightIcon = LucideMarginRight;
+var MarginTop = LucideMarginTop;
+var MarginTopIcon = LucideMarginTop;
+var MarginVertical = LucideMarginVertical;
+var MarginVerticalIcon = LucideMarginVertical;
 var Mars = LucideMars;
 var MarsIcon = LucideMars;
 var MarsStroke = LucideMarsStroke;
@@ -70361,6 +71932,8 @@ var MenuSquareIcon = LucideMenuSquare;
 var Merge = LucideMerge;
 var MergeIcon = LucideMerge;
 var MessageCircle = LucideMessageCircle;
+var MessageCircleAlert = LucideMessageCircleAlert;
+var MessageCircleAlertIcon = LucideMessageCircleAlert;
 var MessageCircleCheck = LucideMessageCircleCheck;
 var MessageCircleCheckIcon = LucideMessageCircleCheck;
 var MessageCircleCode = LucideMessageCircleCode;
@@ -70369,6 +71942,8 @@ var MessageCircleDashed = LucideMessageCircleDashed;
 var MessageCircleDashedCheck = LucideMessageCircleDashedCheck;
 var MessageCircleDashedCheckIcon = LucideMessageCircleDashedCheck;
 var MessageCircleDashedIcon = LucideMessageCircleDashed;
+var MessageCircleExclamationPoint = LucideMessageCircleAlert;
+var MessageCircleExclamationPointIcon = LucideMessageCircleAlert;
 var MessageCircleHeart = LucideMessageCircleHeart;
 var MessageCircleHeartIcon = LucideMessageCircleHeart;
 var MessageCircleIcon = LucideMessageCircle;
@@ -70384,13 +71959,17 @@ var MessageCircleQuestionMark = LucideMessageCircleQuestion;
 var MessageCircleQuestionMarkIcon = LucideMessageCircleQuestion;
 var MessageCircleReply = LucideMessageCircleReply;
 var MessageCircleReplyIcon = LucideMessageCircleReply;
-var MessageCircleWarning = LucideMessageCircleWarning;
-var MessageCircleWarningIcon = LucideMessageCircleWarning;
+var MessageCircleText = LucideMessageCircleText;
+var MessageCircleTextIcon = LucideMessageCircleText;
+var MessageCircleWarning = LucideMessageCircleAlert;
+var MessageCircleWarningIcon = LucideMessageCircleAlert;
 var MessageCircleX = LucideMessageCircleX;
 var MessageCircleXIcon = LucideMessageCircleX;
 var MessagesCircle = LucideMessagesCircle;
 var MessagesCircleIcon = LucideMessagesCircle;
 var MessageSquare = LucideMessageSquare;
+var MessageSquareAlert = LucideMessageSquareAlert;
+var MessageSquareAlertIcon = LucideMessageSquareAlert;
 var MessageSquareCheck = LucideMessageSquareCheck;
 var MessageSquareCheckIcon = LucideMessageSquareCheck;
 var MessageSquareCode = LucideMessageSquareCode;
@@ -70401,6 +71980,8 @@ var MessageSquareDiff = LucideMessageSquareDiff;
 var MessageSquareDiffIcon = LucideMessageSquareDiff;
 var MessageSquareDot = LucideMessageSquareDot;
 var MessageSquareDotIcon = LucideMessageSquareDot;
+var MessageSquareExclamationPoint = LucideMessageSquareAlert;
+var MessageSquareExclamationPointIcon = LucideMessageSquareAlert;
 var MessageSquareHeart = LucideMessageSquareHeart;
 var MessageSquareHeartIcon = LucideMessageSquareHeart;
 var MessageSquareIcon = LucideMessageSquare;
@@ -70420,8 +72001,8 @@ var MessageSquareShare = LucideMessageSquareShare;
 var MessageSquareShareIcon = LucideMessageSquareShare;
 var MessageSquareText = LucideMessageSquareText;
 var MessageSquareTextIcon = LucideMessageSquareText;
-var MessageSquareWarning = LucideMessageSquareWarning;
-var MessageSquareWarningIcon = LucideMessageSquareWarning;
+var MessageSquareWarning = LucideMessageSquareAlert;
+var MessageSquareWarningIcon = LucideMessageSquareAlert;
 var MessageSquareX = LucideMessageSquareX;
 var MessageSquareXIcon = LucideMessageSquareX;
 var MessagesSquare = LucideMessagesSquare;
@@ -70469,6 +72050,8 @@ var MirrorRectangularIcon = LucideMirrorRectangular;
 var MirrorRound = LucideMirrorRound;
 var MirrorRoundIcon = LucideMirrorRound;
 var Monitor = LucideMonitor;
+var MonitorActivity = LucideMonitorActivity;
+var MonitorActivityIcon = LucideMonitorActivity;
 var MonitorCheck = LucideMonitorCheck;
 var MonitorCheckIcon = LucideMonitorCheck;
 var MonitorCloud = LucideMonitorCloud;
@@ -70503,6 +72086,8 @@ var MoonIcon = LucideMoon;
 var MoonStar = LucideMoonStar;
 var MoonStarIcon = LucideMoonStar;
 var Mop = LucideMop;
+var Moped = LucideMoped;
+var MopedIcon = LucideMoped;
 var MopIcon = LucideMop;
 var MopSparkles = LucideMopSparkles;
 var MopSparklesIcon = LucideMopSparkles;
@@ -70514,6 +72099,8 @@ var Mosque = LucideMosque;
 var MosqueIcon = LucideMosque;
 var Motorbike = LucideMotorbike;
 var MotorbikeIcon = LucideMotorbike;
+var MoundShovel = LucideMoundShovel;
+var MoundShovelIcon = LucideMoundShovel;
 var Mountain = LucideMountain;
 var MountainIcon = LucideMountain;
 var MountainSnow = LucideMountainSnow;
@@ -70574,14 +72161,14 @@ var MoveVertical = LucideMoveVertical;
 var MoveVerticalIcon = LucideMoveVertical;
 var MSquare = LucideMSquare;
 var MSquareIcon = LucideMSquare;
-var Music = LucideMusic;
-var Music2 = LucideMusic2;
-var Music2Icon = LucideMusic2;
-var Music3 = LucideMusic3;
-var Music3Icon = LucideMusic3;
+var Music = EighthNotes;
+var Music2 = EighthNote;
+var Music2Icon = EighthNote;
+var Music3 = HalfNote;
+var Music3Icon = HalfNote;
 var Music4 = LucideMusic4;
 var Music4Icon = LucideMusic4;
-var MusicIcon = LucideMusic;
+var MusicIcon = EighthNotes;
 var Navigation = LucideNavigation;
 var Navigation2 = LucideNavigation2;
 var Navigation2Icon = LucideNavigation2;
@@ -70590,6 +72177,10 @@ var Navigation2OffIcon = LucideNavigation2Off;
 var NavigationIcon = LucideNavigation;
 var NavigationOff = LucideNavigationOff;
 var NavigationOffIcon = LucideNavigationOff;
+var NavigationVertical = LucideNavigation2;
+var NavigationVerticalIcon = LucideNavigation2;
+var NavigationVerticalOff = LucideNavigation2Off;
+var NavigationVerticalOffIcon = LucideNavigation2Off;
 var NepaliRupee = LucideNepaliRupee;
 var NepaliRupeeIcon = LucideNepaliRupee;
 var Network = LucideNetwork;
@@ -70598,6 +72189,8 @@ var Newspaper = LucideNewspaper;
 var NewspaperIcon = LucideNewspaper;
 var Nfc = LucideNfc;
 var NfcIcon = LucideNfc;
+var NigerianNaira = LucideNigerianNaira;
+var NigerianNairaIcon = LucideNigerianNaira;
 var NonBinary = LucideNonBinary;
 var NonBinaryIcon = LucideNonBinary;
 var Notebook = LucideNotebook;
@@ -70614,6 +72207,8 @@ var NotepadText = LucideNotepadText;
 var NotepadTextDashed = LucideNotepadTextDashed;
 var NotepadTextDashedIcon = LucideNotepadTextDashed;
 var NotepadTextIcon = LucideNotepadText;
+var Numbers = LucideNumbers;
+var NumbersIcon = LucideNumbers;
 var Nut = LucideNut;
 var NutIcon = LucideNut;
 var NutOff = LucideNutOff;
@@ -70621,6 +72216,8 @@ var NutOffIcon = LucideNutOff;
 var Octagon = LucideOctagon;
 var OctagonAlert = AlertOctagon;
 var OctagonAlertIcon = AlertOctagon;
+var OctagonExclamationPoint = AlertOctagon;
+var OctagonExclamationPointIcon = AlertOctagon;
 var OctagonIcon = LucideOctagon;
 var OctagonMinus = LucideOctagonMinus;
 var OctagonMinusIcon = LucideOctagonMinus;
@@ -70630,6 +72227,8 @@ var OctagonX = LucideOctagonX;
 var OctagonXIcon = LucideOctagonX;
 var Omega = LucideOmega;
 var OmegaIcon = LucideOmega;
+var Opacity = LucideOpacity;
+var OpacityIcon = LucideOpacity;
 var Option = LucideOption;
 var OptionIcon = LucideOption;
 var Orbit = LucideOrbit;
@@ -70641,6 +72240,8 @@ var OutdentIcon = IndentDecrease;
 var Package = LucidePackage;
 var Package2 = LucidePackage2;
 var Package2Icon = LucidePackage2;
+var PackageArrowBendUpLeft = LucidePackageArrowBendUpLeft;
+var PackageArrowBendUpLeftIcon = LucidePackageArrowBendUpLeft;
 var PackageCheck = LucidePackageCheck;
 var PackageCheckIcon = LucidePackageCheck;
 var PackageIcon = LucidePackage;
@@ -70648,8 +72249,12 @@ var PackageMinus = LucidePackageMinus;
 var PackageMinusIcon = LucidePackageMinus;
 var PackageOpen = LucidePackageOpen;
 var PackageOpenIcon = LucidePackageOpen;
+var PackagePen = LucidePackagePen;
+var PackagePenIcon = LucidePackagePen;
 var PackagePlus = LucidePackagePlus;
 var PackagePlusIcon = LucidePackagePlus;
+var PackageQuestionMark = LucidePackageQuestionMark;
+var PackageQuestionMarkIcon = LucidePackageQuestionMark;
 var PackageSearch = LucidePackageSearch;
 var PackageSearchIcon = LucidePackageSearch;
 var PackageX = LucidePackageX;
@@ -70662,6 +72267,8 @@ var PaintbrushVertical = LucidePaintbrush2;
 var PaintbrushVerticalIcon = LucidePaintbrush2;
 var PaintBucket = LucidePaintBucket;
 var PaintBucketIcon = LucidePaintBucket;
+var PaintGun = LucidePaintGun;
+var PaintGunIcon = LucidePaintGun;
 var PaintRoller = LucidePaintRoller;
 var PaintRollerIcon = LucidePaintRoller;
 var Palette = LucidePalette;
@@ -70734,10 +72341,10 @@ var Parentheses = LucideParentheses;
 var ParenthesesIcon = LucideParentheses;
 var Park = LucidePark;
 var ParkIcon = LucidePark;
-var ParkingCircle = CircleParking;
-var ParkingCircleIcon = CircleParking;
-var ParkingCircleOff = CircleParkingOff;
-var ParkingCircleOffIcon = CircleParkingOff;
+var ParkingCircle = CircleLetterP;
+var ParkingCircleIcon = CircleLetterP;
+var ParkingCircleOff = CircleLetterPOff;
+var ParkingCircleOffIcon = CircleLetterPOff;
 var ParkingMeter = LucideParkingMeter;
 var ParkingMeterIcon = LucideParkingMeter;
 var ParkingSquare = LucideParkingSquare;
@@ -70788,8 +72395,38 @@ var PercentDiamondIcon = DiamondPercent;
 var PercentIcon = LucidePercent;
 var PercentSquare = LucidePercentSquare;
 var PercentSquareIcon = LucidePercentSquare;
-var PersonStanding = LucidePersonStanding;
-var PersonStandingIcon = LucidePersonStanding;
+var PerfumeBottle = LucidePerfumeBottle;
+var PerfumeBottleIcon = LucidePerfumeBottle;
+var Person = LucidePerson;
+var PersonArmsSpread = LucidePersonArmsSpread;
+var PersonArmsSpreadIcon = LucidePersonArmsSpread;
+var PersonCycling = Bike;
+var PersonCyclingIcon = Bike;
+var PersonEllipse = LucidePersonEllipse;
+var PersonEllipseIcon = LucidePersonEllipse;
+var PersonHeight = LucidePersonHeight;
+var PersonHeightIcon = LucidePersonHeight;
+var PersonIcon = LucidePerson;
+var PersonRunning = LucidePersonRunning;
+var PersonRunningIcon = LucidePersonRunning;
+var PersonsHoldingHands = LucidePersonsHoldingHands;
+var PersonsHoldingHandsIcon = LucidePersonsHoldingHands;
+var PersonSitting = LucidePersonSitting;
+var PersonSittingIcon = LucidePersonSitting;
+var PersonStanding = LucidePersonArmsSpread;
+var PersonStandingIcon = LucidePersonArmsSpread;
+var PersonSwimming = LucidePersonSwimming;
+var PersonSwimmingIcon = LucidePersonSwimming;
+var PersonWalking = LucidePersonWalking;
+var PersonWalkingCane = LucidePersonWalkingCane;
+var PersonWalkingCaneIcon = LucidePersonWalkingCane;
+var PersonWalkingIcon = LucidePersonWalking;
+var PersonWalkingStick = LucidePersonWalkingStick;
+var PersonWalkingStickIcon = LucidePersonWalkingStick;
+var PersonWheelchair = LucidePersonWheelchair;
+var PersonWheelchairIcon = LucidePersonWheelchair;
+var PersonWheelchairMobility = Accessibility;
+var PersonWheelchairMobilityIcon = Accessibility;
 var Phi = LucidePhi;
 var PhiIcon = LucidePhi;
 var PhilippinePeso = LucidePhilippinePeso;
@@ -70850,6 +72487,8 @@ var Plane = LucidePlane;
 var PlaneIcon = LucidePlane;
 var PlaneLanding = LucidePlaneLanding;
 var PlaneLandingIcon = LucidePlaneLanding;
+var PlaneOff = LucidePlaneOff;
+var PlaneOffIcon = LucidePlaneOff;
 var PlaneTakeoff = LucidePlaneTakeoff;
 var PlaneTakeoffIcon = LucidePlaneTakeoff;
 var PlantPot = LucidePlantPot;
@@ -70910,7 +72549,9 @@ var Presentation = LucidePresentation;
 var PresentationIcon = LucidePresentation;
 var Printer = LucidePrinter;
 var Printer3d = LucidePrinter3d;
+var Printer3D = LucidePrinter3d;
 var Printer3dIcon = LucidePrinter3d;
+var Printer3DIcon = LucidePrinter3d;
 var PrinterCheck = LucidePrinterCheck;
 var PrinterCheckIcon = LucidePrinterCheck;
 var PrinterIcon = LucidePrinter;
@@ -70926,6 +72567,8 @@ var Pyramid = LucidePyramid;
 var PyramidIcon = LucidePyramid;
 var QrCode = LucideQrCode;
 var QrCodeIcon = LucideQrCode;
+var QuestionMark = LucideQuestionMark;
+var QuestionMarkIcon = LucideQuestionMark;
 var Quote = LucideQuote;
 var QuoteIcon = LucideQuote;
 var Rabbit = LucideRabbit;
@@ -70980,7 +72623,15 @@ var RectangleGoggles = LucideRectangleGoggles;
 var RectangleGogglesIcon = LucideRectangleGoggles;
 var RectangleHorizontal = LucideRectangleHorizontal;
 var RectangleHorizontalIcon = LucideRectangleHorizontal;
+var RectangleHorizontalPlay = LucideRectangleHorizontalPlay;
+var RectangleHorizontalPlayIcon = LucideRectangleHorizontalPlay;
+var RectangleHorizontalPlus = LucideRectangleHorizontalPlus;
+var RectangleHorizontalPlusIcon = LucideRectangleHorizontalPlus;
+var RectangleLandscapePlay = LucideRectangleHorizontalPlay;
+var RectangleLandscapePlayIcon = LucideRectangleHorizontalPlay;
 var RectangleVertical = LucideRectangleVertical;
+var RectangleVerticalArrowDown = LucideRectangleVerticalArrowDown;
+var RectangleVerticalArrowDownIcon = LucideRectangleVerticalArrowDown;
 var RectangleVerticalIcon = LucideRectangleVertical;
 var Recycle = LucideRecycle;
 var RecycleIcon = LucideRecycle;
@@ -71059,6 +72710,8 @@ var RotateCwIcon = LucideRotateCw;
 var RotateCwSquare = LucideRotateCwSquare;
 var RotateCwSquareIcon = LucideRotateCwSquare;
 var Route = LucideRoute;
+var RouteArrowRight = LucideRouteArrowRight;
+var RouteArrowRightIcon = LucideRouteArrowRight;
 var RouteIcon = LucideRoute;
 var RouteOff = LucideRouteOff;
 var RouteOffIcon = LucideRouteOff;
@@ -71067,6 +72720,10 @@ var RouterIcon = LucideRouter;
 var Rows = LucideRows;
 var Rows2 = LucideRows;
 var Rows2Icon = LucideRows;
+var Rows2PlusBottom = LucideRows2PlusBottom;
+var Rows2PlusBottomIcon = LucideRows2PlusBottom;
+var Rows2PlusTop = LucideRows2PlusTop;
+var Rows2PlusTopIcon = LucideRows2PlusTop;
 var Rows3 = LucidePanelsTopBottom;
 var Rows3Icon = LucidePanelsTopBottom;
 var Rows4 = LucideRows4;
@@ -71159,6 +72816,8 @@ var ScreenShareIcon = LucideScreenShare;
 var ScreenShareOff = LucideScreenShareOff;
 var ScreenShareOffIcon = LucideScreenShareOff;
 var Screw = LucideScrew;
+var Screwdriver = LucideScrewdriver;
+var ScrewdriverIcon = LucideScrewdriver;
 var ScrewIcon = LucideScrew;
 var Scroll = LucideScroll;
 var ScrollIcon = LucideScroll;
@@ -71171,9 +72830,13 @@ var SearchCheck = LucideSearchCheck;
 var SearchCheckIcon = LucideSearchCheck;
 var SearchCode = LucideSearchCode;
 var SearchCodeIcon = LucideSearchCode;
+var SearchExclamationPoint = LucideSearchAlert;
+var SearchExclamationPointIcon = LucideSearchAlert;
 var SearchIcon = LucideSearch;
 var SearchSlash = LucideSearchSlash;
 var SearchSlashIcon = LucideSearchSlash;
+var SearchSparkles = LucideSearchSparkles;
+var SearchSparklesIcon = LucideSearchSparkles;
 var SearchX = LucideSearchX;
 var SearchXIcon = LucideSearchX;
 var Section = LucideSection;
@@ -71196,6 +72859,8 @@ var ServerCogIcon = LucideServerCog;
 var ServerCrash = LucideServerCrash;
 var ServerCrashIcon = LucideServerCrash;
 var ServerIcon = LucideServer;
+var ServerNas = LucideServerNas;
+var ServerNasIcon = LucideServerNas;
 var ServerOff = LucideServerOff;
 var ServerOffIcon = LucideServerOff;
 var ServerPlus = LucideServerPlus;
@@ -71231,6 +72896,8 @@ var ShieldCogCornerIcon = LucideShieldCogCorner;
 var ShieldCogIcon = LucideShieldCog;
 var ShieldEllipsis = LucideShieldEllipsis;
 var ShieldEllipsisIcon = LucideShieldEllipsis;
+var ShieldExclamationPoint = LucideShieldAlert;
+var ShieldExclamationPointIcon = LucideShieldAlert;
 var ShieldHalf = LucideShieldHalf;
 var ShieldHalfIcon = LucideShieldHalf;
 var ShieldHouse = LucideShieldHouse;
@@ -71288,6 +72955,8 @@ var Shrub = LucideShrub;
 var ShrubIcon = LucideShrub;
 var Shuffle = LucideShuffle;
 var ShuffleIcon = LucideShuffle;
+var Shuttlecock = LucideShuttlecock;
+var ShuttlecockIcon = LucideShuttlecock;
 var Sidebar = LucidePanelLeft;
 var SidebarClose = LucidePanelLeftClose;
 var SidebarCloseIcon = LucidePanelLeftClose;
@@ -71316,6 +72985,10 @@ var SignpostBigIcon = LucideSignpostBig;
 var SignpostIcon = LucideSignpost;
 var Siren = LucideSiren;
 var SirenIcon = LucideSiren;
+var SirenOff = LucideSirenOff;
+var SirenOffIcon = LucideSirenOff;
+var SixteenthNotes = LucideMusic4;
+var SixteenthNotesIcon = LucideMusic4;
 var SkipBack = LucideSkipBack;
 var SkipBackIcon = LucideSkipBack;
 var SkipForward = LucideSkipForward;
@@ -71340,6 +73013,8 @@ var SmartphoneChargingIcon = LucideSmartphoneCharging;
 var SmartphoneIcon = LucideSmartphone;
 var SmartphoneNfc = LucideSmartphoneNfc;
 var SmartphoneNfcIcon = LucideSmartphoneNfc;
+var SmartphoneUserRound = LucideSmartphoneUserRound;
+var SmartphoneUserRoundIcon = LucideSmartphoneUserRound;
 var Smile = FaceSlightlySmiling;
 var SmileIcon = FaceSlightlySmiling;
 var SmilePlus = FaceSlightlySmilingPlus;
@@ -71400,12 +73075,28 @@ var Square = LucideSquare;
 var SquareActivity = ActivitySquare;
 var SquareActivityIcon = ActivitySquare;
 var SquareArrowDown = ArrowDownSquare;
+var SquareArrowDownEnter = LucideSquareArrowDownEnter;
+var SquareArrowDownEnterIcon = LucideSquareArrowDownEnter;
+var SquareArrowDownExit = LucideSquareArrowDownExit;
+var SquareArrowDownExitIcon = LucideSquareArrowDownExit;
 var SquareArrowDownIcon = ArrowDownSquare;
 var SquareArrowDownLeft = ArrowDownLeftSquare;
+var SquareArrowDownLeftEnter = LucideSquareArrowDownLeftEnter;
+var SquareArrowDownLeftEnterIcon = LucideSquareArrowDownLeftEnter;
+var SquareArrowDownLeftExit = ArrowDownLeftFromSquare;
+var SquareArrowDownLeftExitIcon = ArrowDownLeftFromSquare;
 var SquareArrowDownLeftIcon = ArrowDownLeftSquare;
 var SquareArrowDownRight = ArrowDownRightSquare;
+var SquareArrowDownRightEnter = LucideSquareArrowDownRightEnter;
+var SquareArrowDownRightEnterIcon = LucideSquareArrowDownRightEnter;
+var SquareArrowDownRightExit = ArrowDownRightFromSquare;
+var SquareArrowDownRightExitIcon = ArrowDownRightFromSquare;
 var SquareArrowDownRightIcon = ArrowDownRightSquare;
 var SquareArrowLeft = ArrowLeftSquare;
+var SquareArrowLeftEnter = LucideSquareArrowLeftEnter;
+var SquareArrowLeftEnterIcon = LucideSquareArrowLeftEnter;
+var SquareArrowLeftExit = LucideSquareArrowLeftExit;
+var SquareArrowLeftExitIcon = LucideSquareArrowLeftExit;
 var SquareArrowLeftIcon = ArrowLeftSquare;
 var SquareArrowOutDownLeft = ArrowDownLeftFromSquare;
 var SquareArrowOutDownLeftIcon = ArrowDownLeftFromSquare;
@@ -71422,13 +73113,33 @@ var SquareArrowRightExit = LucideSquareArrowRightExit;
 var SquareArrowRightExitIcon = LucideSquareArrowRightExit;
 var SquareArrowRightIcon = ArrowRightSquare;
 var SquareArrowUp = ArrowUpSquare;
+var SquareArrowUpEnter = LucideSquareArrowUpEnter;
+var SquareArrowUpEnterIcon = LucideSquareArrowUpEnter;
+var SquareArrowUpExit = LucideSquareArrowUpExit;
+var SquareArrowUpExitIcon = LucideSquareArrowUpExit;
 var SquareArrowUpIcon = ArrowUpSquare;
 var SquareArrowUpLeft = ArrowUpLeftSquare;
+var SquareArrowUpLeftEnter = LucideSquareArrowUpLeftEnter;
+var SquareArrowUpLeftEnterIcon = LucideSquareArrowUpLeftEnter;
+var SquareArrowUpLeftExit = ArrowUpLeftFromSquare;
+var SquareArrowUpLeftExitIcon = ArrowUpLeftFromSquare;
 var SquareArrowUpLeftIcon = ArrowUpLeftSquare;
 var SquareArrowUpRight = ArrowUpRightSquare;
+var SquareArrowUpRightEnter = LucideSquareArrowUpRightEnter;
+var SquareArrowUpRightEnterIcon = LucideSquareArrowUpRightEnter;
+var SquareArrowUpRightExit = ArrowUpRightFromSquare;
+var SquareArrowUpRightExitIcon = ArrowUpRightFromSquare;
 var SquareArrowUpRightIcon = ArrowUpRightSquare;
 var SquareAsterisk = AsteriskSquare;
 var SquareAsteriskIcon = AsteriskSquare;
+var SquareAxisDashedHorizontal = FlipVertical;
+var SquareAxisDashedHorizontalIcon = FlipVertical;
+var SquareAxisDashedVertical = FlipHorizontal;
+var SquareAxisDashedVerticalIcon = FlipHorizontal;
+var SquareAxisHorizontal = LucideSplitSquareVertical;
+var SquareAxisHorizontalIcon = LucideSplitSquareVertical;
+var SquareAxisVertical = LucideSplitSquareHorizontal;
+var SquareAxisVerticalIcon = LucideSplitSquareHorizontal;
 var SquareBookmark = Album;
 var SquareBookmarkIcon = Album;
 var SquareBottomDashedScissors = LucideScissorsSquareDashedBottom;
@@ -71449,6 +73160,14 @@ var SquareChevronLeft = ChevronLeftSquare;
 var SquareChevronLeftIcon = ChevronLeftSquare;
 var SquareChevronRight = ChevronRightSquare;
 var SquareChevronRightIcon = ChevronRightSquare;
+var SquareChevronsDown = LucideSquareChevronsDown;
+var SquareChevronsDownIcon = LucideSquareChevronsDown;
+var SquareChevronsLeft = LucideSquareChevronsLeft;
+var SquareChevronsLeftIcon = LucideSquareChevronsLeft;
+var SquareChevronsRight = LucideSquareChevronsRight;
+var SquareChevronsRightIcon = LucideSquareChevronsRight;
+var SquareChevronsUp = LucideSquareChevronsUp;
+var SquareChevronsUpIcon = LucideSquareChevronsUp;
 var SquareChevronUp = ChevronUpSquare;
 var SquareChevronUpIcon = ChevronUpSquare;
 var SquareCode = CodeSquare;
@@ -71465,6 +73184,8 @@ var SquareDashedMousePointer = LucideMousePointerSquareDashed;
 var SquareDashedMousePointerIcon = LucideMousePointerSquareDashed;
 var SquareDashedPlus = LucideSquareDashedPlus;
 var SquareDashedPlusIcon = LucideSquareDashedPlus;
+var SquareDashedSearch = LucideSquareDashedSearch;
+var SquareDashedSearchIcon = LucideSquareDashedSearch;
 var SquareDashedText = LucideSquareDashedText;
 var SquareDashedTextIcon = LucideSquareDashedText;
 var SquareDashedTopSolid = LucideSquareDashedTopSolid;
@@ -71490,8 +73211,66 @@ var SquareGanttChartIcon = GanttChartSquare;
 var SquareIcon = LucideSquare;
 var SquareKanban = KanbanSquare;
 var SquareKanbanIcon = KanbanSquare;
+var SquareKanbanPlus = LucideSquareKanbanPlus;
+var SquareKanbanPlusIcon = LucideSquareKanbanPlus;
+var SquareLetterA = LucideSquareLetterA;
+var SquareLetterAIcon = LucideSquareLetterA;
+var SquareLetterB = LucideSquareLetterB;
+var SquareLetterBIcon = LucideSquareLetterB;
+var SquareLetterC = LucideSquareLetterC;
+var SquareLetterCIcon = LucideSquareLetterC;
+var SquareLetterD = LucideSquareLetterD;
+var SquareLetterDIcon = LucideSquareLetterD;
+var SquareLetterE = LucideSquareLetterE;
+var SquareLetterEIcon = LucideSquareLetterE;
+var SquareLetterF = LucideSquareLetterF;
+var SquareLetterFIcon = LucideSquareLetterF;
+var SquareLetterG = LucideSquareLetterG;
+var SquareLetterGIcon = LucideSquareLetterG;
+var SquareLetterH = LucideSquareLetterH;
+var SquareLetterHIcon = LucideSquareLetterH;
+var SquareLetterI = LucideSquareLetterI;
+var SquareLetterIIcon = LucideSquareLetterI;
+var SquareLetterJ = LucideSquareLetterJ;
+var SquareLetterJIcon = LucideSquareLetterJ;
+var SquareLetterK = LucideSquareLetterK;
+var SquareLetterKIcon = LucideSquareLetterK;
+var SquareLetterL = LucideSquareLetterL;
+var SquareLetterLIcon = LucideSquareLetterL;
+var SquareLetterM = LucideMSquare;
+var SquareLetterMIcon = LucideMSquare;
+var SquareLetterN = LucideSquareLetterN;
+var SquareLetterNIcon = LucideSquareLetterN;
+var SquareLetterO = LucideSquareLetterO;
+var SquareLetterOIcon = LucideSquareLetterO;
+var SquareLetterP = LucideParkingSquare;
+var SquareLetterPIcon = LucideParkingSquare;
+var SquareLetterPOff = LucideParkingSquareOff;
+var SquareLetterPOffIcon = LucideParkingSquareOff;
+var SquareLetterQ = LucideSquareLetterQ;
+var SquareLetterQIcon = LucideSquareLetterQ;
+var SquareLetterR = LucideSquareLetterR;
+var SquareLetterRIcon = LucideSquareLetterR;
+var SquareLetterS = LucideSquareLetterS;
+var SquareLetterSIcon = LucideSquareLetterS;
+var SquareLetterT = LucideSquareLetterT;
+var SquareLetterTIcon = LucideSquareLetterT;
+var SquareLetterU = LucideSquareLetterU;
+var SquareLetterUIcon = LucideSquareLetterU;
+var SquareLetterV = LucideSquareLetterV;
+var SquareLetterVIcon = LucideSquareLetterV;
+var SquareLetterW = LucideSquareLetterW;
+var SquareLetterWIcon = LucideSquareLetterW;
+var SquareLetterX = LucideSquareLetterX;
+var SquareLetterXIcon = LucideSquareLetterX;
+var SquareLetterY = LucideSquareLetterY;
+var SquareLetterYIcon = LucideSquareLetterY;
+var SquareLetterZ = LucideSquareLetterZ;
+var SquareLetterZIcon = LucideSquareLetterZ;
 var SquareLibrary = LibrarySquare;
 var SquareLibraryIcon = LibrarySquare;
+var SquareList = LucideSquareList;
+var SquareListIcon = LucideSquareList;
 var SquareM = LucideMSquare;
 var SquareMenu = LucideMenuSquare;
 var SquareMenuIcon = LucideMenuSquare;
@@ -71502,6 +73281,20 @@ var SquareMousePointer = Inspect;
 var SquareMousePointerIcon = Inspect;
 var SquareOff = LucideSquareOff;
 var SquareOffIcon = LucideSquareOff;
+var SquarePadding = LucideSquarePadding;
+var SquarePaddingBottom = LucideSquarePaddingBottom;
+var SquarePaddingBottomIcon = LucideSquarePaddingBottom;
+var SquarePaddingHorizontal = LucideSquarePaddingHorizontal;
+var SquarePaddingHorizontalIcon = LucideSquarePaddingHorizontal;
+var SquarePaddingIcon = LucideSquarePadding;
+var SquarePaddingLeft = LucideSquarePaddingLeft;
+var SquarePaddingLeftIcon = LucideSquarePaddingLeft;
+var SquarePaddingRight = LucideSquarePaddingRight;
+var SquarePaddingRightIcon = LucideSquarePaddingRight;
+var SquarePaddingTop = LucideSquarePaddingTop;
+var SquarePaddingTopIcon = LucideSquarePaddingTop;
+var SquarePaddingVertical = LucideSquarePaddingVertical;
+var SquarePaddingVerticalIcon = LucideSquarePaddingVertical;
 var SquareParking = LucideParkingSquare;
 var SquareParkingIcon = LucideParkingSquare;
 var SquareParkingOff = LucideParkingSquareOff;
@@ -71519,6 +73312,8 @@ var SquarePilcrowIcon = LucidePilcrowSquare;
 var SquarePlay = LucidePlaySquare;
 var SquarePlayIcon = LucidePlaySquare;
 var SquarePlus = LucidePlusSquare;
+var SquarePlusCorner = LucideSquarePlusCorner;
+var SquarePlusCornerIcon = LucideSquarePlusCorner;
 var SquarePlusIcon = LucidePlusSquare;
 var SquarePower = LucidePowerSquare;
 var SquarePowerIcon = LucidePowerSquare;
@@ -71557,6 +73352,24 @@ var SquaresUniteIcon = LucideSquaresUnite;
 var SquareTerminal = LucideSquareTerminal;
 var SquareTerminalIcon = LucideSquareTerminal;
 var SquareText = LucideSquareText;
+var SquareTextAlignBottomCenter = LucideSquareTextAlignBottomCenter;
+var SquareTextAlignBottomCenterIcon = LucideSquareTextAlignBottomCenter;
+var SquareTextAlignBottomLeft = LucideSquareTextAlignBottomLeft;
+var SquareTextAlignBottomLeftIcon = LucideSquareTextAlignBottomLeft;
+var SquareTextAlignBottomRight = LucideSquareTextAlignBottomRight;
+var SquareTextAlignBottomRightIcon = LucideSquareTextAlignBottomRight;
+var SquareTextAlignMiddleCenter = LucideSquareTextAlignMiddleCenter;
+var SquareTextAlignMiddleCenterIcon = LucideSquareTextAlignMiddleCenter;
+var SquareTextAlignMiddleLeft = LucideSquareTextAlignMiddleLeft;
+var SquareTextAlignMiddleLeftIcon = LucideSquareTextAlignMiddleLeft;
+var SquareTextAlignMiddleRight = LucideSquareTextAlignMiddleRight;
+var SquareTextAlignMiddleRightIcon = LucideSquareTextAlignMiddleRight;
+var SquareTextAlignTopCenter = LucideSquareTextAlignTopCenter;
+var SquareTextAlignTopCenterIcon = LucideSquareTextAlignTopCenter;
+var SquareTextAlignTopLeft = LucideSquareTextAlignTopLeft;
+var SquareTextAlignTopLeftIcon = LucideSquareTextAlignTopLeft;
+var SquareTextAlignTopRight = LucideSquareTextAlignTopRight;
+var SquareTextAlignTopRightIcon = LucideSquareTextAlignTopRight;
 var SquareTextIcon = LucideSquareText;
 var SquareUser = LucideSquareUser;
 var SquareUserIcon = LucideSquareUser;
@@ -71570,6 +73383,10 @@ var SquircleDashedIcon = LucideSquircleDashed;
 var SquircleIcon = LucideSquircle;
 var Squirrel = LucideSquirrel;
 var SquirrelIcon = LucideSquirrel;
+var StairsArrowDownLeft = LucideStairsArrowDownLeft;
+var StairsArrowDownLeftIcon = LucideStairsArrowDownLeft;
+var StairsArrowUpRight = LucideStairsArrowUpRight;
+var StairsArrowUpRightIcon = LucideStairsArrowUpRight;
 var Stamp = LucideStamp;
 var StampIcon = LucideStamp;
 var Star = LucideStar;
@@ -71588,6 +73405,8 @@ var Stars = LucideSparkles;
 var StarsIcon = LucideSparkles;
 var StarX = LucideStarX;
 var StarXIcon = LucideStarX;
+var SteeringWheel = LucideSteeringWheel;
+var SteeringWheelIcon = LucideSteeringWheel;
 var StepBack = LucideStepBack;
 var StepBackIcon = LucideStepBack;
 var StepForward = LucideStepForward;
@@ -71622,6 +73441,20 @@ var StretchVertical = LucideStretchVertical;
 var StretchVerticalIcon = LucideStretchVertical;
 var Strikethrough = LucideStrikethrough;
 var StrikethroughIcon = LucideStrikethrough;
+var StrokeLineCapButt = LucideStrokeLineCapButt;
+var StrokeLineCapButtIcon = LucideStrokeLineCapButt;
+var StrokeLineCapRound = LucideStrokeLineCapRound;
+var StrokeLineCapRoundIcon = LucideStrokeLineCapRound;
+var StrokeLineCapSquare = LucideStrokeLineCapSquare;
+var StrokeLineCapSquareIcon = LucideStrokeLineCapSquare;
+var StrokeLineJoinBevel = LucideStrokeLineJoinBevel;
+var StrokeLineJoinBevelIcon = LucideStrokeLineJoinBevel;
+var StrokeLineJoinMiter = LucideStrokeLineJoinMiter;
+var StrokeLineJoinMiterIcon = LucideStrokeLineJoinMiter;
+var StrokeLineJoinRound = LucideStrokeLineJoinRound;
+var StrokeLineJoinRoundIcon = LucideStrokeLineJoinRound;
+var StrokeWidth = LucideStrokeWidth;
+var StrokeWidthIcon = LucideStrokeWidth;
 var Subscript = LucideSubscript;
 var SubscriptIcon = LucideSubscript;
 var Subtitles = Captions;
@@ -71675,6 +73508,8 @@ var TablePropertiesIcon = LucideTableProperties;
 var TableRowsSplit = LucideTableRowsSplit;
 var TableRowsSplitIcon = LucideTableRowsSplit;
 var Tablet = LucideTablet;
+var TableTennis = LucideTableTennis;
+var TableTennisIcon = LucideTableTennis;
 var TabletIcon = LucideTablet;
 var Tablets = LucideTablets;
 var TabletsIcon = LucideTablets;
@@ -71704,6 +73539,8 @@ var Target = LucideTarget;
 var TargetIcon = LucideTarget;
 var Telescope = LucideTelescope;
 var TelescopeIcon = LucideTelescope;
+var TennisBall = LucideTennisBall;
+var TennisBallIcon = LucideTennisBall;
 var Tent = LucideTent;
 var TentIcon = LucideTent;
 var TentTree = LucideTentTree;
@@ -71742,6 +73579,8 @@ var TextCursorInputIcon = LucideTextCursorInput;
 var TextIcon = AlignLeft;
 var TextInitial = LetterText;
 var TextInitialIcon = LetterText;
+var TextPen = LucideTextPen;
+var TextPenIcon = LucideTextPen;
 var TextQuote = LucideTextQuote;
 var TextQuoteIcon = LucideTextQuote;
 var TextSearch = LucideTextSearch;
@@ -71798,6 +73637,8 @@ var ToggleRight = LucideToggleRight;
 var ToggleRightIcon = LucideToggleRight;
 var Toilet = LucideToilet;
 var ToiletIcon = LucideToilet;
+var Tombstone = LucideTombstone;
+var TombstoneIcon = LucideTombstone;
 var Toolbox = LucideToolbox;
 var ToolboxIcon = LucideToolbox;
 var ToolCase = LucideToolCase;
@@ -71831,6 +73672,8 @@ var TrainFront = LucideTrainFront;
 var TrainFrontIcon = LucideTrainFront;
 var TrainFrontTunnel = LucideTrainFrontTunnel;
 var TrainFrontTunnelIcon = LucideTrainFrontTunnel;
+var TrainHighSpeed = LucideTrainHighSpeed;
+var TrainHighSpeedIcon = LucideTrainHighSpeed;
 var TrainIcon = LucideTrain;
 var TrainTrack = LucideTrainTrack;
 var TrainTrackIcon = LucideTrainTrack;
@@ -71842,6 +73685,8 @@ var Trash = LucideTrash;
 var Trash2 = LucideTrash;
 var Trash2Icon = LucideTrash;
 var TrashIcon = LucideTrash;
+var TrashLeaf = LucideTrashLeaf;
+var TrashLeafIcon = LucideTrashLeaf;
 var TrashOff = LucideTrashOff;
 var TrashOffIcon = LucideTrashOff;
 var TreeDeciduous = LucideTreeDeciduous;
@@ -71863,13 +73708,15 @@ var TriangleAlert = AlertTriangle;
 var TriangleAlertIcon = AlertTriangle;
 var TriangleDashed = LucideTriangleDashed;
 var TriangleDashedIcon = LucideTriangleDashed;
+var TriangleExclamationPoint = AlertTriangle;
+var TriangleExclamationPointIcon = AlertTriangle;
 var TriangleIcon = LucideTriangle;
 var TriangleRight = LucideTriangleRight;
 var TriangleRightIcon = LucideTriangleRight;
-var TrianglesCenterlineDashedHorizontal = FlipHorizontal2;
-var TrianglesCenterlineDashedHorizontalIcon = FlipHorizontal2;
-var TrianglesCenterlineDashedVertical = FlipVertical2;
-var TrianglesCenterlineDashedVerticalIcon = FlipVertical2;
+var TrianglesCenterlineDashedHorizontal = CaretsToAxisDashedHorizontal;
+var TrianglesCenterlineDashedHorizontalIcon = CaretsToAxisDashedHorizontal;
+var TrianglesCenterlineDashedVertical = CaretsToAxisDashedVertical;
+var TrianglesCenterlineDashedVerticalIcon = CaretsToAxisDashedVertical;
 var Trophy = LucideTrophy;
 var TrophyIcon = LucideTrophy;
 var Truck = LucideTruck;
@@ -71908,18 +73755,18 @@ var Undo2Icon = LucideUndo2;
 var UndoDot = LucideUndoDot;
 var UndoDotIcon = LucideUndoDot;
 var UndoIcon = LucideUndo;
-var UnfoldHorizontal = LucideUnfoldHorizontal;
-var UnfoldHorizontalIcon = LucideUnfoldHorizontal;
-var UnfoldVertical = LucideUnfoldVertical;
-var UnfoldVerticalIcon = LucideUnfoldVertical;
+var UnfoldHorizontal = ArrowsFromAxisDashedVertical;
+var UnfoldHorizontalIcon = ArrowsFromAxisDashedVertical;
+var UnfoldVertical = ArrowsFromAxisDashedHorizontal;
+var UnfoldVerticalIcon = ArrowsFromAxisDashedHorizontal;
 var Ungroup = LucideUngroup;
 var UngroupIcon = LucideUngroup;
 var University = LucideSchool2;
 var UniversityIcon = LucideSchool2;
-var Unlink = LucideUnlink;
-var Unlink2 = LucideUnlink2;
-var Unlink2Icon = LucideUnlink2;
-var UnlinkIcon = LucideUnlink;
+var Unlink = LinkBroken;
+var Unlink2 = LinkHorizontalBroken;
+var Unlink2Icon = LinkHorizontalBroken;
+var UnlinkIcon = LinkBroken;
 var Unlock = LockOpen;
 var UnlockIcon = LockOpen;
 var UnlockKeyhole = LockKeyholeOpen;
@@ -71949,6 +73796,8 @@ var UserCog = LucideUserCog;
 var UserCog2 = LucideUserCog2;
 var UserCog2Icon = LucideUserCog2;
 var UserCogIcon = LucideUserCog;
+var UserExclamationPoint = LucideUserExclamationPoint;
+var UserExclamationPointIcon = LucideUserExclamationPoint;
 var UserGroup = LucideUserGroup;
 var UserGroupIcon = LucideUserGroup;
 var UserIcon = LucideUser;
@@ -71971,8 +73820,12 @@ var UserRoundArrowLeft = LucideUserRoundArrowLeft;
 var UserRoundArrowLeftIcon = LucideUserRoundArrowLeft;
 var UserRoundCheck = LucideUserCheck2;
 var UserRoundCheckIcon = LucideUserCheck2;
+var UserRoundClock = LucideUserRoundClock;
+var UserRoundClockIcon = LucideUserRoundClock;
 var UserRoundCog = LucideUserCog2;
 var UserRoundCogIcon = LucideUserCog2;
+var UserRoundExclamationPoint = LucideUserRoundExclamationPoint;
+var UserRoundExclamationPointIcon = LucideUserRoundExclamationPoint;
 var UserRoundGroup = LucideUserRoundGroup;
 var UserRoundGroupIcon = LucideUserRoundGroup;
 var UserRoundIcon = LucideUser2;
@@ -71986,13 +73839,19 @@ var UserRoundPlus = LucideUserPlus2;
 var UserRoundPlusIcon = LucideUserPlus2;
 var UserRoundSearch = LucideUserRoundSearch;
 var UserRoundSearchIcon = LucideUserRoundSearch;
+var UserRoundShield = LucideUserRoundShield;
+var UserRoundShieldIcon = LucideUserRoundShield;
 var UserRoundStar = LucideUserRoundStar;
 var UserRoundStarIcon = LucideUserRoundStar;
+var UserRoundStethoscope = LucideUserRoundStethoscope;
+var UserRoundStethoscopeIcon = LucideUserRoundStethoscope;
 var UserRoundX = LucideUserRoundX;
 var UserRoundXIcon = LucideUserRoundX;
 var Users = LucideUsers;
 var Users2 = LucideUsers2;
 var Users2Icon = LucideUsers2;
+var UsersCollaboration = LucideUsersCollaboration;
+var UsersCollaborationIcon = LucideUsersCollaboration;
 var UserSearch = LucideUserSearch;
 var UserSearchIcon = LucideUserSearch;
 var UserShield = LucideUserShield;
@@ -72003,6 +73862,8 @@ var UserSquare2 = LucideSquareUserRound;
 var UserSquare2Icon = LucideSquareUserRound;
 var UserSquareIcon = LucideSquareUser;
 var UsersRound = LucideUsers2;
+var UsersRoundCollaboration = LucideUsersRoundCollaboration;
+var UsersRoundCollaborationIcon = LucideUsersRoundCollaboration;
 var UsersRoundIcon = LucideUsers2;
 var UserStar = LucideUserStar;
 var UserStarIcon = LucideUserStar;
@@ -72086,6 +73947,8 @@ var WandSparkles = LucideWand2;
 var WandSparklesIcon = LucideWand2;
 var Warehouse = LucideWarehouse;
 var WarehouseIcon = LucideWarehouse;
+var WarehouseWaves = LucideWarehouseWaves;
+var WarehouseWavesIcon = LucideWarehouseWaves;
 var WashingMachine = LucideWashingMachine;
 var WashingMachineIcon = LucideWashingMachine;
 var Watch = LucideWatch;
@@ -72499,8 +74362,40 @@ var lucideNames = {
   "app-window-mac": "app-window-mac",
   "AppWindowMacIcon": "app-window-mac",
   "app-window-mac-icon": "app-window-mac",
+  "AppWindowMacMinus": "app-window-mac-minus",
+  "app-window-mac-minus": "app-window-mac-minus",
+  "AppWindowMacMinusIcon": "app-window-mac-minus",
+  "app-window-mac-minus-icon": "app-window-mac-minus",
+  "AppWindowMacPlus": "app-window-mac-plus",
+  "app-window-mac-plus": "app-window-mac-plus",
+  "AppWindowMacPlusIcon": "app-window-mac-plus",
+  "app-window-mac-plus-icon": "app-window-mac-plus",
+  "AppWindowMacX": "app-window-mac-x",
+  "app-window-mac-x": "app-window-mac-x",
+  "AppWindowMacXIcon": "app-window-mac-x",
+  "app-window-mac-x-icon": "app-window-mac-x",
+  "AppWindowMinus": "app-window-minus",
+  "app-window-minus": "app-window-minus",
+  "AppWindowMinusIcon": "app-window-minus",
+  "app-window-minus-icon": "app-window-minus",
+  "AppWindowPlus": "app-window-plus",
+  "app-window-plus": "app-window-plus",
+  "AppWindowPlusIcon": "app-window-plus",
+  "app-window-plus-icon": "app-window-plus",
+  "AppWindowX": "app-window-x",
+  "app-window-x": "app-window-x",
+  "AppWindowXIcon": "app-window-x",
+  "app-window-x-icon": "app-window-x",
   "Archive": "archive",
   "archive": "archive",
+  "ArchiveArrowDown": "archive-arrow-down",
+  "archive-arrow-down": "archive-arrow-down",
+  "ArchiveArrowDownIcon": "archive-arrow-down",
+  "archive-arrow-down-icon": "archive-arrow-down",
+  "ArchiveArrowUp": "archive-restore",
+  "archive-arrow-up": "archive-restore",
+  "ArchiveArrowUpIcon": "archive-restore",
+  "archive-arrow-up-icon": "archive-restore",
   "ArchiveIcon": "archive",
   "archive-icon": "archive",
   "ArchiveRestore": "archive-restore",
@@ -72691,6 +74586,38 @@ var lucideNames = {
   "arrow-right-to-line": "arrow-right-to-line",
   "ArrowRightToLineIcon": "arrow-right-to-line",
   "arrow-right-to-line-icon": "arrow-right-to-line",
+  "ArrowsFromAxisDashedHorizontal": "unfold-vertical",
+  "arrows-from-axis-dashed-horizontal": "unfold-vertical",
+  "ArrowsFromAxisDashedHorizontalIcon": "unfold-vertical",
+  "arrows-from-axis-dashed-horizontal-icon": "unfold-vertical",
+  "ArrowsFromAxisDashedVertical": "unfold-horizontal",
+  "arrows-from-axis-dashed-vertical": "unfold-horizontal",
+  "ArrowsFromAxisDashedVerticalIcon": "unfold-horizontal",
+  "arrows-from-axis-dashed-vertical-icon": "unfold-horizontal",
+  "ArrowsFromAxisHorizontal": "arrows-from-axis-horizontal",
+  "arrows-from-axis-horizontal": "arrows-from-axis-horizontal",
+  "ArrowsFromAxisHorizontalIcon": "arrows-from-axis-horizontal",
+  "arrows-from-axis-horizontal-icon": "arrows-from-axis-horizontal",
+  "ArrowsFromAxisVertical": "arrows-from-axis-vertical",
+  "arrows-from-axis-vertical": "arrows-from-axis-vertical",
+  "ArrowsFromAxisVerticalIcon": "arrows-from-axis-vertical",
+  "arrows-from-axis-vertical-icon": "arrows-from-axis-vertical",
+  "ArrowsToAxisDashedHorizontal": "fold-vertical",
+  "arrows-to-axis-dashed-horizontal": "fold-vertical",
+  "ArrowsToAxisDashedHorizontalIcon": "fold-vertical",
+  "arrows-to-axis-dashed-horizontal-icon": "fold-vertical",
+  "ArrowsToAxisDashedVertical": "fold-horizontal",
+  "arrows-to-axis-dashed-vertical": "fold-horizontal",
+  "ArrowsToAxisDashedVerticalIcon": "fold-horizontal",
+  "arrows-to-axis-dashed-vertical-icon": "fold-horizontal",
+  "ArrowsToAxisHorizontal": "arrows-to-axis-horizontal",
+  "arrows-to-axis-horizontal": "arrows-to-axis-horizontal",
+  "ArrowsToAxisHorizontalIcon": "arrows-to-axis-horizontal",
+  "arrows-to-axis-horizontal-icon": "arrows-to-axis-horizontal",
+  "ArrowsToAxisVertical": "arrows-to-axis-vertical",
+  "arrows-to-axis-vertical": "arrows-to-axis-vertical",
+  "ArrowsToAxisVerticalIcon": "arrows-to-axis-vertical",
+  "arrows-to-axis-vertical-icon": "arrows-to-axis-vertical",
   "ArrowsUpFromLine": "arrows-up-from-line",
   "arrows-up-from-line": "arrows-up-from-line",
   "ArrowsUpFromLineIcon": "arrows-up-from-line",
@@ -72791,6 +74718,10 @@ var lucideNames = {
   "asterisk-square": "square-asterisk",
   "AsteriskSquareIcon": "square-asterisk",
   "asterisk-square-icon": "square-asterisk",
+  "Asterism": "asterism",
+  "asterism": "asterism",
+  "AsterismIcon": "asterism",
+  "asterism-icon": "asterism",
   "Astroid": "astroid",
   "astroid": "astroid",
   "AstroidIcon": "astroid",
@@ -72819,6 +74750,10 @@ var lucideNames = {
   "audio-waveform": "audio-waveform",
   "AudioWaveformIcon": "audio-waveform",
   "audio-waveform-icon": "audio-waveform",
+  "Avocado": "avocado",
+  "avocado": "avocado",
+  "AvocadoIcon": "avocado",
+  "avocado-icon": "avocado",
   "Award": "award",
   "award": "award",
   "AwardIcon": "award",
@@ -72833,6 +74768,10 @@ var lucideNames = {
   "Axis3dIcon": "axis-3d",
   "axis-3-d-icon": "axis-3d",
   "Axis3DIcon": "axis-3d",
+  "AzerbaijaniManat": "azerbaijani-manat",
+  "azerbaijani-manat": "azerbaijani-manat",
+  "AzerbaijaniManatIcon": "azerbaijani-manat",
+  "azerbaijani-manat-icon": "azerbaijani-manat",
   "Baby": "baby",
   "baby": "baby",
   "BabyIcon": "baby",
@@ -72841,6 +74780,10 @@ var lucideNames = {
   "backpack": "backpack",
   "BackpackIcon": "backpack",
   "backpack-icon": "backpack",
+  "Bacon": "bacon",
+  "bacon": "bacon",
+  "BaconIcon": "bacon",
+  "bacon-icon": "bacon",
   "Badge": "badge",
   "badge": "badge",
   "BadgeAlert": "badge-alert",
@@ -72863,6 +74806,10 @@ var lucideNames = {
   "badge-euro": "badge-euro",
   "BadgeEuroIcon": "badge-euro",
   "badge-euro-icon": "badge-euro",
+  "BadgeExclamationPoint": "badge-alert",
+  "badge-exclamation-point": "badge-alert",
+  "BadgeExclamationPointIcon": "badge-alert",
+  "badge-exclamation-point-icon": "badge-alert",
   "BadgeHelp": "badge-question-mark",
   "badge-help": "badge-question-mark",
   "BadgeHelpIcon": "badge-question-mark",
@@ -72921,10 +74868,18 @@ var lucideNames = {
   "baggage-claim": "baggage-claim",
   "BaggageClaimIcon": "baggage-claim",
   "baggage-claim-icon": "baggage-claim",
+  "Balcony": "balcony",
+  "balcony": "balcony",
+  "BalconyIcon": "balcony",
+  "balcony-icon": "balcony",
   "Balloon": "balloon",
   "balloon": "balloon",
   "BalloonIcon": "balloon",
   "balloon-icon": "balloon",
+  "BallWave": "ball-wave",
+  "ball-wave": "ball-wave",
+  "BallWaveIcon": "ball-wave",
+  "ball-wave-icon": "ball-wave",
   "Ban": "ban",
   "ban": "ban",
   "Banana": "banana",
@@ -72997,10 +74952,18 @@ var lucideNames = {
   "barrel": "barrel",
   "BarrelIcon": "barrel",
   "barrel-icon": "barrel",
+  "Baseball": "baseball",
+  "baseball": "baseball",
+  "BaseballIcon": "baseball",
+  "baseball-icon": "baseball",
   "Baseline": "baseline",
   "baseline": "baseline",
   "BaselineIcon": "baseline",
   "baseline-icon": "baseline",
+  "Basketball": "basketball",
+  "basketball": "basketball",
+  "BasketballIcon": "basketball",
+  "basketball-icon": "basketball",
   "Bath": "bath",
   "bath": "bath",
   "BathIcon": "bath",
@@ -73011,6 +74974,10 @@ var lucideNames = {
   "battery-charging": "battery-charging",
   "BatteryChargingIcon": "battery-charging",
   "battery-charging-icon": "battery-charging",
+  "BatteryExclamationPoint": "battery-warning",
+  "battery-exclamation-point": "battery-warning",
+  "BatteryExclamationPointIcon": "battery-warning",
+  "battery-exclamation-point-icon": "battery-warning",
   "BatteryFull": "battery-full",
   "battery-full": "battery-full",
   "BatteryFullIcon": "battery-full",
@@ -73033,6 +75000,10 @@ var lucideNames = {
   "battery-warning": "battery-warning",
   "BatteryWarningIcon": "battery-warning",
   "battery-warning-icon": "battery-warning",
+  "BeachBall": "beach-ball",
+  "beach-ball": "beach-ball",
+  "BeachBallIcon": "beach-ball",
+  "beach-ball-icon": "beach-ball",
   "Beaker": "beaker",
   "beaker": "beaker",
   "BeakerIcon": "beaker",
@@ -73073,6 +75044,10 @@ var lucideNames = {
   "beer-off": "beer-off",
   "BeerOffIcon": "beer-off",
   "beer-off-icon": "beer-off",
+  "BelarusianRuble": "belarusian-ruble",
+  "belarusian-ruble": "belarusian-ruble",
+  "BelarusianRubleIcon": "belarusian-ruble",
+  "belarusian-ruble-icon": "belarusian-ruble",
   "Bell": "bell",
   "bell": "bell",
   "BellCheck": "bell-check",
@@ -73247,6 +75222,10 @@ var lucideNames = {
   "book-down": "book-down",
   "BookDownIcon": "book-down",
   "book-down-icon": "book-down",
+  "BookExclamationPoint": "book-alert",
+  "book-exclamation-point": "book-alert",
+  "BookExclamationPointIcon": "book-alert",
+  "book-exclamation-point-icon": "book-alert",
   "BookHeadphones": "book-headphones",
   "book-headphones": "book-headphones",
   "BookHeadphonesIcon": "book-headphones",
@@ -73355,32 +75334,68 @@ var lucideNames = {
   "boom-box-icon": "boom-box",
   "Bot": "bot",
   "bot": "bot",
+  "BotCheck": "bot-check",
+  "bot-check": "bot-check",
+  "BotCheckIcon": "bot-check",
+  "bot-check-icon": "bot-check",
   "BotIcon": "bot",
   "bot-icon": "bot",
   "BotMessageSquare": "bot-message-square",
   "bot-message-square": "bot-message-square",
   "BotMessageSquareIcon": "bot-message-square",
   "bot-message-square-icon": "bot-message-square",
+  "BotMinus": "bot-minus",
+  "bot-minus": "bot-minus",
+  "BotMinusIcon": "bot-minus",
+  "bot-minus-icon": "bot-minus",
   "BotOff": "bot-off",
   "bot-off": "bot-off",
   "BotOffIcon": "bot-off",
   "bot-off-icon": "bot-off",
+  "BotPlus": "bot-plus",
+  "bot-plus": "bot-plus",
+  "BotPlusIcon": "bot-plus",
+  "bot-plus-icon": "bot-plus",
   "BottleWine": "bottle-wine",
   "bottle-wine": "bottle-wine",
   "BottleWineIcon": "bottle-wine",
   "bottle-wine-icon": "bottle-wine",
+  "BotX": "bot-x",
+  "bot-x": "bot-x",
+  "BotXIcon": "bot-x",
+  "bot-x-icon": "bot-x",
   "BowArrow": "bow-arrow",
   "bow-arrow": "bow-arrow",
   "BowArrowIcon": "bow-arrow",
   "bow-arrow-icon": "bow-arrow",
+  "BowlChopsticks": "bowl-chopsticks",
+  "bowl-chopsticks": "bowl-chopsticks",
+  "BowlChopsticksIcon": "bowl-chopsticks",
+  "bowl-chopsticks-icon": "bowl-chopsticks",
+  "Bowling": "bowling",
+  "bowling": "bowling",
+  "BowlingIcon": "bowling",
+  "bowling-icon": "bowling",
   "Box": "box",
   "box": "box",
+  "BoxDashed": "box-dashed",
+  "box-dashed": "box-dashed",
+  "BoxDashedIcon": "box-dashed",
+  "box-dashed-icon": "box-dashed",
   "Boxes": "boxes",
   "boxes": "boxes",
   "BoxesIcon": "boxes",
   "boxes-icon": "boxes",
+  "BoxesLinked": "boxes-linked",
+  "boxes-linked": "boxes-linked",
+  "BoxesLinkedIcon": "boxes-linked",
+  "boxes-linked-icon": "boxes-linked",
   "BoxIcon": "box",
   "box-icon": "box",
+  "BoxingGlove": "boxing-glove",
+  "boxing-glove": "boxing-glove",
+  "BoxingGloveIcon": "boxing-glove",
+  "boxing-glove-icon": "boxing-glove",
   "BoxSelect": "square-dashed",
   "box-select": "square-dashed",
   "BoxSelectIcon": "square-dashed",
@@ -73389,6 +75404,10 @@ var lucideNames = {
   "braces": "braces",
   "BracesIcon": "braces",
   "braces-icon": "braces",
+  "BracesSigma": "braces-sigma",
+  "braces-sigma": "braces-sigma",
+  "BracesSigmaIcon": "braces-sigma",
+  "braces-sigma-icon": "braces-sigma",
   "Brackets": "brackets",
   "brackets": "brackets",
   "BracketsIcon": "brackets",
@@ -73405,6 +75424,10 @@ var lucideNames = {
   "brain-cog-icon": "brain-cog",
   "BrainIcon": "brain",
   "brain-icon": "brain",
+  "BrainOff": "brain-off",
+  "brain-off": "brain-off",
+  "BrainOffIcon": "brain-off",
+  "brain-off-icon": "brain-off",
   "BrickWall": "brick-wall",
   "brick-wall": "brick-wall",
   "BrickWallFire": "brick-wall-fire",
@@ -73481,6 +75504,14 @@ var lucideNames = {
   "bug-play": "bug-play",
   "BugPlayIcon": "bug-play",
   "bug-play-icon": "bug-play",
+  "BugStop": "bug-stop",
+  "bug-stop": "bug-stop",
+  "BugStopIcon": "bug-stop",
+  "bug-stop-icon": "bug-stop",
+  "BugX": "bug-x",
+  "bug-x": "bug-x",
+  "BugXIcon": "bug-x",
+  "bug-x-icon": "bug-x",
   "Building": "building",
   "building": "building",
   "Building2": "building-complex",
@@ -73535,6 +75566,14 @@ var lucideNames = {
   "calendar-arrow-down": "calendar-arrow-down",
   "CalendarArrowDownIcon": "calendar-arrow-down",
   "calendar-arrow-down-icon": "calendar-arrow-down",
+  "CalendarArrowLeft": "calendar-arrow-left",
+  "calendar-arrow-left": "calendar-arrow-left",
+  "CalendarArrowLeftIcon": "calendar-arrow-left",
+  "calendar-arrow-left-icon": "calendar-arrow-left",
+  "CalendarArrowRight": "calendar-arrow-right",
+  "calendar-arrow-right": "calendar-arrow-right",
+  "CalendarArrowRightIcon": "calendar-arrow-right",
+  "calendar-arrow-right-icon": "calendar-arrow-right",
   "CalendarArrowUp": "calendar-arrow-up",
   "calendar-arrow-up": "calendar-arrow-up",
   "CalendarArrowUpIcon": "calendar-arrow-up",
@@ -73547,6 +75586,10 @@ var lucideNames = {
   "calendar-check-2-icon": "calendar-check-2",
   "CalendarCheckIcon": "calendar-check",
   "calendar-check-icon": "calendar-check",
+  "CalendarChevronsLeft": "calendar-chevrons-left",
+  "calendar-chevrons-left": "calendar-chevrons-left",
+  "CalendarChevronsLeftIcon": "calendar-chevrons-left",
+  "calendar-chevrons-left-icon": "calendar-chevrons-left",
   "CalendarChevronsRight": "calendar-chevrons-right",
   "calendar-chevrons-right": "calendar-chevrons-right",
   "CalendarChevronsRightIcon": "calendar-chevrons-right",
@@ -73657,6 +75700,10 @@ var lucideNames = {
   "can-soda": "can-soda",
   "CanSodaIcon": "can-soda",
   "can-soda-icon": "can-soda",
+  "Cap": "cap",
+  "cap": "cap",
+  "CapIcon": "cap",
+  "cap-icon": "cap",
   "Captions": "captions",
   "captions": "captions",
   "CaptionsIcon": "captions",
@@ -73679,6 +75726,38 @@ var lucideNames = {
   "card-sim": "card-sim",
   "CardSimIcon": "card-sim",
   "card-sim-icon": "card-sim",
+  "CaretsFromAxisDashedHorizontal": "carets-from-axis-dashed-horizontal",
+  "carets-from-axis-dashed-horizontal": "carets-from-axis-dashed-horizontal",
+  "CaretsFromAxisDashedHorizontalIcon": "carets-from-axis-dashed-horizontal",
+  "carets-from-axis-dashed-horizontal-icon": "carets-from-axis-dashed-horizontal",
+  "CaretsFromAxisDashedVertical": "carets-from-axis-dashed-vertical",
+  "carets-from-axis-dashed-vertical": "carets-from-axis-dashed-vertical",
+  "CaretsFromAxisDashedVerticalIcon": "carets-from-axis-dashed-vertical",
+  "carets-from-axis-dashed-vertical-icon": "carets-from-axis-dashed-vertical",
+  "CaretsFromAxisHorizontal": "carets-from-axis-horizontal",
+  "carets-from-axis-horizontal": "carets-from-axis-horizontal",
+  "CaretsFromAxisHorizontalIcon": "carets-from-axis-horizontal",
+  "carets-from-axis-horizontal-icon": "carets-from-axis-horizontal",
+  "CaretsFromAxisVertical": "carets-from-axis-vertical",
+  "carets-from-axis-vertical": "carets-from-axis-vertical",
+  "CaretsFromAxisVerticalIcon": "carets-from-axis-vertical",
+  "carets-from-axis-vertical-icon": "carets-from-axis-vertical",
+  "CaretsToAxisDashedHorizontal": "triangles-centerline-dashed-horizontal",
+  "carets-to-axis-dashed-horizontal": "triangles-centerline-dashed-horizontal",
+  "CaretsToAxisDashedHorizontalIcon": "triangles-centerline-dashed-horizontal",
+  "carets-to-axis-dashed-horizontal-icon": "triangles-centerline-dashed-horizontal",
+  "CaretsToAxisDashedVertical": "triangles-centerline-dashed-vertical",
+  "carets-to-axis-dashed-vertical": "triangles-centerline-dashed-vertical",
+  "CaretsToAxisDashedVerticalIcon": "triangles-centerline-dashed-vertical",
+  "carets-to-axis-dashed-vertical-icon": "triangles-centerline-dashed-vertical",
+  "CaretsToAxisHorizontal": "carets-to-axis-horizontal",
+  "carets-to-axis-horizontal": "carets-to-axis-horizontal",
+  "CaretsToAxisHorizontalIcon": "carets-to-axis-horizontal",
+  "carets-to-axis-horizontal-icon": "carets-to-axis-horizontal",
+  "CaretsToAxisVertical": "carets-to-axis-vertical",
+  "carets-to-axis-vertical": "carets-to-axis-vertical",
+  "CaretsToAxisVerticalIcon": "carets-to-axis-vertical",
+  "carets-to-axis-vertical-icon": "carets-to-axis-vertical",
   "CarFront": "car-front",
   "car-front": "car-front",
   "CarFrontIcon": "car-front",
@@ -73737,6 +75816,10 @@ var lucideNames = {
   "cctv-off": "cctv-off",
   "CctvOffIcon": "cctv-off",
   "cctv-off-icon": "cctv-off",
+  "Certificate": "certificate",
+  "certificate": "certificate",
+  "CertificateIcon": "certificate",
+  "certificate-icon": "certificate",
   "ChartArea": "chart-area",
   "chart-area": "chart-area",
   "ChartAreaIcon": "chart-area",
@@ -73761,6 +75844,10 @@ var lucideNames = {
   "chart-bar-stacked": "chart-bar-stacked",
   "ChartBarStackedIcon": "chart-bar-stacked",
   "chart-bar-stacked-icon": "chart-bar-stacked",
+  "ChartBellCurve": "chart-bell-curve",
+  "chart-bell-curve": "chart-bell-curve",
+  "ChartBellCurveIcon": "chart-bell-curve",
+  "chart-bell-curve-icon": "chart-bell-curve",
   "ChartCandlestick": "chart-candlestick",
   "chart-candlestick": "chart-candlestick",
   "ChartCandlestickIcon": "chart-candlestick",
@@ -73821,6 +75908,14 @@ var lucideNames = {
   "chart-pie": "chart-pie",
   "ChartPieIcon": "chart-pie",
   "chart-pie-icon": "chart-pie",
+  "ChartQuadrant": "chart-quadrant",
+  "chart-quadrant": "chart-quadrant",
+  "ChartQuadrantIcon": "chart-quadrant",
+  "chart-quadrant-icon": "chart-quadrant",
+  "ChartRadar": "chart-radar",
+  "chart-radar": "chart-radar",
+  "ChartRadarIcon": "chart-radar",
+  "chart-radar-icon": "chart-radar",
   "ChartScatter": "chart-scatter",
   "chart-scatter": "chart-scatter",
   "ChartScatterIcon": "chart-scatter",
@@ -73857,6 +75952,10 @@ var lucideNames = {
   "check-square-2-icon": "square-check",
   "CheckSquareIcon": "square-check-big",
   "check-square-icon": "square-check-big",
+  "Cheese": "cheese",
+  "cheese": "cheese",
+  "CheeseIcon": "cheese",
+  "cheese-icon": "cheese",
   "ChefHat": "chef-hat",
   "chef-hat": "chef-hat",
   "ChefHatIcon": "chef-hat",
@@ -73941,6 +76040,26 @@ var lucideNames = {
   "chevrons-down-up": "chevrons-down-up",
   "ChevronsDownUpIcon": "chevrons-down-up",
   "chevrons-down-up-icon": "chevrons-down-up",
+  "ChevronsDownUpOffset": "chevrons-down-up-offset",
+  "chevrons-down-up-offset": "chevrons-down-up-offset",
+  "ChevronsDownUpOffsetIcon": "chevrons-down-up-offset",
+  "chevrons-down-up-offset-icon": "chevrons-down-up-offset",
+  "ChevronsFromAxisDashedHorizontal": "chevrons-from-axis-dashed-horizontal",
+  "chevrons-from-axis-dashed-horizontal": "chevrons-from-axis-dashed-horizontal",
+  "ChevronsFromAxisDashedHorizontalIcon": "chevrons-from-axis-dashed-horizontal",
+  "chevrons-from-axis-dashed-horizontal-icon": "chevrons-from-axis-dashed-horizontal",
+  "ChevronsFromAxisDashedVertical": "chevrons-from-axis-dashed-vertical",
+  "chevrons-from-axis-dashed-vertical": "chevrons-from-axis-dashed-vertical",
+  "ChevronsFromAxisDashedVerticalIcon": "chevrons-from-axis-dashed-vertical",
+  "chevrons-from-axis-dashed-vertical-icon": "chevrons-from-axis-dashed-vertical",
+  "ChevronsFromAxisHorizontal": "chevrons-from-axis-horizontal",
+  "chevrons-from-axis-horizontal": "chevrons-from-axis-horizontal",
+  "ChevronsFromAxisHorizontalIcon": "chevrons-from-axis-horizontal",
+  "chevrons-from-axis-horizontal-icon": "chevrons-from-axis-horizontal",
+  "ChevronsFromAxisVertical": "chevrons-from-axis-vertical",
+  "chevrons-from-axis-vertical": "chevrons-from-axis-vertical",
+  "ChevronsFromAxisVerticalIcon": "chevrons-from-axis-vertical",
+  "chevrons-from-axis-vertical-icon": "chevrons-from-axis-vertical",
   "ChevronsLeft": "chevrons-left",
   "chevrons-left": "chevrons-left",
   "ChevronsLeftIcon": "chevrons-left",
@@ -73961,6 +76080,26 @@ var lucideNames = {
   "chevrons-right-left": "chevrons-right-left",
   "ChevronsRightLeftIcon": "chevrons-right-left",
   "chevrons-right-left-icon": "chevrons-right-left",
+  "ChevronsRightLeftOffset": "chevrons-right-left-offset",
+  "chevrons-right-left-offset": "chevrons-right-left-offset",
+  "ChevronsRightLeftOffsetIcon": "chevrons-right-left-offset",
+  "chevrons-right-left-offset-icon": "chevrons-right-left-offset",
+  "ChevronsToAxisDashedHorizontal": "chevrons-to-axis-dashed-horizontal",
+  "chevrons-to-axis-dashed-horizontal": "chevrons-to-axis-dashed-horizontal",
+  "ChevronsToAxisDashedHorizontalIcon": "chevrons-to-axis-dashed-horizontal",
+  "chevrons-to-axis-dashed-horizontal-icon": "chevrons-to-axis-dashed-horizontal",
+  "ChevronsToAxisDashedVertical": "chevrons-to-axis-dashed-vertical",
+  "chevrons-to-axis-dashed-vertical": "chevrons-to-axis-dashed-vertical",
+  "ChevronsToAxisDashedVerticalIcon": "chevrons-to-axis-dashed-vertical",
+  "chevrons-to-axis-dashed-vertical-icon": "chevrons-to-axis-dashed-vertical",
+  "ChevronsToAxisHorizontal": "chevrons-to-axis-horizontal",
+  "chevrons-to-axis-horizontal": "chevrons-to-axis-horizontal",
+  "ChevronsToAxisHorizontalIcon": "chevrons-to-axis-horizontal",
+  "chevrons-to-axis-horizontal-icon": "chevrons-to-axis-horizontal",
+  "ChevronsToAxisVertical": "chevrons-to-axis-vertical",
+  "chevrons-to-axis-vertical": "chevrons-to-axis-vertical",
+  "ChevronsToAxisVerticalIcon": "chevrons-to-axis-vertical",
+  "chevrons-to-axis-vertical-icon": "chevrons-to-axis-vertical",
   "ChevronsUp": "chevrons-up",
   "chevrons-up": "chevrons-up",
   "ChevronsUpDown": "chevrons-up-down",
@@ -73981,6 +76120,10 @@ var lucideNames = {
   "chevron-up-square": "square-chevron-up",
   "ChevronUpSquareIcon": "square-chevron-up",
   "chevron-up-square-icon": "square-chevron-up",
+  "ChocolateBar": "chocolate-bar",
+  "chocolate-bar": "chocolate-bar",
+  "ChocolateBarIcon": "chocolate-bar",
+  "chocolate-bar-icon": "chocolate-bar",
   "Church": "church",
   "church": "church",
   "ChurchIcon": "church",
@@ -73993,6 +76136,10 @@ var lucideNames = {
   "cigarette-off": "cigarette-off",
   "CigaretteOffIcon": "cigarette-off",
   "cigarette-off-icon": "cigarette-off",
+  "Cinema": "cinema",
+  "cinema": "cinema",
+  "CinemaIcon": "cinema",
+  "cinema-icon": "cinema",
   "Circle": "circle",
   "circle": "circle",
   "CircleAlert": "circle-alert",
@@ -74003,6 +76150,14 @@ var lucideNames = {
   "circle-arrow-down": "circle-arrow-down",
   "CircleArrowDownIcon": "circle-arrow-down",
   "circle-arrow-down-icon": "circle-arrow-down",
+  "CircleArrowDownLeftExit": "circle-arrow-out-down-left",
+  "circle-arrow-down-left-exit": "circle-arrow-out-down-left",
+  "CircleArrowDownLeftExitIcon": "circle-arrow-out-down-left",
+  "circle-arrow-down-left-exit-icon": "circle-arrow-out-down-left",
+  "CircleArrowDownRightExit": "circle-arrow-out-down-right",
+  "circle-arrow-down-right-exit": "circle-arrow-out-down-right",
+  "CircleArrowDownRightExitIcon": "circle-arrow-out-down-right",
+  "circle-arrow-down-right-exit-icon": "circle-arrow-out-down-right",
   "CircleArrowLeft": "circle-arrow-left",
   "circle-arrow-left": "circle-arrow-left",
   "CircleArrowLeftIcon": "circle-arrow-left",
@@ -74031,6 +76186,18 @@ var lucideNames = {
   "circle-arrow-up": "circle-arrow-up",
   "CircleArrowUpIcon": "circle-arrow-up",
   "circle-arrow-up-icon": "circle-arrow-up",
+  "CircleArrowUpLeftExit": "circle-arrow-out-up-left",
+  "circle-arrow-up-left-exit": "circle-arrow-out-up-left",
+  "CircleArrowUpLeftExitIcon": "circle-arrow-out-up-left",
+  "circle-arrow-up-left-exit-icon": "circle-arrow-out-up-left",
+  "CircleArrowUpRightExit": "circle-arrow-out-up-right",
+  "circle-arrow-up-right-exit": "circle-arrow-out-up-right",
+  "CircleArrowUpRightExitIcon": "circle-arrow-out-up-right",
+  "circle-arrow-up-right-exit-icon": "circle-arrow-out-up-right",
+  "CircleBounce": "circle-bounce",
+  "circle-bounce": "circle-bounce",
+  "CircleBounceIcon": "circle-bounce",
+  "circle-bounce-icon": "circle-bounce",
   "CircleCheck": "circle-check",
   "circle-check": "circle-check",
   "CircleCheckBig": "circle-check-big",
@@ -74051,6 +76218,22 @@ var lucideNames = {
   "circle-chevron-right": "circle-chevron-right",
   "CircleChevronRightIcon": "circle-chevron-right",
   "circle-chevron-right-icon": "circle-chevron-right",
+  "CircleChevronsDown": "circle-chevrons-down",
+  "circle-chevrons-down": "circle-chevrons-down",
+  "CircleChevronsDownIcon": "circle-chevrons-down",
+  "circle-chevrons-down-icon": "circle-chevrons-down",
+  "CircleChevronsLeft": "circle-chevrons-left",
+  "circle-chevrons-left": "circle-chevrons-left",
+  "CircleChevronsLeftIcon": "circle-chevrons-left",
+  "circle-chevrons-left-icon": "circle-chevrons-left",
+  "CircleChevronsRight": "circle-chevrons-right",
+  "circle-chevrons-right": "circle-chevrons-right",
+  "CircleChevronsRightIcon": "circle-chevrons-right",
+  "circle-chevrons-right-icon": "circle-chevrons-right",
+  "CircleChevronsUp": "circle-chevrons-up",
+  "circle-chevrons-up": "circle-chevrons-up",
+  "CircleChevronsUpIcon": "circle-chevrons-up",
+  "circle-chevrons-up-icon": "circle-chevrons-up",
   "CircleChevronUp": "circle-chevron-up",
   "circle-chevron-up": "circle-chevron-up",
   "CircleChevronUpIcon": "circle-chevron-up",
@@ -74091,10 +76274,22 @@ var lucideNames = {
   "circle-euro": "circle-euro",
   "CircleEuroIcon": "circle-euro",
   "circle-euro-icon": "circle-euro",
+  "CircleExclamationPoint": "circle-alert",
+  "circle-exclamation-point": "circle-alert",
+  "CircleExclamationPointIcon": "circle-alert",
+  "circle-exclamation-point-icon": "circle-alert",
   "CircleFadingArrowUp": "circle-fading-arrow-up",
   "circle-fading-arrow-up": "circle-fading-arrow-up",
   "CircleFadingArrowUpIcon": "circle-fading-arrow-up",
   "circle-fading-arrow-up-icon": "circle-fading-arrow-up",
+  "CircleFadingCheck": "circle-fading-check",
+  "circle-fading-check": "circle-fading-check",
+  "CircleFadingCheckIcon": "circle-fading-check",
+  "circle-fading-check-icon": "circle-fading-check",
+  "CircleFadingPlay": "circle-fading-play",
+  "circle-fading-play": "circle-fading-play",
+  "CircleFadingPlayIcon": "circle-fading-play",
+  "circle-fading-play-icon": "circle-fading-play",
   "CircleFadingPlus": "circle-fading-plus",
   "circle-fading-plus": "circle-fading-plus",
   "CircleFadingPlusIcon": "circle-fading-plus",
@@ -74109,6 +76304,118 @@ var lucideNames = {
   "circle-help-icon": "circle-help",
   "CircleIcon": "circle",
   "circle-icon": "circle",
+  "CircleLetterA": "circle-letter-a",
+  "circle-letter-a": "circle-letter-a",
+  "CircleLetterAIcon": "circle-letter-a",
+  "circle-letter-a-icon": "circle-letter-a",
+  "CircleLetterB": "circle-letter-b",
+  "circle-letter-b": "circle-letter-b",
+  "CircleLetterBIcon": "circle-letter-b",
+  "circle-letter-b-icon": "circle-letter-b",
+  "CircleLetterC": "copyright",
+  "circle-letter-c": "copyright",
+  "CircleLetterCIcon": "copyright",
+  "circle-letter-c-icon": "copyright",
+  "CircleLetterD": "circle-letter-d",
+  "circle-letter-d": "circle-letter-d",
+  "CircleLetterDIcon": "circle-letter-d",
+  "circle-letter-d-icon": "circle-letter-d",
+  "CircleLetterE": "circle-letter-e",
+  "circle-letter-e": "circle-letter-e",
+  "CircleLetterEIcon": "circle-letter-e",
+  "circle-letter-e-icon": "circle-letter-e",
+  "CircleLetterF": "circle-letter-f",
+  "circle-letter-f": "circle-letter-f",
+  "CircleLetterFIcon": "circle-letter-f",
+  "circle-letter-f-icon": "circle-letter-f",
+  "CircleLetterG": "circle-letter-g",
+  "circle-letter-g": "circle-letter-g",
+  "CircleLetterGIcon": "circle-letter-g",
+  "circle-letter-g-icon": "circle-letter-g",
+  "CircleLetterH": "circle-letter-h",
+  "circle-letter-h": "circle-letter-h",
+  "CircleLetterHIcon": "circle-letter-h",
+  "circle-letter-h-icon": "circle-letter-h",
+  "CircleLetterI": "circle-letter-i",
+  "circle-letter-i": "circle-letter-i",
+  "CircleLetterIIcon": "circle-letter-i",
+  "circle-letter-i-icon": "circle-letter-i",
+  "CircleLetterJ": "circle-letter-j",
+  "circle-letter-j": "circle-letter-j",
+  "CircleLetterJIcon": "circle-letter-j",
+  "circle-letter-j-icon": "circle-letter-j",
+  "CircleLetterK": "circle-letter-k",
+  "circle-letter-k": "circle-letter-k",
+  "CircleLetterKIcon": "circle-letter-k",
+  "circle-letter-k-icon": "circle-letter-k",
+  "CircleLetterL": "circle-letter-l",
+  "circle-letter-l": "circle-letter-l",
+  "CircleLetterLIcon": "circle-letter-l",
+  "circle-letter-l-icon": "circle-letter-l",
+  "CircleLetterM": "circle-letter-m",
+  "circle-letter-m": "circle-letter-m",
+  "CircleLetterMIcon": "circle-letter-m",
+  "circle-letter-m-icon": "circle-letter-m",
+  "CircleLetterN": "circle-letter-n",
+  "circle-letter-n": "circle-letter-n",
+  "CircleLetterNIcon": "circle-letter-n",
+  "circle-letter-n-icon": "circle-letter-n",
+  "CircleLetterO": "circle-letter-o",
+  "circle-letter-o": "circle-letter-o",
+  "CircleLetterOIcon": "circle-letter-o",
+  "circle-letter-o-icon": "circle-letter-o",
+  "CircleLetterP": "circle-parking",
+  "circle-letter-p": "circle-parking",
+  "CircleLetterPIcon": "circle-parking",
+  "circle-letter-p-icon": "circle-parking",
+  "CircleLetterPOff": "circle-parking-off",
+  "circle-letter-p-off": "circle-parking-off",
+  "CircleLetterPOffIcon": "circle-parking-off",
+  "circle-letter-p-off-icon": "circle-parking-off",
+  "CircleLetterQ": "circle-letter-q",
+  "circle-letter-q": "circle-letter-q",
+  "CircleLetterQIcon": "circle-letter-q",
+  "circle-letter-q-icon": "circle-letter-q",
+  "CircleLetterR": "circle-letter-r",
+  "circle-letter-r": "circle-letter-r",
+  "CircleLetterRIcon": "circle-letter-r",
+  "circle-letter-r-icon": "circle-letter-r",
+  "CircleLetterS": "circle-letter-s",
+  "circle-letter-s": "circle-letter-s",
+  "CircleLetterSIcon": "circle-letter-s",
+  "circle-letter-s-icon": "circle-letter-s",
+  "CircleLetterT": "circle-letter-t",
+  "circle-letter-t": "circle-letter-t",
+  "CircleLetterTIcon": "circle-letter-t",
+  "circle-letter-t-icon": "circle-letter-t",
+  "CircleLetterU": "circle-letter-u",
+  "circle-letter-u": "circle-letter-u",
+  "CircleLetterUIcon": "circle-letter-u",
+  "circle-letter-u-icon": "circle-letter-u",
+  "CircleLetterV": "circle-letter-v",
+  "circle-letter-v": "circle-letter-v",
+  "CircleLetterVIcon": "circle-letter-v",
+  "circle-letter-v-icon": "circle-letter-v",
+  "CircleLetterW": "circle-letter-w",
+  "circle-letter-w": "circle-letter-w",
+  "CircleLetterWIcon": "circle-letter-w",
+  "circle-letter-w-icon": "circle-letter-w",
+  "CircleLetterX": "circle-letter-x",
+  "circle-letter-x": "circle-letter-x",
+  "CircleLetterXIcon": "circle-letter-x",
+  "circle-letter-x-icon": "circle-letter-x",
+  "CircleLetterY": "circle-letter-y",
+  "circle-letter-y": "circle-letter-y",
+  "CircleLetterYIcon": "circle-letter-y",
+  "circle-letter-y-icon": "circle-letter-y",
+  "CircleLetterZ": "circle-letter-z",
+  "circle-letter-z": "circle-letter-z",
+  "CircleLetterZIcon": "circle-letter-z",
+  "circle-letter-z-icon": "circle-letter-z",
+  "CircleList": "circle-list",
+  "circle-list": "circle-list",
+  "CircleListIcon": "circle-list",
+  "circle-list-icon": "circle-list",
   "CircleMinus": "circle-minus",
   "circle-minus": "circle-minus",
   "CircleMinusIcon": "circle-minus",
@@ -74133,6 +76440,10 @@ var lucideNames = {
   "circle-percent": "circle-percent",
   "CirclePercentIcon": "circle-percent",
   "circle-percent-icon": "circle-percent",
+  "CirclePersonArmsSpread": "circle-person-arms-spread",
+  "circle-person-arms-spread": "circle-person-arms-spread",
+  "CirclePersonArmsSpreadIcon": "circle-person-arms-spread",
+  "circle-person-arms-spread-icon": "circle-person-arms-spread",
   "CirclePile": "circle-pile",
   "circle-pile": "circle-pile",
   "CirclePileIcon": "circle-pile",
@@ -74173,6 +76484,10 @@ var lucideNames = {
   "circle-small": "circle-small",
   "CircleSmallIcon": "circle-small",
   "circle-small-icon": "circle-small",
+  "CircleSpeedLines": "circle-speed-lines",
+  "circle-speed-lines": "circle-speed-lines",
+  "CircleSpeedLinesIcon": "circle-speed-lines",
+  "circle-speed-lines-icon": "circle-speed-lines",
   "CircleStar": "circle-star",
   "circle-star": "circle-star",
   "CircleStarIcon": "circle-star",
@@ -74347,6 +76662,10 @@ var lucideNames = {
   "clock-check": "clock-check",
   "ClockCheckIcon": "clock-check",
   "clock-check-icon": "clock-check",
+  "ClockExclamationPoint": "clock-alert",
+  "clock-exclamation-point": "clock-alert",
+  "ClockExclamationPointIcon": "clock-alert",
+  "clock-exclamation-point-icon": "clock-alert",
   "ClockFading": "clock-fading",
   "clock-fading": "clock-fading",
   "ClockFadingIcon": "clock-fading",
@@ -74387,6 +76706,10 @@ var lucideNames = {
   "cloud-drizzle": "cloud-drizzle",
   "CloudDrizzleIcon": "cloud-drizzle",
   "cloud-drizzle-icon": "cloud-drizzle",
+  "CloudExclamationPoint": "cloud-alert",
+  "cloud-exclamation-point": "cloud-alert",
+  "CloudExclamationPointIcon": "cloud-alert",
+  "cloud-exclamation-point-icon": "cloud-alert",
   "CloudFog": "cloud-fog",
   "cloud-fog": "cloud-fog",
   "CloudFogIcon": "cloud-fog",
@@ -74487,6 +76810,14 @@ var lucideNames = {
   "columns-2": "columns-2",
   "Columns2Icon": "columns-2",
   "columns-2-icon": "columns-2",
+  "Columns2PlusLeft": "columns-2-plus-left",
+  "columns-2-plus-left": "columns-2-plus-left",
+  "Columns2PlusLeftIcon": "columns-2-plus-left",
+  "columns-2-plus-left-icon": "columns-2-plus-left",
+  "Columns2PlusRight": "columns-2-plus-right",
+  "columns-2-plus-right": "columns-2-plus-right",
+  "Columns2PlusRightIcon": "columns-2-plus-right",
+  "columns-2-plus-right-icon": "columns-2-plus-right",
   "Columns3": "columns-3",
   "columns-3": "columns-3",
   "Columns3Cog": "columns-3-cog",
@@ -74631,6 +76962,10 @@ var lucideNames = {
   "corner-up-right-icon": "corner-up-right",
   "Cpu": "cpu",
   "cpu": "cpu",
+  "CpuAi": "cpu-ai",
+  "cpu-ai": "cpu-ai",
+  "CpuAiIcon": "cpu-ai",
+  "cpu-ai-icon": "cpu-ai",
   "CpuIcon": "cpu",
   "cpu-icon": "cpu",
   "CreativeCommons": "creative-commons",
@@ -74727,6 +77062,10 @@ var lucideNames = {
   "database-check": "database-check",
   "DatabaseCheckIcon": "database-check",
   "database-check-icon": "database-check",
+  "DatabaseCog": "database-cog",
+  "database-cog": "database-cog",
+  "DatabaseCogIcon": "database-cog",
+  "database-cog-icon": "database-cog",
   "DatabaseIcon": "database",
   "database-icon": "database",
   "DatabaseMinus": "database-minus",
@@ -74765,6 +77104,18 @@ var lucideNames = {
   "dessert": "dessert",
   "DessertIcon": "dessert",
   "dessert-icon": "dessert",
+  "DiagramFlowHorizontal": "diagram-flow-horizontal",
+  "diagram-flow-horizontal": "diagram-flow-horizontal",
+  "DiagramFlowHorizontalIcon": "diagram-flow-horizontal",
+  "diagram-flow-horizontal-icon": "diagram-flow-horizontal",
+  "DiagramFlowVertical": "diagram-flow-vertical",
+  "diagram-flow-vertical": "diagram-flow-vertical",
+  "DiagramFlowVerticalIcon": "diagram-flow-vertical",
+  "diagram-flow-vertical-icon": "diagram-flow-vertical",
+  "DiagramSankey": "diagram-sankey",
+  "diagram-sankey": "diagram-sankey",
+  "DiagramSankeyIcon": "diagram-sankey",
+  "diagram-sankey-icon": "diagram-sankey",
   "Diameter": "diameter",
   "diameter": "diameter",
   "DiameterIcon": "diameter",
@@ -74833,6 +77184,10 @@ var lucideNames = {
   "disc-album-icon": "disc-album",
   "DiscIcon": "disc",
   "disc-icon": "disc",
+  "DisplayPort": "display-port",
+  "display-port": "display-port",
+  "DisplayPortIcon": "display-port",
+  "display-port-icon": "display-port",
   "Divide": "divide",
   "divide": "divide",
   "DivideCircle": "circle-divide",
@@ -74859,6 +77214,10 @@ var lucideNames = {
   "dock-icon": "dock",
   "Dog": "dog",
   "dog": "dog",
+  "Doghouse": "doghouse",
+  "doghouse": "doghouse",
+  "DoghouseIcon": "doghouse",
+  "doghouse-icon": "doghouse",
   "DogIcon": "dog",
   "dog-icon": "dog",
   "DollarSign": "dollar-sign",
@@ -74955,6 +77314,14 @@ var lucideNames = {
   "dumbbell-icon": "dumbbell",
   "Ear": "ear",
   "ear": "ear",
+  "Earbuds": "earbuds",
+  "earbuds": "earbuds",
+  "EarbudsIcon": "earbuds",
+  "earbuds-icon": "earbuds",
+  "EarbudsOff": "earbuds-off",
+  "earbuds-off": "earbuds-off",
+  "EarbudsOffIcon": "earbuds-off",
+  "earbuds-off-icon": "earbuds-off",
   "EarIcon": "ear",
   "ear-icon": "ear",
   "EarOff": "ear-off",
@@ -74997,10 +77364,22 @@ var lucideNames = {
   "egg-off": "egg-off",
   "EggOffIcon": "egg-off",
   "egg-off-icon": "egg-off",
+  "EighthNote": "music-2",
+  "eighth-note": "music-2",
+  "EighthNoteIcon": "music-2",
+  "eighth-note-icon": "music-2",
+  "EighthNotes": "music",
+  "eighth-notes": "music",
+  "EighthNotesIcon": "music",
+  "eighth-notes-icon": "music",
   "Eject": "eject",
   "eject": "eject",
   "EjectIcon": "eject",
   "eject-icon": "eject",
+  "Elevator": "elevator",
+  "elevator": "elevator",
+  "ElevatorIcon": "elevator",
+  "elevator-icon": "elevator",
   "Ellipse": "ellipse",
   "ellipse": "ellipse",
   "EllipseIcon": "ellipse",
@@ -75013,6 +77392,10 @@ var lucideNames = {
   "ellipsis-vertical": "ellipsis-vertical",
   "EllipsisVerticalIcon": "ellipsis-vertical",
   "ellipsis-vertical-icon": "ellipsis-vertical",
+  "EmiratiDirham": "emirati-dirham",
+  "emirati-dirham": "emirati-dirham",
+  "EmiratiDirhamIcon": "emirati-dirham",
+  "emirati-dirham-icon": "emirati-dirham",
   "Engine": "engine",
   "engine": "engine",
   "EngineIcon": "engine",
@@ -75053,6 +77436,10 @@ var lucideNames = {
   "ev-charger": "ev-charger",
   "EvChargerIcon": "ev-charger",
   "ev-charger-icon": "ev-charger",
+  "ExclamationMark": "exclamation-mark",
+  "exclamation-mark": "exclamation-mark",
+  "ExclamationMarkIcon": "exclamation-mark",
+  "exclamation-mark-icon": "exclamation-mark",
   "Expand": "expand",
   "expand": "expand",
   "ExpandIcon": "expand",
@@ -75233,6 +77620,10 @@ var lucideNames = {
   "file-cog-2-icon": "file-cog",
   "FileCogIcon": "file-cog",
   "file-cog-icon": "file-cog",
+  "FileDatabase": "file-database",
+  "file-database": "file-database",
+  "FileDatabaseIcon": "file-database",
+  "file-database-icon": "file-database",
   "FileDiff": "file-diff",
   "file-diff": "file-diff",
   "FileDiffIcon": "file-diff",
@@ -75407,6 +77798,10 @@ var lucideNames = {
   "file-text": "file-text",
   "FileTextIcon": "file-text",
   "file-text-icon": "file-text",
+  "FileTextSparkles": "file-text-sparkles",
+  "file-text-sparkles": "file-text-sparkles",
+  "FileTextSparklesIcon": "file-text-sparkles",
+  "file-text-sparkles-icon": "file-text-sparkles",
   "FileType": "file-type",
   "file-type": "file-type",
   "FileType2": "file-type-corner",
@@ -75659,6 +78054,10 @@ var lucideNames = {
   "folder-minus": "folder-minus",
   "FolderMinusIcon": "folder-minus",
   "folder-minus-icon": "folder-minus",
+  "FolderNetwork": "folder-network",
+  "folder-network": "folder-network",
+  "FolderNetworkIcon": "folder-network",
+  "folder-network-icon": "folder-network",
   "FolderOpen": "folder-open",
   "folder-open": "folder-open",
   "FolderOpenDot": "folder-open-dot",
@@ -75677,6 +78076,10 @@ var lucideNames = {
   "folder-pen-icon": "folder-pen",
   "FolderPlus": "folder-plus",
   "folder-plus": "folder-plus",
+  "FolderPlusCorner": "folder-plus-corner",
+  "folder-plus-corner": "folder-plus-corner",
+  "FolderPlusCornerIcon": "folder-plus-corner",
+  "folder-plus-corner-icon": "folder-plus-corner",
   "FolderPlusIcon": "folder-plus",
   "folder-plus-icon": "folder-plus",
   "FolderRoot": "folder-root",
@@ -75711,6 +78114,14 @@ var lucideNames = {
   "folder-up": "folder-up",
   "FolderUpIcon": "folder-up",
   "folder-up-icon": "folder-up",
+  "FolderUser": "folder-user",
+  "folder-user": "folder-user",
+  "FolderUserIcon": "folder-user",
+  "folder-user-icon": "folder-user",
+  "FolderUsers": "folder-users",
+  "folder-users": "folder-users",
+  "FolderUsersIcon": "folder-users",
+  "folder-users-icon": "folder-users",
   "FolderX": "folder-x",
   "folder-x": "folder-x",
   "FolderXIcon": "folder-x",
@@ -75723,6 +78134,14 @@ var lucideNames = {
   "fold-vertical": "fold-vertical",
   "FoldVerticalIcon": "fold-vertical",
   "fold-vertical-icon": "fold-vertical",
+  "Football": "football",
+  "football": "football",
+  "FootballHelmet": "football-helmet",
+  "football-helmet": "football-helmet",
+  "FootballHelmetIcon": "football-helmet",
+  "football-helmet-icon": "football-helmet",
+  "FootballIcon": "football",
+  "football-icon": "football",
   "Footprints": "footprints",
   "footprints": "footprints",
   "FootprintsIcon": "footprints",
@@ -75957,10 +78376,18 @@ var lucideNames = {
   "globe-2": "earth",
   "Globe2Icon": "earth",
   "globe-2-icon": "earth",
+  "GlobeBan": "globe-ban",
+  "globe-ban": "globe-ban",
+  "GlobeBanIcon": "globe-ban",
+  "globe-ban-icon": "globe-ban",
   "GlobeCheck": "globe-check",
   "globe-check": "globe-check",
   "GlobeCheckIcon": "globe-check",
   "globe-check-icon": "globe-check",
+  "GlobeClock": "globe-clock",
+  "globe-clock": "globe-clock",
+  "GlobeClockIcon": "globe-clock",
+  "globe-clock-icon": "globe-clock",
   "GlobeCode": "globe-code",
   "globe-code": "globe-code",
   "GlobeCodeIcon": "globe-code",
@@ -75975,6 +78402,10 @@ var lucideNames = {
   "globe-off": "globe-off",
   "GlobeOffIcon": "globe-off",
   "globe-off-icon": "globe-off",
+  "GlobePlus": "globe-plus",
+  "globe-plus": "globe-plus",
+  "GlobePlusIcon": "globe-plus",
+  "globe-plus-icon": "globe-plus",
   "GlobeX": "globe-x",
   "globe-x": "globe-x",
   "GlobeXIcon": "globe-x",
@@ -75983,6 +78414,10 @@ var lucideNames = {
   "goal": "goal",
   "GoalIcon": "goal",
   "goal-icon": "goal",
+  "GolfBall": "golf-ball",
+  "golf-ball": "golf-ball",
+  "GolfBallIcon": "golf-ball",
+  "golf-ball-icon": "golf-ball",
   "Gpu": "gpu",
   "gpu": "gpu",
   "GpuIcon": "gpu",
@@ -75999,6 +78434,22 @@ var lucideNames = {
   "grape": "grape",
   "GrapeIcon": "grape",
   "grape-icon": "grape",
+  "GraphHub": "graph-hub",
+  "graph-hub": "graph-hub",
+  "GraphHubIcon": "graph-hub",
+  "graph-hub-icon": "graph-hub",
+  "GraphPath": "graph-path",
+  "graph-path": "graph-path",
+  "GraphPathIcon": "graph-path",
+  "graph-path-icon": "graph-path",
+  "GraphRing": "graph-ring",
+  "graph-ring": "graph-ring",
+  "GraphRingIcon": "graph-ring",
+  "graph-ring-icon": "graph-ring",
+  "GraphStar": "graph-star",
+  "graph-star": "graph-star",
+  "GraphStarIcon": "graph-star",
+  "graph-star-icon": "graph-star",
   "Grid": "grid-3-x-3",
   "grid": "grid-3-x-3",
   "Grid2x2": "grid-2-x-2",
@@ -76035,8 +78486,12 @@ var lucideNames = {
   "grid-2-x2-x-icon": "grid-2-x-2-x",
   "Grid3x2": "grid-3-x-2",
   "grid-3-x-2": "grid-3-x-2",
+  "Grid3X2": "grid-3-x-2",
+  "grid-3-x2": "grid-3-x-2",
   "Grid3x2Icon": "grid-3-x-2",
   "grid-3-x-2-icon": "grid-3-x-2",
+  "Grid3X2Icon": "grid-3-x-2",
+  "grid-3-x2-icon": "grid-3-x-2",
   "Grid3x3": "grid-3-x-3",
   "grid-3-x-3": "grid-3-x-3",
   "Grid3X3": "grid-3-x-3",
@@ -76045,8 +78500,28 @@ var lucideNames = {
   "grid-3-x-3-icon": "grid-3-x-3",
   "Grid3X3Icon": "grid-3-x-3",
   "grid-3-x3-icon": "grid-3-x-3",
+  "Grid3x3Off": "grid-3-x-3-off",
+  "grid-3-x-3-off": "grid-3-x-3-off",
+  "Grid3X3Off": "grid-3-x-3-off",
+  "grid-3-x3-off": "grid-3-x-3-off",
+  "Grid3x3OffIcon": "grid-3-x-3-off",
+  "grid-3-x-3-off-icon": "grid-3-x-3-off",
+  "Grid3X3OffIcon": "grid-3-x-3-off",
+  "grid-3-x3-off-icon": "grid-3-x-3-off",
   "GridIcon": "grid-3-x-3",
   "grid-icon": "grid-3-x-3",
+  "GridLines": "grid-lines",
+  "grid-lines": "grid-lines",
+  "GridLinesHorizontal": "grid-lines-horizontal",
+  "grid-lines-horizontal": "grid-lines-horizontal",
+  "GridLinesHorizontalIcon": "grid-lines-horizontal",
+  "grid-lines-horizontal-icon": "grid-lines-horizontal",
+  "GridLinesIcon": "grid-lines",
+  "grid-lines-icon": "grid-lines",
+  "GridLinesVertical": "grid-lines-vertical",
+  "grid-lines-vertical": "grid-lines-vertical",
+  "GridLinesVerticalIcon": "grid-lines-vertical",
+  "grid-lines-vertical-icon": "grid-lines-vertical",
   "Grip": "grip",
   "grip": "grip",
   "GripHorizontal": "grip-horizontal",
@@ -76069,8 +78544,16 @@ var lucideNames = {
   "group-icon": "group",
   "Guitar": "guitar",
   "guitar": "guitar",
+  "GuitarElectric": "guitar-electric",
+  "guitar-electric": "guitar-electric",
+  "GuitarElectricIcon": "guitar-electric",
+  "guitar-electric-icon": "guitar-electric",
   "GuitarIcon": "guitar",
   "guitar-icon": "guitar",
+  "HalfNote": "music-3",
+  "half-note": "music-3",
+  "HalfNoteIcon": "music-3",
+  "half-note-icon": "music-3",
   "Ham": "ham",
   "ham": "ham",
   "Hamburger": "hamburger",
@@ -76123,10 +78606,18 @@ var lucideNames = {
   "hand-platter": "hand-platter",
   "HandPlatterIcon": "hand-platter",
   "hand-platter-icon": "hand-platter",
+  "HandsFolded": "hands-folded",
+  "hands-folded": "hands-folded",
+  "HandsFoldedIcon": "hands-folded",
+  "hands-folded-icon": "hands-folded",
   "Handshake": "handshake",
   "handshake": "handshake",
   "HandshakeIcon": "handshake",
   "handshake-icon": "handshake",
+  "HandTruck": "hand-truck",
+  "hand-truck": "hand-truck",
+  "HandTruckIcon": "hand-truck",
+  "hand-truck-icon": "hand-truck",
   "HardDrive": "hard-drive",
   "hard-drive": "hard-drive",
   "HardDriveDownload": "hard-drive-download",
@@ -76267,6 +78758,14 @@ var lucideNames = {
   "history": "history",
   "HistoryIcon": "history",
   "history-icon": "history",
+  "HockeyStick": "hockey-stick",
+  "hockey-stick": "hockey-stick",
+  "HockeyStickIcon": "hockey-stick",
+  "hockey-stick-icon": "hockey-stick",
+  "Hole": "hole",
+  "hole": "hole",
+  "HoleIcon": "hole",
+  "hole-icon": "hole",
   "Home": "home",
   "home": "home",
   "HomeIcon": "home",
@@ -76283,6 +78782,10 @@ var lucideNames = {
   "hospital": "hospital",
   "HospitalIcon": "hospital",
   "hospital-icon": "hospital",
+  "HotAirBalloon": "hot-air-balloon",
+  "hot-air-balloon": "hot-air-balloon",
+  "HotAirBalloonIcon": "hot-air-balloon",
+  "hot-air-balloon-icon": "hot-air-balloon",
   "Hotel": "hotel",
   "hotel": "hotel",
   "HotelIcon": "hotel",
@@ -76297,6 +78800,14 @@ var lucideNames = {
   "hourglass-icon": "hourglass",
   "House": "home",
   "house": "home",
+  "HouseArrowLeft": "house-arrow-left",
+  "house-arrow-left": "house-arrow-left",
+  "HouseArrowLeftIcon": "house-arrow-left",
+  "house-arrow-left-icon": "house-arrow-left",
+  "HouseArrowRight": "house-arrow-right",
+  "house-arrow-right": "house-arrow-right",
+  "HouseArrowRightIcon": "house-arrow-right",
+  "house-arrow-right-icon": "house-arrow-right",
   "HouseCog": "house-cog",
   "house-cog": "house-cog",
   "HouseCogIcon": "house-cog",
@@ -76313,6 +78824,10 @@ var lucideNames = {
   "house-plug-icon": "house-plug",
   "HousePlus": "house-plus",
   "house-plus": "house-plus",
+  "HousePlusCenter": "house-plus-center",
+  "house-plus-center": "house-plus-center",
+  "HousePlusCenterIcon": "house-plus-center",
+  "house-plus-center-icon": "house-plus-center",
   "HousePlusIcon": "house-plus",
   "house-plus-icon": "house-plus",
   "Houses": "houses",
@@ -76339,6 +78854,14 @@ var lucideNames = {
   "ice-cream-cone-icon": "ice-cream-cone",
   "IceCreamIcon": "ice-cream-cone",
   "ice-cream-icon": "ice-cream-cone",
+  "IceHockey": "hockey-stick",
+  "ice-hockey": "hockey-stick",
+  "IceHockeyIcon": "hockey-stick",
+  "ice-hockey-icon": "hockey-stick",
+  "IceSkate": "ice-skate",
+  "ice-skate": "ice-skate",
+  "IceSkateIcon": "ice-skate",
+  "ice-skate-icon": "ice-skate",
   "IdCard": "id-card",
   "id-card": "id-card",
   "IdCardIcon": "id-card",
@@ -76375,6 +78898,10 @@ var lucideNames = {
   "images": "images",
   "ImagesIcon": "images",
   "images-icon": "images",
+  "ImageSparkles": "image-sparkles",
+  "image-sparkles": "image-sparkles",
+  "ImageSparklesIcon": "image-sparkles",
+  "image-sparkles-icon": "image-sparkles",
   "ImageUp": "image-up",
   "image-up": "image-up",
   "ImageUpIcon": "image-up",
@@ -76439,6 +78966,10 @@ var lucideNames = {
   "iv-bag": "iv-bag",
   "IvBagIcon": "iv-bag",
   "iv-bag-icon": "iv-bag",
+  "Jacket": "jacket",
+  "jacket": "jacket",
+  "JacketIcon": "jacket",
+  "jacket-icon": "jacket",
   "JapaneseYen": "japanese-yen",
   "japanese-yen": "japanese-yen",
   "JapaneseYenIcon": "japanese-yen",
@@ -76547,6 +79078,10 @@ var lucideNames = {
   "laptop-minimal-check-icon": "laptop-minimal-check",
   "LaptopMinimalIcon": "laptop-minimal",
   "laptop-minimal-icon": "laptop-minimal",
+  "Laser": "laser",
+  "laser": "laser",
+  "LaserIcon": "laser",
+  "laser-icon": "laser",
   "Lasso": "lasso",
   "lasso": "lasso",
   "LassoIcon": "lasso",
@@ -76621,6 +79156,10 @@ var lucideNames = {
   "layout-grid-circles-icon": "layout-grid-circles",
   "LayoutGridIcon": "layout-grid",
   "layout-grid-icon": "layout-grid",
+  "LayoutGridPlus": "layout-grid-plus",
+  "layout-grid-plus": "layout-grid-plus",
+  "LayoutGridPlusIcon": "layout-grid-plus",
+  "layout-grid-plus-icon": "layout-grid-plus",
   "LayoutIcon": "panels-top-left",
   "layout-icon": "panels-top-left",
   "LayoutList": "layout-list",
@@ -76663,14 +79202,122 @@ var lucideNames = {
   "lens-convex-icon": "lens-convex",
   "LensIcon": "lens",
   "lens-icon": "lens",
+  "LetterA": "letter-a",
+  "letter-a": "letter-a",
+  "LetterAIcon": "letter-a",
+  "letter-a-icon": "letter-a",
+  "LetterB": "bold",
+  "letter-b": "bold",
+  "LetterBIcon": "bold",
+  "letter-b-icon": "bold",
+  "LetterC": "letter-c",
+  "letter-c": "letter-c",
+  "LetterCIcon": "letter-c",
+  "letter-c-icon": "letter-c",
+  "LetterD": "letter-d",
+  "letter-d": "letter-d",
+  "LetterDIcon": "letter-d",
+  "letter-d-icon": "letter-d",
+  "LetterE": "letter-e",
+  "letter-e": "letter-e",
+  "LetterEIcon": "letter-e",
+  "letter-e-icon": "letter-e",
+  "LetterF": "letter-f",
+  "letter-f": "letter-f",
+  "LetterFIcon": "letter-f",
+  "letter-f-icon": "letter-f",
+  "LetterG": "letter-g",
+  "letter-g": "letter-g",
+  "LetterGIcon": "letter-g",
+  "letter-g-icon": "letter-g",
+  "LetterH": "heading",
+  "letter-h": "heading",
+  "LetterHIcon": "heading",
+  "letter-h-icon": "heading",
+  "LetterI": "letter-i",
+  "letter-i": "letter-i",
+  "LetterIIcon": "letter-i",
+  "letter-i-icon": "letter-i",
+  "LetterJ": "letter-j",
+  "letter-j": "letter-j",
+  "LetterJIcon": "letter-j",
+  "letter-j-icon": "letter-j",
+  "LetterK": "letter-k",
+  "letter-k": "letter-k",
+  "LetterKIcon": "letter-k",
+  "letter-k-icon": "letter-k",
+  "LetterL": "letter-l",
+  "letter-l": "letter-l",
+  "LetterLIcon": "letter-l",
+  "letter-l-icon": "letter-l",
+  "LetterM": "letter-m",
+  "letter-m": "letter-m",
+  "LetterMIcon": "letter-m",
+  "letter-m-icon": "letter-m",
+  "LetterN": "letter-n",
+  "letter-n": "letter-n",
+  "LetterNIcon": "letter-n",
+  "letter-n-icon": "letter-n",
+  "LetterO": "letter-o",
+  "letter-o": "letter-o",
+  "LetterOIcon": "letter-o",
+  "letter-o-icon": "letter-o",
+  "LetterP": "letter-p",
+  "letter-p": "letter-p",
+  "LetterPIcon": "letter-p",
+  "letter-p-icon": "letter-p",
+  "LetterQ": "letter-q",
+  "letter-q": "letter-q",
+  "LetterQIcon": "letter-q",
+  "letter-q-icon": "letter-q",
+  "LetterR": "letter-r",
+  "letter-r": "letter-r",
+  "LetterRIcon": "letter-r",
+  "letter-r-icon": "letter-r",
   "Letters": "letters",
   "letters": "letters",
+  "LetterS": "letter-s",
+  "letter-s": "letter-s",
   "LettersIcon": "letters",
   "letters-icon": "letters",
+  "LetterSIcon": "letter-s",
+  "letter-s-icon": "letter-s",
+  "LetterSpacing": "letter-spacing",
+  "letter-spacing": "letter-spacing",
+  "LetterSpacingIcon": "letter-spacing",
+  "letter-spacing-icon": "letter-spacing",
+  "LetterT": "letter-t",
+  "letter-t": "letter-t",
   "LetterText": "text-initial",
   "letter-text": "text-initial",
   "LetterTextIcon": "text-initial",
   "letter-text-icon": "text-initial",
+  "LetterTIcon": "letter-t",
+  "letter-t-icon": "letter-t",
+  "LetterU": "letter-u",
+  "letter-u": "letter-u",
+  "LetterUIcon": "letter-u",
+  "letter-u-icon": "letter-u",
+  "LetterV": "letter-v",
+  "letter-v": "letter-v",
+  "LetterVIcon": "letter-v",
+  "letter-v-icon": "letter-v",
+  "LetterW": "letter-w",
+  "letter-w": "letter-w",
+  "LetterWIcon": "letter-w",
+  "letter-w-icon": "letter-w",
+  "LetterX": "letter-x",
+  "letter-x": "letter-x",
+  "LetterXIcon": "letter-x",
+  "letter-x-icon": "letter-x",
+  "LetterY": "letter-y",
+  "letter-y": "letter-y",
+  "LetterYIcon": "letter-y",
+  "letter-y-icon": "letter-y",
+  "LetterZ": "letter-z",
+  "letter-z": "letter-z",
+  "LetterZIcon": "letter-z",
+  "letter-z-icon": "letter-z",
   "Library": "library",
   "library": "library",
   "LibraryBig": "library-big",
@@ -76723,6 +79370,10 @@ var lucideNames = {
   "line-dot-top-vertical": "line-dot-top-vertical",
   "LineDotTopVerticalIcon": "line-dot-top-vertical",
   "line-dot-top-vertical-icon": "line-dot-top-vertical",
+  "LineHeight": "line-height",
+  "line-height": "line-height",
+  "LineHeightIcon": "line-height",
+  "line-height-icon": "line-height",
   "LineSquiggle": "line-squiggle",
   "line-squiggle": "line-squiggle",
   "LineSquiggleIcon": "line-squiggle",
@@ -76741,8 +79392,32 @@ var lucideNames = {
   "link-2-off": "link-2-off",
   "Link2OffIcon": "link-2-off",
   "link-2-off-icon": "link-2-off",
+  "LinkBroken": "unlink",
+  "link-broken": "unlink",
+  "LinkBrokenIcon": "unlink",
+  "link-broken-icon": "unlink",
+  "LinkHorizontal": "link-2",
+  "link-horizontal": "link-2",
+  "LinkHorizontalBroken": "unlink-2",
+  "link-horizontal-broken": "unlink-2",
+  "LinkHorizontalBrokenIcon": "unlink-2",
+  "link-horizontal-broken-icon": "unlink-2",
+  "LinkHorizontalIcon": "link-2",
+  "link-horizontal-icon": "link-2",
+  "LinkHorizontalOff": "link-2-off",
+  "link-horizontal-off": "link-2-off",
+  "LinkHorizontalOffIcon": "link-2-off",
+  "link-horizontal-off-icon": "link-2-off",
   "LinkIcon": "link",
   "link-icon": "link",
+  "LinkInterlocked": "link-interlocked",
+  "link-interlocked": "link-interlocked",
+  "LinkInterlockedIcon": "link-interlocked",
+  "link-interlocked-icon": "link-interlocked",
+  "LinkOff": "link-off",
+  "link-off": "link-off",
+  "LinkOffIcon": "link-off",
+  "link-off-icon": "link-off",
   "List": "list",
   "list": "list",
   "ListCheck": "list-check",
@@ -76837,6 +79512,10 @@ var lucideNames = {
   "list-video-icon": "list-video",
   "ListX": "list-x",
   "list-x": "list-x",
+  "ListXCorner": "list-x-corner",
+  "list-x-corner": "list-x-corner",
+  "ListXCornerIcon": "list-x-corner",
+  "list-x-corner-icon": "list-x-corner",
   "ListXIcon": "list-x",
   "list-x-icon": "list-x",
   "Loader": "loader",
@@ -77027,8 +79706,24 @@ var lucideNames = {
   "lucide-app-window": "app-window",
   "LucideAppWindowMac": "app-window-mac",
   "lucide-app-window-mac": "app-window-mac",
+  "LucideAppWindowMacMinus": "app-window-mac-minus",
+  "lucide-app-window-mac-minus": "app-window-mac-minus",
+  "LucideAppWindowMacPlus": "app-window-mac-plus",
+  "lucide-app-window-mac-plus": "app-window-mac-plus",
+  "LucideAppWindowMacX": "app-window-mac-x",
+  "lucide-app-window-mac-x": "app-window-mac-x",
+  "LucideAppWindowMinus": "app-window-minus",
+  "lucide-app-window-minus": "app-window-minus",
+  "LucideAppWindowPlus": "app-window-plus",
+  "lucide-app-window-plus": "app-window-plus",
+  "LucideAppWindowX": "app-window-x",
+  "lucide-app-window-x": "app-window-x",
   "LucideArchive": "archive",
   "lucide-archive": "archive",
+  "LucideArchiveArrowDown": "archive-arrow-down",
+  "lucide-archive-arrow-down": "archive-arrow-down",
+  "LucideArchiveArrowUp": "archive-restore",
+  "lucide-archive-arrow-up": "archive-restore",
   "LucideArchiveRestore": "archive-restore",
   "lucide-archive-restore": "archive-restore",
   "LucideArchiveX": "archive-x",
@@ -77123,6 +79818,22 @@ var lucideNames = {
   "lucide-arrow-right-square": "square-arrow-right",
   "LucideArrowRightToLine": "arrow-right-to-line",
   "lucide-arrow-right-to-line": "arrow-right-to-line",
+  "LucideArrowsFromAxisDashedHorizontal": "unfold-vertical",
+  "lucide-arrows-from-axis-dashed-horizontal": "unfold-vertical",
+  "LucideArrowsFromAxisDashedVertical": "unfold-horizontal",
+  "lucide-arrows-from-axis-dashed-vertical": "unfold-horizontal",
+  "LucideArrowsFromAxisHorizontal": "arrows-from-axis-horizontal",
+  "lucide-arrows-from-axis-horizontal": "arrows-from-axis-horizontal",
+  "LucideArrowsFromAxisVertical": "arrows-from-axis-vertical",
+  "lucide-arrows-from-axis-vertical": "arrows-from-axis-vertical",
+  "LucideArrowsToAxisDashedHorizontal": "fold-vertical",
+  "lucide-arrows-to-axis-dashed-horizontal": "fold-vertical",
+  "LucideArrowsToAxisDashedVertical": "fold-horizontal",
+  "lucide-arrows-to-axis-dashed-vertical": "fold-horizontal",
+  "LucideArrowsToAxisHorizontal": "arrows-to-axis-horizontal",
+  "lucide-arrows-to-axis-horizontal": "arrows-to-axis-horizontal",
+  "LucideArrowsToAxisVertical": "arrows-to-axis-vertical",
+  "lucide-arrows-to-axis-vertical": "arrows-to-axis-vertical",
   "LucideArrowsUpFromLine": "arrows-up-from-line",
   "lucide-arrows-up-from-line": "arrows-up-from-line",
   "LucideArrowUp": "arrow-up",
@@ -77173,6 +79884,8 @@ var lucideNames = {
   "lucide-asterisk": "asterisk",
   "LucideAsteriskSquare": "square-asterisk",
   "lucide-asterisk-square": "square-asterisk",
+  "LucideAsterism": "asterism",
+  "lucide-asterism": "asterism",
   "LucideAstroid": "astroid",
   "lucide-astroid": "astroid",
   "LucideAtom": "atom",
@@ -77187,6 +79900,8 @@ var lucideNames = {
   "lucide-audio-lines-x": "audio-lines-x",
   "LucideAudioWaveform": "audio-waveform",
   "lucide-audio-waveform": "audio-waveform",
+  "LucideAvocado": "avocado",
+  "lucide-avocado": "avocado",
   "LucideAward": "award",
   "lucide-award": "award",
   "LucideAxe": "axe",
@@ -77194,10 +79909,14 @@ var lucideNames = {
   "LucideAxis3d": "axis-3d",
   "lucide-axis-3d": "axis-3d",
   "LucideAxis3D": "axis-3d",
+  "LucideAzerbaijaniManat": "azerbaijani-manat",
+  "lucide-azerbaijani-manat": "azerbaijani-manat",
   "LucideBaby": "baby",
   "lucide-baby": "baby",
   "LucideBackpack": "backpack",
   "lucide-backpack": "backpack",
+  "LucideBacon": "bacon",
+  "lucide-bacon": "bacon",
   "LucideBadge": "badge",
   "lucide-badge": "badge",
   "LucideBadgeAlert": "badge-alert",
@@ -77210,6 +79929,8 @@ var lucideNames = {
   "lucide-badge-dollar-sign": "badge-dollar-sign",
   "LucideBadgeEuro": "badge-euro",
   "lucide-badge-euro": "badge-euro",
+  "LucideBadgeExclamationPoint": "badge-alert",
+  "lucide-badge-exclamation-point": "badge-alert",
   "LucideBadgeHelp": "badge-question-mark",
   "lucide-badge-help": "badge-question-mark",
   "LucideBadgeIndianRupee": "badge-indian-rupee",
@@ -77238,8 +79959,12 @@ var lucideNames = {
   "lucide-badge-x": "badge-x",
   "LucideBaggageClaim": "baggage-claim",
   "lucide-baggage-claim": "baggage-claim",
+  "LucideBalcony": "balcony",
+  "lucide-balcony": "balcony",
   "LucideBalloon": "balloon",
   "lucide-balloon": "balloon",
+  "LucideBallWave": "ball-wave",
+  "lucide-ball-wave": "ball-wave",
   "LucideBan": "ban",
   "lucide-ban": "ban",
   "LucideBanana": "banana",
@@ -77276,14 +80001,20 @@ var lucideNames = {
   "lucide-barcode": "barcode",
   "LucideBarrel": "barrel",
   "lucide-barrel": "barrel",
+  "LucideBaseball": "baseball",
+  "lucide-baseball": "baseball",
   "LucideBaseline": "baseline",
   "lucide-baseline": "baseline",
+  "LucideBasketball": "basketball",
+  "lucide-basketball": "basketball",
   "LucideBath": "bath",
   "lucide-bath": "bath",
   "LucideBattery": "battery",
   "lucide-battery": "battery",
   "LucideBatteryCharging": "battery-charging",
   "lucide-battery-charging": "battery-charging",
+  "LucideBatteryExclamationPoint": "battery-warning",
+  "lucide-battery-exclamation-point": "battery-warning",
   "LucideBatteryFull": "battery-full",
   "lucide-battery-full": "battery-full",
   "LucideBatteryLow": "battery-low",
@@ -77294,6 +80025,8 @@ var lucideNames = {
   "lucide-battery-plus": "battery-plus",
   "LucideBatteryWarning": "battery-warning",
   "lucide-battery-warning": "battery-warning",
+  "LucideBeachBall": "beach-ball",
+  "lucide-beach-ball": "beach-ball",
   "LucideBeaker": "beaker",
   "lucide-beaker": "beaker",
   "LucideBean": "bean",
@@ -77314,6 +80047,8 @@ var lucideNames = {
   "lucide-beer": "beer",
   "LucideBeerOff": "beer-off",
   "lucide-beer-off": "beer-off",
+  "LucideBelarusianRuble": "belarusian-ruble",
+  "lucide-belarusian-ruble": "belarusian-ruble",
   "LucideBell": "bell",
   "lucide-bell": "bell",
   "LucideBellCheck": "bell-check",
@@ -77402,6 +80137,8 @@ var lucideNames = {
   "lucide-book-dashed": "book-dashed",
   "LucideBookDown": "book-down",
   "lucide-book-down": "book-down",
+  "LucideBookExclamationPoint": "book-alert",
+  "lucide-book-exclamation-point": "book-alert",
   "LucideBookHeadphones": "book-headphones",
   "lucide-book-headphones": "book-headphones",
   "LucideBookHeart": "book-heart",
@@ -77456,22 +80193,42 @@ var lucideNames = {
   "lucide-boom-box": "boom-box",
   "LucideBot": "bot",
   "lucide-bot": "bot",
+  "LucideBotCheck": "bot-check",
+  "lucide-bot-check": "bot-check",
   "LucideBotMessageSquare": "bot-message-square",
   "lucide-bot-message-square": "bot-message-square",
+  "LucideBotMinus": "bot-minus",
+  "lucide-bot-minus": "bot-minus",
   "LucideBotOff": "bot-off",
   "lucide-bot-off": "bot-off",
+  "LucideBotPlus": "bot-plus",
+  "lucide-bot-plus": "bot-plus",
   "LucideBottleWine": "bottle-wine",
   "lucide-bottle-wine": "bottle-wine",
+  "LucideBotX": "bot-x",
+  "lucide-bot-x": "bot-x",
   "LucideBowArrow": "bow-arrow",
   "lucide-bow-arrow": "bow-arrow",
+  "LucideBowlChopsticks": "bowl-chopsticks",
+  "lucide-bowl-chopsticks": "bowl-chopsticks",
+  "LucideBowling": "bowling",
+  "lucide-bowling": "bowling",
   "LucideBox": "box",
   "lucide-box": "box",
+  "LucideBoxDashed": "box-dashed",
+  "lucide-box-dashed": "box-dashed",
   "LucideBoxes": "boxes",
   "lucide-boxes": "boxes",
+  "LucideBoxesLinked": "boxes-linked",
+  "lucide-boxes-linked": "boxes-linked",
+  "LucideBoxingGlove": "boxing-glove",
+  "lucide-boxing-glove": "boxing-glove",
   "LucideBoxSelect": "square-dashed",
   "lucide-box-select": "square-dashed",
   "LucideBraces": "braces",
   "lucide-braces": "braces",
+  "LucideBracesSigma": "braces-sigma",
+  "lucide-braces-sigma": "braces-sigma",
   "LucideBrackets": "brackets",
   "lucide-brackets": "brackets",
   "LucideBrain": "brain",
@@ -77480,6 +80237,8 @@ var lucideNames = {
   "lucide-brain-circuit": "brain-circuit",
   "LucideBrainCog": "brain-cog",
   "lucide-brain-cog": "brain-cog",
+  "LucideBrainOff": "brain-off",
+  "lucide-brain-off": "brain-off",
   "LucideBrickWall": "brick-wall",
   "lucide-brick-wall": "brick-wall",
   "LucideBrickWallFire": "brick-wall-fire",
@@ -77518,6 +80277,10 @@ var lucideNames = {
   "lucide-bug-off": "bug-off",
   "LucideBugPlay": "bug-play",
   "lucide-bug-play": "bug-play",
+  "LucideBugStop": "bug-stop",
+  "lucide-bug-stop": "bug-stop",
+  "LucideBugX": "bug-x",
+  "lucide-bug-x": "bug-x",
   "LucideBuilding": "building",
   "lucide-building": "building",
   "LucideBuilding2": "building-complex",
@@ -77546,12 +80309,18 @@ var lucideNames = {
   "lucide-calendar-1": "calendar-1",
   "LucideCalendarArrowDown": "calendar-arrow-down",
   "lucide-calendar-arrow-down": "calendar-arrow-down",
+  "LucideCalendarArrowLeft": "calendar-arrow-left",
+  "lucide-calendar-arrow-left": "calendar-arrow-left",
+  "LucideCalendarArrowRight": "calendar-arrow-right",
+  "lucide-calendar-arrow-right": "calendar-arrow-right",
   "LucideCalendarArrowUp": "calendar-arrow-up",
   "lucide-calendar-arrow-up": "calendar-arrow-up",
   "LucideCalendarCheck": "calendar-check",
   "lucide-calendar-check": "calendar-check",
   "LucideCalendarCheck2": "calendar-check-2",
   "lucide-calendar-check-2": "calendar-check-2",
+  "LucideCalendarChevronsLeft": "calendar-chevrons-left",
+  "lucide-calendar-chevrons-left": "calendar-chevrons-left",
   "LucideCalendarChevronsRight": "calendar-chevrons-right",
   "lucide-calendar-chevrons-right": "calendar-chevrons-right",
   "LucideCalendarClock": "calendar-clock",
@@ -77606,6 +80375,8 @@ var lucideNames = {
   "lucide-cannabis-off": "cannabis-off",
   "LucideCanSoda": "can-soda",
   "lucide-can-soda": "can-soda",
+  "LucideCap": "cap",
+  "lucide-cap": "cap",
   "LucideCaptions": "captions",
   "lucide-captions": "captions",
   "LucideCaptionsOff": "captions-off",
@@ -77618,6 +80389,22 @@ var lucideNames = {
   "lucide-car-battery": "car-battery",
   "LucideCardSim": "card-sim",
   "lucide-card-sim": "card-sim",
+  "LucideCaretsFromAxisDashedHorizontal": "carets-from-axis-dashed-horizontal",
+  "lucide-carets-from-axis-dashed-horizontal": "carets-from-axis-dashed-horizontal",
+  "LucideCaretsFromAxisDashedVertical": "carets-from-axis-dashed-vertical",
+  "lucide-carets-from-axis-dashed-vertical": "carets-from-axis-dashed-vertical",
+  "LucideCaretsFromAxisHorizontal": "carets-from-axis-horizontal",
+  "lucide-carets-from-axis-horizontal": "carets-from-axis-horizontal",
+  "LucideCaretsFromAxisVertical": "carets-from-axis-vertical",
+  "lucide-carets-from-axis-vertical": "carets-from-axis-vertical",
+  "LucideCaretsToAxisDashedHorizontal": "triangles-centerline-dashed-horizontal",
+  "lucide-carets-to-axis-dashed-horizontal": "triangles-centerline-dashed-horizontal",
+  "LucideCaretsToAxisDashedVertical": "triangles-centerline-dashed-vertical",
+  "lucide-carets-to-axis-dashed-vertical": "triangles-centerline-dashed-vertical",
+  "LucideCaretsToAxisHorizontal": "carets-to-axis-horizontal",
+  "lucide-carets-to-axis-horizontal": "carets-to-axis-horizontal",
+  "LucideCaretsToAxisVertical": "carets-to-axis-vertical",
+  "lucide-carets-to-axis-vertical": "carets-to-axis-vertical",
   "LucideCarFront": "car-front",
   "lucide-car-front": "car-front",
   "LucideCarrot": "carrot",
@@ -77646,6 +80433,8 @@ var lucideNames = {
   "lucide-cctv": "cctv",
   "LucideCctvOff": "cctv-off",
   "lucide-cctv-off": "cctv-off",
+  "LucideCertificate": "certificate",
+  "lucide-certificate": "certificate",
   "LucideChartArea": "chart-area",
   "lucide-chart-area": "chart-area",
   "LucideChartBar": "chart-bar",
@@ -77658,6 +80447,8 @@ var lucideNames = {
   "lucide-chart-bar-increasing": "chart-bar-increasing",
   "LucideChartBarStacked": "chart-bar-stacked",
   "lucide-chart-bar-stacked": "chart-bar-stacked",
+  "LucideChartBellCurve": "chart-bell-curve",
+  "lucide-chart-bell-curve": "chart-bell-curve",
   "LucideChartCandlestick": "chart-candlestick",
   "lucide-chart-candlestick": "chart-candlestick",
   "LucideChartColumn": "chart-column",
@@ -77688,6 +80479,10 @@ var lucideNames = {
   "lucide-chart-no-axes-gantt": "chart-no-axes-gantt",
   "LucideChartPie": "chart-pie",
   "lucide-chart-pie": "chart-pie",
+  "LucideChartQuadrant": "chart-quadrant",
+  "lucide-chart-quadrant": "chart-quadrant",
+  "LucideChartRadar": "chart-radar",
+  "lucide-chart-radar": "chart-radar",
   "LucideChartScatter": "chart-scatter",
   "lucide-chart-scatter": "chart-scatter",
   "LucideChartSpline": "chart-spline",
@@ -77706,6 +80501,8 @@ var lucideNames = {
   "lucide-check-square": "square-check-big",
   "LucideCheckSquare2": "square-check",
   "lucide-check-square-2": "square-check",
+  "LucideCheese": "cheese",
+  "lucide-cheese": "cheese",
   "LucideChefHat": "chef-hat",
   "lucide-chef-hat": "chef-hat",
   "LucideCherry": "cherry",
@@ -77748,6 +80545,16 @@ var lucideNames = {
   "lucide-chevrons-down": "chevrons-down",
   "LucideChevronsDownUp": "chevrons-down-up",
   "lucide-chevrons-down-up": "chevrons-down-up",
+  "LucideChevronsDownUpOffset": "chevrons-down-up-offset",
+  "lucide-chevrons-down-up-offset": "chevrons-down-up-offset",
+  "LucideChevronsFromAxisDashedHorizontal": "chevrons-from-axis-dashed-horizontal",
+  "lucide-chevrons-from-axis-dashed-horizontal": "chevrons-from-axis-dashed-horizontal",
+  "LucideChevronsFromAxisDashedVertical": "chevrons-from-axis-dashed-vertical",
+  "lucide-chevrons-from-axis-dashed-vertical": "chevrons-from-axis-dashed-vertical",
+  "LucideChevronsFromAxisHorizontal": "chevrons-from-axis-horizontal",
+  "lucide-chevrons-from-axis-horizontal": "chevrons-from-axis-horizontal",
+  "LucideChevronsFromAxisVertical": "chevrons-from-axis-vertical",
+  "lucide-chevrons-from-axis-vertical": "chevrons-from-axis-vertical",
   "LucideChevronsLeft": "chevrons-left",
   "lucide-chevrons-left": "chevrons-left",
   "LucideChevronsLeftRight": "chevrons-left-right",
@@ -77758,6 +80565,16 @@ var lucideNames = {
   "lucide-chevrons-right": "chevrons-right",
   "LucideChevronsRightLeft": "chevrons-right-left",
   "lucide-chevrons-right-left": "chevrons-right-left",
+  "LucideChevronsRightLeftOffset": "chevrons-right-left-offset",
+  "lucide-chevrons-right-left-offset": "chevrons-right-left-offset",
+  "LucideChevronsToAxisDashedHorizontal": "chevrons-to-axis-dashed-horizontal",
+  "lucide-chevrons-to-axis-dashed-horizontal": "chevrons-to-axis-dashed-horizontal",
+  "LucideChevronsToAxisDashedVertical": "chevrons-to-axis-dashed-vertical",
+  "lucide-chevrons-to-axis-dashed-vertical": "chevrons-to-axis-dashed-vertical",
+  "LucideChevronsToAxisHorizontal": "chevrons-to-axis-horizontal",
+  "lucide-chevrons-to-axis-horizontal": "chevrons-to-axis-horizontal",
+  "LucideChevronsToAxisVertical": "chevrons-to-axis-vertical",
+  "lucide-chevrons-to-axis-vertical": "chevrons-to-axis-vertical",
   "LucideChevronsUp": "chevrons-up",
   "lucide-chevrons-up": "chevrons-up",
   "LucideChevronsUpDown": "chevrons-up-down",
@@ -77768,18 +80585,26 @@ var lucideNames = {
   "lucide-chevron-up-circle": "circle-chevron-up",
   "LucideChevronUpSquare": "square-chevron-up",
   "lucide-chevron-up-square": "square-chevron-up",
+  "LucideChocolateBar": "chocolate-bar",
+  "lucide-chocolate-bar": "chocolate-bar",
   "LucideChurch": "church",
   "lucide-church": "church",
   "LucideCigarette": "cigarette",
   "lucide-cigarette": "cigarette",
   "LucideCigaretteOff": "cigarette-off",
   "lucide-cigarette-off": "cigarette-off",
+  "LucideCinema": "cinema",
+  "lucide-cinema": "cinema",
   "LucideCircle": "circle",
   "lucide-circle": "circle",
   "LucideCircleAlert": "circle-alert",
   "lucide-circle-alert": "circle-alert",
   "LucideCircleArrowDown": "circle-arrow-down",
   "lucide-circle-arrow-down": "circle-arrow-down",
+  "LucideCircleArrowDownLeftExit": "circle-arrow-out-down-left",
+  "lucide-circle-arrow-down-left-exit": "circle-arrow-out-down-left",
+  "LucideCircleArrowDownRightExit": "circle-arrow-out-down-right",
+  "lucide-circle-arrow-down-right-exit": "circle-arrow-out-down-right",
   "LucideCircleArrowLeft": "circle-arrow-left",
   "lucide-circle-arrow-left": "circle-arrow-left",
   "LucideCircleArrowOutDownLeft": "circle-arrow-out-down-left",
@@ -77794,6 +80619,12 @@ var lucideNames = {
   "lucide-circle-arrow-right": "circle-arrow-right",
   "LucideCircleArrowUp": "circle-arrow-up",
   "lucide-circle-arrow-up": "circle-arrow-up",
+  "LucideCircleArrowUpLeftExit": "circle-arrow-out-up-left",
+  "lucide-circle-arrow-up-left-exit": "circle-arrow-out-up-left",
+  "LucideCircleArrowUpRightExit": "circle-arrow-out-up-right",
+  "lucide-circle-arrow-up-right-exit": "circle-arrow-out-up-right",
+  "LucideCircleBounce": "circle-bounce",
+  "lucide-circle-bounce": "circle-bounce",
   "LucideCircleCheck": "circle-check",
   "lucide-circle-check": "circle-check",
   "LucideCircleCheckBig": "circle-check-big",
@@ -77804,6 +80635,14 @@ var lucideNames = {
   "lucide-circle-chevron-left": "circle-chevron-left",
   "LucideCircleChevronRight": "circle-chevron-right",
   "lucide-circle-chevron-right": "circle-chevron-right",
+  "LucideCircleChevronsDown": "circle-chevrons-down",
+  "lucide-circle-chevrons-down": "circle-chevrons-down",
+  "LucideCircleChevronsLeft": "circle-chevrons-left",
+  "lucide-circle-chevrons-left": "circle-chevrons-left",
+  "LucideCircleChevronsRight": "circle-chevrons-right",
+  "lucide-circle-chevrons-right": "circle-chevrons-right",
+  "LucideCircleChevronsUp": "circle-chevrons-up",
+  "lucide-circle-chevrons-up": "circle-chevrons-up",
   "LucideCircleChevronUp": "circle-chevron-up",
   "lucide-circle-chevron-up": "circle-chevron-up",
   "LucideCircleDashed": "circle-dashed",
@@ -77824,14 +80663,76 @@ var lucideNames = {
   "lucide-circle-equal": "circle-equal",
   "LucideCircleEuro": "circle-euro",
   "lucide-circle-euro": "circle-euro",
+  "LucideCircleExclamationPoint": "circle-alert",
+  "lucide-circle-exclamation-point": "circle-alert",
   "LucideCircleFadingArrowUp": "circle-fading-arrow-up",
   "lucide-circle-fading-arrow-up": "circle-fading-arrow-up",
+  "LucideCircleFadingCheck": "circle-fading-check",
+  "lucide-circle-fading-check": "circle-fading-check",
+  "LucideCircleFadingPlay": "circle-fading-play",
+  "lucide-circle-fading-play": "circle-fading-play",
   "LucideCircleFadingPlus": "circle-fading-plus",
   "lucide-circle-fading-plus": "circle-fading-plus",
   "LucideCircleGauge": "circle-gauge",
   "lucide-circle-gauge": "circle-gauge",
   "LucideCircleHelp": "circle-help",
   "lucide-circle-help": "circle-help",
+  "LucideCircleLetterA": "circle-letter-a",
+  "lucide-circle-letter-a": "circle-letter-a",
+  "LucideCircleLetterB": "circle-letter-b",
+  "lucide-circle-letter-b": "circle-letter-b",
+  "LucideCircleLetterC": "copyright",
+  "lucide-circle-letter-c": "copyright",
+  "LucideCircleLetterD": "circle-letter-d",
+  "lucide-circle-letter-d": "circle-letter-d",
+  "LucideCircleLetterE": "circle-letter-e",
+  "lucide-circle-letter-e": "circle-letter-e",
+  "LucideCircleLetterF": "circle-letter-f",
+  "lucide-circle-letter-f": "circle-letter-f",
+  "LucideCircleLetterG": "circle-letter-g",
+  "lucide-circle-letter-g": "circle-letter-g",
+  "LucideCircleLetterH": "circle-letter-h",
+  "lucide-circle-letter-h": "circle-letter-h",
+  "LucideCircleLetterI": "circle-letter-i",
+  "lucide-circle-letter-i": "circle-letter-i",
+  "LucideCircleLetterJ": "circle-letter-j",
+  "lucide-circle-letter-j": "circle-letter-j",
+  "LucideCircleLetterK": "circle-letter-k",
+  "lucide-circle-letter-k": "circle-letter-k",
+  "LucideCircleLetterL": "circle-letter-l",
+  "lucide-circle-letter-l": "circle-letter-l",
+  "LucideCircleLetterM": "circle-letter-m",
+  "lucide-circle-letter-m": "circle-letter-m",
+  "LucideCircleLetterN": "circle-letter-n",
+  "lucide-circle-letter-n": "circle-letter-n",
+  "LucideCircleLetterO": "circle-letter-o",
+  "lucide-circle-letter-o": "circle-letter-o",
+  "LucideCircleLetterP": "circle-parking",
+  "lucide-circle-letter-p": "circle-parking",
+  "LucideCircleLetterPOff": "circle-parking-off",
+  "lucide-circle-letter-p-off": "circle-parking-off",
+  "LucideCircleLetterQ": "circle-letter-q",
+  "lucide-circle-letter-q": "circle-letter-q",
+  "LucideCircleLetterR": "circle-letter-r",
+  "lucide-circle-letter-r": "circle-letter-r",
+  "LucideCircleLetterS": "circle-letter-s",
+  "lucide-circle-letter-s": "circle-letter-s",
+  "LucideCircleLetterT": "circle-letter-t",
+  "lucide-circle-letter-t": "circle-letter-t",
+  "LucideCircleLetterU": "circle-letter-u",
+  "lucide-circle-letter-u": "circle-letter-u",
+  "LucideCircleLetterV": "circle-letter-v",
+  "lucide-circle-letter-v": "circle-letter-v",
+  "LucideCircleLetterW": "circle-letter-w",
+  "lucide-circle-letter-w": "circle-letter-w",
+  "LucideCircleLetterX": "circle-letter-x",
+  "lucide-circle-letter-x": "circle-letter-x",
+  "LucideCircleLetterY": "circle-letter-y",
+  "lucide-circle-letter-y": "circle-letter-y",
+  "LucideCircleLetterZ": "circle-letter-z",
+  "lucide-circle-letter-z": "circle-letter-z",
+  "LucideCircleList": "circle-list",
+  "lucide-circle-list": "circle-list",
   "LucideCircleMinus": "circle-minus",
   "lucide-circle-minus": "circle-minus",
   "LucideCircleOff": "circle-off",
@@ -77844,6 +80745,8 @@ var lucideNames = {
   "lucide-circle-pause": "circle-pause",
   "LucideCirclePercent": "circle-percent",
   "lucide-circle-percent": "circle-percent",
+  "LucideCirclePersonArmsSpread": "circle-person-arms-spread",
+  "lucide-circle-person-arms-spread": "circle-person-arms-spread",
   "LucideCirclePile": "circle-pile",
   "lucide-circle-pile": "circle-pile",
   "LucideCirclePlay": "circle-play",
@@ -77864,6 +80767,8 @@ var lucideNames = {
   "lucide-circle-slashed": "circle-slash-2",
   "LucideCircleSmall": "circle-small",
   "lucide-circle-small": "circle-small",
+  "LucideCircleSpeedLines": "circle-speed-lines",
+  "lucide-circle-speed-lines": "circle-speed-lines",
   "LucideCircleStar": "circle-star",
   "lucide-circle-star": "circle-star",
   "LucideCircleStop": "circle-stop",
@@ -77952,6 +80857,8 @@ var lucideNames = {
   "lucide-clock-arrow-up": "clock-arrow-up",
   "LucideClockCheck": "clock-check",
   "lucide-clock-check": "clock-check",
+  "LucideClockExclamationPoint": "clock-alert",
+  "lucide-clock-exclamation-point": "clock-alert",
   "LucideClockFading": "clock-fading",
   "lucide-clock-fading": "clock-fading",
   "LucideClockPlus": "clock-plus",
@@ -77972,6 +80879,8 @@ var lucideNames = {
   "lucide-cloud-download": "cloud-download",
   "LucideCloudDrizzle": "cloud-drizzle",
   "lucide-cloud-drizzle": "cloud-drizzle",
+  "LucideCloudExclamationPoint": "cloud-alert",
+  "lucide-cloud-exclamation-point": "cloud-alert",
   "LucideCloudFog": "cloud-fog",
   "lucide-cloud-fog": "cloud-fog",
   "LucideCloudHail": "cloud-hail",
@@ -78022,6 +80931,10 @@ var lucideNames = {
   "lucide-columns": "columns-2",
   "LucideColumns2": "columns-2",
   "lucide-columns-2": "columns-2",
+  "LucideColumns2PlusLeft": "columns-2-plus-left",
+  "lucide-columns-2-plus-left": "columns-2-plus-left",
+  "LucideColumns2PlusRight": "columns-2-plus-right",
+  "lucide-columns-2-plus-right": "columns-2-plus-right",
   "LucideColumns3": "columns-3",
   "lucide-columns-3": "columns-3",
   "LucideColumns3Cog": "columns-3-cog",
@@ -78094,6 +81007,8 @@ var lucideNames = {
   "lucide-corner-up-right": "corner-up-right",
   "LucideCpu": "cpu",
   "lucide-cpu": "cpu",
+  "LucideCpuAi": "cpu-ai",
+  "lucide-cpu-ai": "cpu-ai",
   "LucideCreativeCommons": "creative-commons",
   "lucide-creative-commons": "creative-commons",
   "LucideCreditCard": "credit-card",
@@ -78142,6 +81057,8 @@ var lucideNames = {
   "lucide-database-backup": "database-backup",
   "LucideDatabaseCheck": "database-check",
   "lucide-database-check": "database-check",
+  "LucideDatabaseCog": "database-cog",
+  "lucide-database-cog": "database-cog",
   "LucideDatabaseMinus": "database-minus",
   "lucide-database-minus": "database-minus",
   "LucideDatabasePlus": "database-plus",
@@ -78160,6 +81077,12 @@ var lucideNames = {
   "lucide-delete": "delete",
   "LucideDessert": "dessert",
   "lucide-dessert": "dessert",
+  "LucideDiagramFlowHorizontal": "diagram-flow-horizontal",
+  "lucide-diagram-flow-horizontal": "diagram-flow-horizontal",
+  "LucideDiagramFlowVertical": "diagram-flow-vertical",
+  "lucide-diagram-flow-vertical": "diagram-flow-vertical",
+  "LucideDiagramSankey": "diagram-sankey",
+  "lucide-diagram-sankey": "diagram-sankey",
   "LucideDiameter": "diameter",
   "lucide-diameter": "diameter",
   "LucideDiamond": "diamond",
@@ -78194,6 +81117,8 @@ var lucideNames = {
   "lucide-disc-3": "disc-3",
   "LucideDiscAlbum": "disc-album",
   "lucide-disc-album": "disc-album",
+  "LucideDisplayPort": "display-port",
+  "lucide-display-port": "display-port",
   "LucideDivide": "divide",
   "lucide-divide": "divide",
   "LucideDivideCircle": "circle-divide",
@@ -78208,6 +81133,8 @@ var lucideNames = {
   "lucide-dock": "dock",
   "LucideDog": "dog",
   "lucide-dog": "dog",
+  "LucideDoghouse": "doghouse",
+  "lucide-doghouse": "doghouse",
   "LucideDollarSign": "dollar-sign",
   "lucide-dollar-sign": "dollar-sign",
   "LucideDome": "dome",
@@ -78256,6 +81183,10 @@ var lucideNames = {
   "lucide-dumbbell": "dumbbell",
   "LucideEar": "ear",
   "lucide-ear": "ear",
+  "LucideEarbuds": "earbuds",
+  "lucide-earbuds": "earbuds",
+  "LucideEarbudsOff": "earbuds-off",
+  "lucide-earbuds-off": "earbuds-off",
   "LucideEarOff": "ear-off",
   "lucide-ear-off": "ear-off",
   "LucideEarth": "earth",
@@ -78276,14 +81207,22 @@ var lucideNames = {
   "lucide-egg-fried": "egg-fried",
   "LucideEggOff": "egg-off",
   "lucide-egg-off": "egg-off",
+  "LucideEighthNote": "music-2",
+  "lucide-eighth-note": "music-2",
+  "LucideEighthNotes": "music",
+  "lucide-eighth-notes": "music",
   "LucideEject": "eject",
   "lucide-eject": "eject",
+  "LucideElevator": "elevator",
+  "lucide-elevator": "elevator",
   "LucideEllipse": "ellipse",
   "lucide-ellipse": "ellipse",
   "LucideEllipsis": "ellipsis",
   "lucide-ellipsis": "ellipsis",
   "LucideEllipsisVertical": "ellipsis-vertical",
   "lucide-ellipsis-vertical": "ellipsis-vertical",
+  "LucideEmiratiDirham": "emirati-dirham",
+  "lucide-emirati-dirham": "emirati-dirham",
   "LucideEngine": "engine",
   "lucide-engine": "engine",
   "LucideEqual": "equal",
@@ -78304,6 +81243,8 @@ var lucideNames = {
   "lucide-euro": "euro",
   "LucideEvCharger": "ev-charger",
   "lucide-ev-charger": "ev-charger",
+  "LucideExclamationMark": "exclamation-mark",
+  "lucide-exclamation-mark": "exclamation-mark",
   "LucideExpand": "expand",
   "lucide-expand": "expand",
   "LucideExternalLink": "external-link",
@@ -78395,6 +81336,8 @@ var lucideNames = {
   "lucide-file-cog": "file-cog",
   "LucideFileCog2": "file-cog",
   "lucide-file-cog-2": "file-cog",
+  "LucideFileDatabase": "file-database",
+  "lucide-file-database": "file-database",
   "LucideFileDiff": "file-diff",
   "lucide-file-diff": "file-diff",
   "LucideFileDigit": "file-digit",
@@ -78481,6 +81424,8 @@ var lucideNames = {
   "lucide-file-terminal": "file-terminal",
   "LucideFileText": "file-text",
   "lucide-file-text": "file-text",
+  "LucideFileTextSparkles": "file-text-sparkles",
+  "lucide-file-text-sparkles": "file-text-sparkles",
   "LucideFileType": "file-type",
   "lucide-file-type": "file-type",
   "LucideFileType2": "file-type-corner",
@@ -78607,6 +81552,8 @@ var lucideNames = {
   "lucide-folder-lock": "folder-lock",
   "LucideFolderMinus": "folder-minus",
   "lucide-folder-minus": "folder-minus",
+  "LucideFolderNetwork": "folder-network",
+  "lucide-folder-network": "folder-network",
   "LucideFolderOpen": "folder-open",
   "lucide-folder-open": "folder-open",
   "LucideFolderOpenDot": "folder-open-dot",
@@ -78617,6 +81564,8 @@ var lucideNames = {
   "lucide-folder-pen": "folder-pen",
   "LucideFolderPlus": "folder-plus",
   "lucide-folder-plus": "folder-plus",
+  "LucideFolderPlusCorner": "folder-plus-corner",
+  "lucide-folder-plus-corner": "folder-plus-corner",
   "LucideFolderRoot": "folder-root",
   "lucide-folder-root": "folder-root",
   "LucideFolders": "folders",
@@ -78633,12 +81582,20 @@ var lucideNames = {
   "lucide-folder-tree": "folder-tree",
   "LucideFolderUp": "folder-up",
   "lucide-folder-up": "folder-up",
+  "LucideFolderUser": "folder-user",
+  "lucide-folder-user": "folder-user",
+  "LucideFolderUsers": "folder-users",
+  "lucide-folder-users": "folder-users",
   "LucideFolderX": "folder-x",
   "lucide-folder-x": "folder-x",
   "LucideFoldHorizontal": "fold-horizontal",
   "lucide-fold-horizontal": "fold-horizontal",
   "LucideFoldVertical": "fold-vertical",
   "lucide-fold-vertical": "fold-vertical",
+  "LucideFootball": "football",
+  "lucide-football": "football",
+  "LucideFootballHelmet": "football-helmet",
+  "lucide-football-helmet": "football-helmet",
   "LucideFootprints": "footprints",
   "lucide-footprints": "footprints",
   "LucideForkKnife": "utensils",
@@ -78757,18 +81714,26 @@ var lucideNames = {
   "lucide-globe": "globe",
   "LucideGlobe2": "earth",
   "lucide-globe-2": "earth",
+  "LucideGlobeBan": "globe-ban",
+  "lucide-globe-ban": "globe-ban",
   "LucideGlobeCheck": "globe-check",
   "lucide-globe-check": "globe-check",
+  "LucideGlobeClock": "globe-clock",
+  "lucide-globe-clock": "globe-clock",
   "LucideGlobeCode": "globe-code",
   "lucide-globe-code": "globe-code",
   "LucideGlobeLock": "globe-lock",
   "lucide-globe-lock": "globe-lock",
   "LucideGlobeOff": "globe-off",
   "lucide-globe-off": "globe-off",
+  "LucideGlobePlus": "globe-plus",
+  "lucide-globe-plus": "globe-plus",
   "LucideGlobeX": "globe-x",
   "lucide-globe-x": "globe-x",
   "LucideGoal": "goal",
   "lucide-goal": "goal",
+  "LucideGolfBall": "golf-ball",
+  "lucide-golf-ball": "golf-ball",
   "LucideGpu": "gpu",
   "lucide-gpu": "gpu",
   "LucideGrab": "hand-grab",
@@ -78777,6 +81742,14 @@ var lucideNames = {
   "lucide-graduation-cap": "graduation-cap",
   "LucideGrape": "grape",
   "lucide-grape": "grape",
+  "LucideGraphHub": "graph-hub",
+  "lucide-graph-hub": "graph-hub",
+  "LucideGraphPath": "graph-path",
+  "lucide-graph-path": "graph-path",
+  "LucideGraphRing": "graph-ring",
+  "lucide-graph-ring": "graph-ring",
+  "LucideGraphStar": "graph-star",
+  "lucide-graph-star": "graph-star",
   "LucideGrid": "grid-3-x-3",
   "lucide-grid": "grid-3-x-3",
   "LucideGrid2x2": "grid-2-x-2",
@@ -78797,10 +81770,22 @@ var lucideNames = {
   "lucide-grid-2-x2-x": "grid-2-x-2-x",
   "LucideGrid3x2": "grid-3-x-2",
   "lucide-grid-3-x-2": "grid-3-x-2",
+  "LucideGrid3X2": "grid-3-x-2",
+  "lucide-grid-3-x2": "grid-3-x-2",
   "LucideGrid3x3": "grid-3-x-3",
   "lucide-grid-3-x-3": "grid-3-x-3",
   "LucideGrid3X3": "grid-3-x-3",
   "lucide-grid-3-x3": "grid-3-x-3",
+  "LucideGrid3x3Off": "grid-3-x-3-off",
+  "lucide-grid-3-x-3-off": "grid-3-x-3-off",
+  "LucideGrid3X3Off": "grid-3-x-3-off",
+  "lucide-grid-3-x3-off": "grid-3-x-3-off",
+  "LucideGridLines": "grid-lines",
+  "lucide-grid-lines": "grid-lines",
+  "LucideGridLinesHorizontal": "grid-lines-horizontal",
+  "lucide-grid-lines-horizontal": "grid-lines-horizontal",
+  "LucideGridLinesVertical": "grid-lines-vertical",
+  "lucide-grid-lines-vertical": "grid-lines-vertical",
   "LucideGrip": "grip",
   "lucide-grip": "grip",
   "LucideGripHorizontal": "grip-horizontal",
@@ -78813,6 +81798,10 @@ var lucideNames = {
   "lucide-group": "group",
   "LucideGuitar": "guitar",
   "lucide-guitar": "guitar",
+  "LucideGuitarElectric": "guitar-electric",
+  "lucide-guitar-electric": "guitar-electric",
+  "LucideHalfNote": "music-3",
+  "lucide-half-note": "music-3",
   "LucideHam": "ham",
   "lucide-ham": "ham",
   "LucideHamburger": "hamburger",
@@ -78839,8 +81828,12 @@ var lucideNames = {
   "lucide-hand-metal": "hand-metal",
   "LucideHandPlatter": "hand-platter",
   "lucide-hand-platter": "hand-platter",
+  "LucideHandsFolded": "hands-folded",
+  "lucide-hands-folded": "hands-folded",
   "LucideHandshake": "handshake",
   "lucide-handshake": "handshake",
+  "LucideHandTruck": "hand-truck",
+  "lucide-hand-truck": "hand-truck",
   "LucideHardDrive": "hard-drive",
   "lucide-hard-drive": "hard-drive",
   "LucideHardDriveDownload": "hard-drive-download",
@@ -78911,6 +81904,10 @@ var lucideNames = {
   "lucide-hiking-stick": "hiking-stick",
   "LucideHistory": "history",
   "lucide-history": "history",
+  "LucideHockeyStick": "hockey-stick",
+  "lucide-hockey-stick": "hockey-stick",
+  "LucideHole": "hole",
+  "lucide-hole": "hole",
   "LucideHome": "home",
   "lucide-home": "home",
   "LucideHop": "hop",
@@ -78919,6 +81916,8 @@ var lucideNames = {
   "lucide-hop-off": "hop-off",
   "LucideHospital": "hospital",
   "lucide-hospital": "hospital",
+  "LucideHotAirBalloon": "hot-air-balloon",
+  "lucide-hot-air-balloon": "hot-air-balloon",
   "LucideHotel": "hotel",
   "lucide-hotel": "hotel",
   "LucideHourglass": "hourglass",
@@ -78927,6 +81926,10 @@ var lucideNames = {
   "lucide-hourglass-cog": "hourglass-cog",
   "LucideHouse": "home",
   "lucide-house": "home",
+  "LucideHouseArrowLeft": "house-arrow-left",
+  "lucide-house-arrow-left": "house-arrow-left",
+  "LucideHouseArrowRight": "house-arrow-right",
+  "lucide-house-arrow-right": "house-arrow-right",
   "LucideHouseCog": "house-cog",
   "lucide-house-cog": "house-cog",
   "LucideHouseHeart": "house-heart",
@@ -78935,6 +81938,8 @@ var lucideNames = {
   "lucide-house-plug": "house-plug",
   "LucideHousePlus": "house-plus",
   "lucide-house-plus": "house-plus",
+  "LucideHousePlusCenter": "house-plus-center",
+  "lucide-house-plus-center": "house-plus-center",
   "LucideHouses": "houses",
   "lucide-houses": "houses",
   "LucideHouseWifi": "house-wifi",
@@ -78947,6 +81952,10 @@ var lucideNames = {
   "lucide-ice-cream-bowl": "ice-cream-bowl",
   "LucideIceCreamCone": "ice-cream-cone",
   "lucide-ice-cream-cone": "ice-cream-cone",
+  "LucideIceHockey": "hockey-stick",
+  "lucide-ice-hockey": "hockey-stick",
+  "LucideIceSkate": "ice-skate",
+  "lucide-ice-skate": "ice-skate",
   "LucideIdCard": "id-card",
   "lucide-id-card": "id-card",
   "LucideIdCardLanyard": "id-card-lanyard",
@@ -78965,6 +81974,8 @@ var lucideNames = {
   "lucide-image-plus": "image-plus",
   "LucideImages": "images",
   "lucide-images": "images",
+  "LucideImageSparkles": "image-sparkles",
+  "lucide-image-sparkles": "image-sparkles",
   "LucideImageUp": "image-up",
   "lucide-image-up": "image-up",
   "LucideImageUpscale": "image-upscale",
@@ -78997,6 +82008,8 @@ var lucideNames = {
   "lucide-iteration-cw": "iteration-cw",
   "LucideIvBag": "iv-bag",
   "lucide-iv-bag": "iv-bag",
+  "LucideJacket": "jacket",
+  "lucide-jacket": "jacket",
   "LucideJapaneseYen": "japanese-yen",
   "lucide-japanese-yen": "japanese-yen",
   "LucideJoystick": "joystick",
@@ -79051,6 +82064,8 @@ var lucideNames = {
   "lucide-laptop-minimal": "laptop-minimal",
   "LucideLaptopMinimalCheck": "laptop-minimal-check",
   "lucide-laptop-minimal-check": "laptop-minimal-check",
+  "LucideLaser": "laser",
+  "lucide-laser": "laser",
   "LucideLasso": "lasso",
   "lucide-lasso": "lasso",
   "LucideLassoSelect": "lasso-select",
@@ -79089,6 +82104,8 @@ var lucideNames = {
   "lucide-layout-grid": "layout-grid",
   "LucideLayoutGridCircles": "layout-grid-circles",
   "lucide-layout-grid-circles": "layout-grid-circles",
+  "LucideLayoutGridPlus": "layout-grid-plus",
+  "lucide-layout-grid-plus": "layout-grid-plus",
   "LucideLayoutList": "layout-list",
   "lucide-layout-list": "layout-list",
   "LucideLayoutPanelLeft": "layout-panel-left",
@@ -79109,10 +82126,64 @@ var lucideNames = {
   "lucide-lens-concave": "lens-concave",
   "LucideLensConvex": "lens-convex",
   "lucide-lens-convex": "lens-convex",
+  "LucideLetterA": "letter-a",
+  "lucide-letter-a": "letter-a",
+  "LucideLetterB": "bold",
+  "lucide-letter-b": "bold",
+  "LucideLetterC": "letter-c",
+  "lucide-letter-c": "letter-c",
+  "LucideLetterD": "letter-d",
+  "lucide-letter-d": "letter-d",
+  "LucideLetterE": "letter-e",
+  "lucide-letter-e": "letter-e",
+  "LucideLetterF": "letter-f",
+  "lucide-letter-f": "letter-f",
+  "LucideLetterG": "letter-g",
+  "lucide-letter-g": "letter-g",
+  "LucideLetterH": "heading",
+  "lucide-letter-h": "heading",
+  "LucideLetterI": "letter-i",
+  "lucide-letter-i": "letter-i",
+  "LucideLetterJ": "letter-j",
+  "lucide-letter-j": "letter-j",
+  "LucideLetterK": "letter-k",
+  "lucide-letter-k": "letter-k",
+  "LucideLetterL": "letter-l",
+  "lucide-letter-l": "letter-l",
+  "LucideLetterM": "letter-m",
+  "lucide-letter-m": "letter-m",
+  "LucideLetterN": "letter-n",
+  "lucide-letter-n": "letter-n",
+  "LucideLetterO": "letter-o",
+  "lucide-letter-o": "letter-o",
+  "LucideLetterP": "letter-p",
+  "lucide-letter-p": "letter-p",
+  "LucideLetterQ": "letter-q",
+  "lucide-letter-q": "letter-q",
+  "LucideLetterR": "letter-r",
+  "lucide-letter-r": "letter-r",
   "LucideLetters": "letters",
   "lucide-letters": "letters",
+  "LucideLetterS": "letter-s",
+  "lucide-letter-s": "letter-s",
+  "LucideLetterSpacing": "letter-spacing",
+  "lucide-letter-spacing": "letter-spacing",
+  "LucideLetterT": "letter-t",
+  "lucide-letter-t": "letter-t",
   "LucideLetterText": "text-initial",
   "lucide-letter-text": "text-initial",
+  "LucideLetterU": "letter-u",
+  "lucide-letter-u": "letter-u",
+  "LucideLetterV": "letter-v",
+  "lucide-letter-v": "letter-v",
+  "LucideLetterW": "letter-w",
+  "lucide-letter-w": "letter-w",
+  "LucideLetterX": "letter-x",
+  "lucide-letter-x": "letter-x",
+  "LucideLetterY": "letter-y",
+  "lucide-letter-y": "letter-y",
+  "LucideLetterZ": "letter-z",
+  "lucide-letter-z": "letter-z",
   "LucideLibrary": "library",
   "lucide-library": "library",
   "LucideLibraryBig": "library-big",
@@ -79139,6 +82210,8 @@ var lucideNames = {
   "lucide-line-dot-right-horizontal": "line-dot-right-horizontal",
   "LucideLineDotTopVertical": "line-dot-top-vertical",
   "lucide-line-dot-top-vertical": "line-dot-top-vertical",
+  "LucideLineHeight": "line-height",
+  "lucide-line-height": "line-height",
   "LucideLineSquiggle": "line-squiggle",
   "lucide-line-squiggle": "line-squiggle",
   "LucideLineStyle": "line-style",
@@ -79149,6 +82222,18 @@ var lucideNames = {
   "lucide-link-2": "link-2",
   "LucideLink2Off": "link-2-off",
   "lucide-link-2-off": "link-2-off",
+  "LucideLinkBroken": "unlink",
+  "lucide-link-broken": "unlink",
+  "LucideLinkHorizontal": "link-2",
+  "lucide-link-horizontal": "link-2",
+  "LucideLinkHorizontalBroken": "unlink-2",
+  "lucide-link-horizontal-broken": "unlink-2",
+  "LucideLinkHorizontalOff": "link-2-off",
+  "lucide-link-horizontal-off": "link-2-off",
+  "LucideLinkInterlocked": "link-interlocked",
+  "lucide-link-interlocked": "link-interlocked",
+  "LucideLinkOff": "link-off",
+  "lucide-link-off": "link-off",
   "LucideList": "list",
   "lucide-list": "list",
   "LucideListCheck": "list-check",
@@ -79197,6 +82282,8 @@ var lucideNames = {
   "lucide-list-video": "list-video",
   "LucideListX": "list-x",
   "lucide-list-x": "list-x",
+  "LucideListXCorner": "list-x-corner",
+  "lucide-list-x-corner": "list-x-corner",
   "LucideLoader": "loader",
   "lucide-loader": "loader",
   "LucideLoader2": "loader-circle",
@@ -79235,6 +82322,8 @@ var lucideNames = {
   "lucide-magnet": "magnet",
   "LucideMail": "mail",
   "lucide-mail": "mail",
+  "LucideMailAlert": "mail-warning",
+  "lucide-mail-alert": "mail-warning",
   "LucideMailBadge": "mail-badge",
   "lucide-mail-badge": "mail-badge",
   "LucideMailbox": "mailbox",
@@ -79245,6 +82334,8 @@ var lucideNames = {
   "lucide-mail-clock": "mail-clock",
   "LucideMailDot": "mail-dot",
   "lucide-mail-dot": "mail-dot",
+  "LucideMailExclamationPoint": "mail-warning",
+  "lucide-mail-exclamation-point": "mail-warning",
   "LucideMailMinus": "mail-minus",
   "lucide-mail-minus": "mail-minus",
   "LucideMailOpen": "mail-open",
@@ -79261,10 +82352,14 @@ var lucideNames = {
   "lucide-mails": "mails",
   "LucideMailSearch": "mail-search",
   "lucide-mail-search": "mail-search",
+  "LucideMailSend": "mail-send",
+  "lucide-mail-send": "mail-send",
   "LucideMailWarning": "mail-warning",
   "lucide-mail-warning": "mail-warning",
   "LucideMailX": "mail-x",
   "lucide-mail-x": "mail-x",
+  "LucideMango": "mango",
+  "lucide-mango": "mango",
   "LucideMap": "map",
   "lucide-map": "map",
   "LucideMapMinus": "map-minus",
@@ -79299,6 +82394,20 @@ var lucideNames = {
   "lucide-map-pin-x-inside": "map-pin-x-inside",
   "LucideMapPlus": "map-plus",
   "lucide-map-plus": "map-plus",
+  "LucideMargin": "margin",
+  "lucide-margin": "margin",
+  "LucideMarginBottom": "margin-bottom",
+  "lucide-margin-bottom": "margin-bottom",
+  "LucideMarginHorizontal": "margin-horizontal",
+  "lucide-margin-horizontal": "margin-horizontal",
+  "LucideMarginLeft": "margin-left",
+  "lucide-margin-left": "margin-left",
+  "LucideMarginRight": "margin-right",
+  "lucide-margin-right": "margin-right",
+  "LucideMarginTop": "margin-top",
+  "lucide-margin-top": "margin-top",
+  "LucideMarginVertical": "margin-vertical",
+  "lucide-margin-vertical": "margin-vertical",
   "LucideMars": "mars",
   "lucide-mars": "mars",
   "LucideMarsStroke": "mars-stroke",
@@ -79327,6 +82436,8 @@ var lucideNames = {
   "lucide-merge": "merge",
   "LucideMessageCircle": "message-circle",
   "lucide-message-circle": "message-circle",
+  "LucideMessageCircleAlert": "message-circle-warning",
+  "lucide-message-circle-alert": "message-circle-warning",
   "LucideMessageCircleCheck": "message-circle-check",
   "lucide-message-circle-check": "message-circle-check",
   "LucideMessageCircleCode": "message-circle-code",
@@ -79335,6 +82446,8 @@ var lucideNames = {
   "lucide-message-circle-dashed": "message-circle-dashed",
   "LucideMessageCircleDashedCheck": "message-circle-dashed-check",
   "lucide-message-circle-dashed-check": "message-circle-dashed-check",
+  "LucideMessageCircleExclamationPoint": "message-circle-warning",
+  "lucide-message-circle-exclamation-point": "message-circle-warning",
   "LucideMessageCircleHeart": "message-circle-heart",
   "lucide-message-circle-heart": "message-circle-heart",
   "LucideMessageCircleMore": "message-circle-more",
@@ -79349,6 +82462,8 @@ var lucideNames = {
   "lucide-message-circle-question-mark": "message-circle-question",
   "LucideMessageCircleReply": "message-circle-reply",
   "lucide-message-circle-reply": "message-circle-reply",
+  "LucideMessageCircleText": "message-circle-text",
+  "lucide-message-circle-text": "message-circle-text",
   "LucideMessageCircleWarning": "message-circle-warning",
   "lucide-message-circle-warning": "message-circle-warning",
   "LucideMessageCircleX": "message-circle-x",
@@ -79357,6 +82472,8 @@ var lucideNames = {
   "lucide-messages-circle": "messages-circle",
   "LucideMessageSquare": "message-square",
   "lucide-message-square": "message-square",
+  "LucideMessageSquareAlert": "message-square-warning",
+  "lucide-message-square-alert": "message-square-warning",
   "LucideMessageSquareCheck": "message-square-check",
   "lucide-message-square-check": "message-square-check",
   "LucideMessageSquareCode": "message-square-code",
@@ -79367,6 +82484,8 @@ var lucideNames = {
   "lucide-message-square-diff": "message-square-diff",
   "LucideMessageSquareDot": "message-square-dot",
   "lucide-message-square-dot": "message-square-dot",
+  "LucideMessageSquareExclamationPoint": "message-square-warning",
+  "lucide-message-square-exclamation-point": "message-square-warning",
   "LucideMessageSquareHeart": "message-square-heart",
   "lucide-message-square-heart": "message-square-heart",
   "LucideMessageSquareLock": "message-square-lock",
@@ -79435,6 +82554,8 @@ var lucideNames = {
   "lucide-mirror-round": "mirror-round",
   "LucideMonitor": "monitor",
   "lucide-monitor": "monitor",
+  "LucideMonitorActivity": "monitor-activity",
+  "lucide-monitor-activity": "monitor-activity",
   "LucideMonitorCheck": "monitor-check",
   "lucide-monitor-check": "monitor-check",
   "LucideMonitorCloud": "monitor-cloud",
@@ -79469,6 +82590,8 @@ var lucideNames = {
   "lucide-moon-star": "moon-star",
   "LucideMop": "mop",
   "lucide-mop": "mop",
+  "LucideMoped": "moped",
+  "lucide-moped": "moped",
   "LucideMopSparkles": "mop-sparkles",
   "lucide-mop-sparkles": "mop-sparkles",
   "LucideMoreHorizontal": "ellipsis",
@@ -79479,6 +82602,8 @@ var lucideNames = {
   "lucide-mosque": "mosque",
   "LucideMotorbike": "motorbike",
   "lucide-motorbike": "motorbike",
+  "LucideMoundShovel": "mound-shovel",
+  "lucide-mound-shovel": "mound-shovel",
   "LucideMountain": "mountain",
   "lucide-mountain": "mountain",
   "LucideMountainSnow": "mountain-snow",
@@ -79554,6 +82679,10 @@ var lucideNames = {
   "lucide-navigation-2-off": "navigation-2-off",
   "LucideNavigationOff": "navigation-off",
   "lucide-navigation-off": "navigation-off",
+  "LucideNavigationVertical": "navigation-2",
+  "lucide-navigation-vertical": "navigation-2",
+  "LucideNavigationVerticalOff": "navigation-2-off",
+  "lucide-navigation-vertical-off": "navigation-2-off",
   "LucideNepaliRupee": "nepali-rupee",
   "lucide-nepali-rupee": "nepali-rupee",
   "LucideNetwork": "network",
@@ -79562,6 +82691,8 @@ var lucideNames = {
   "lucide-newspaper": "newspaper",
   "LucideNfc": "nfc",
   "lucide-nfc": "nfc",
+  "LucideNigerianNaira": "nigerian-naira",
+  "lucide-nigerian-naira": "nigerian-naira",
   "LucideNonBinary": "non-binary",
   "lucide-non-binary": "non-binary",
   "LucideNotebook": "notebook",
@@ -79578,6 +82709,8 @@ var lucideNames = {
   "lucide-notepad-text": "notepad-text",
   "LucideNotepadTextDashed": "notepad-text-dashed",
   "lucide-notepad-text-dashed": "notepad-text-dashed",
+  "LucideNumbers": "numbers",
+  "lucide-numbers": "numbers",
   "LucideNut": "nut",
   "lucide-nut": "nut",
   "LucideNutOff": "nut-off",
@@ -79586,6 +82719,8 @@ var lucideNames = {
   "lucide-octagon": "octagon",
   "LucideOctagonAlert": "octagon-alert",
   "lucide-octagon-alert": "octagon-alert",
+  "LucideOctagonExclamationPoint": "octagon-alert",
+  "lucide-octagon-exclamation-point": "octagon-alert",
   "LucideOctagonMinus": "octagon-minus",
   "lucide-octagon-minus": "octagon-minus",
   "LucideOctagonPause": "octagon-pause",
@@ -79594,6 +82729,8 @@ var lucideNames = {
   "lucide-octagon-x": "octagon-x",
   "LucideOmega": "omega",
   "lucide-omega": "omega",
+  "LucideOpacity": "opacity",
+  "lucide-opacity": "opacity",
   "LucideOption": "option",
   "lucide-option": "option",
   "LucideOrbit": "orbit",
@@ -79606,14 +82743,20 @@ var lucideNames = {
   "lucide-package": "package",
   "LucidePackage2": "package-2",
   "lucide-package-2": "package-2",
+  "LucidePackageArrowBendUpLeft": "package-arrow-bend-up-left",
+  "lucide-package-arrow-bend-up-left": "package-arrow-bend-up-left",
   "LucidePackageCheck": "package-check",
   "lucide-package-check": "package-check",
   "LucidePackageMinus": "package-minus",
   "lucide-package-minus": "package-minus",
   "LucidePackageOpen": "package-open",
   "lucide-package-open": "package-open",
+  "LucidePackagePen": "package-pen",
+  "lucide-package-pen": "package-pen",
   "LucidePackagePlus": "package-plus",
   "lucide-package-plus": "package-plus",
+  "LucidePackageQuestionMark": "package-question-mark",
+  "lucide-package-question-mark": "package-question-mark",
   "LucidePackageSearch": "package-search",
   "lucide-package-search": "package-search",
   "LucidePackageX": "package-x",
@@ -79626,6 +82769,8 @@ var lucideNames = {
   "lucide-paintbrush-vertical": "paintbrush-vertical",
   "LucidePaintBucket": "paint-bucket",
   "lucide-paint-bucket": "paint-bucket",
+  "LucidePaintGun": "paint-gun",
+  "lucide-paint-gun": "paint-gun",
   "LucidePaintRoller": "paint-roller",
   "lucide-paint-roller": "paint-roller",
   "LucidePalette": "palette",
@@ -79752,8 +82897,38 @@ var lucideNames = {
   "lucide-percent-diamond": "diamond-percent",
   "LucidePercentSquare": "square-percent",
   "lucide-percent-square": "square-percent",
+  "LucidePerfumeBottle": "perfume-bottle",
+  "lucide-perfume-bottle": "perfume-bottle",
+  "LucidePerson": "person",
+  "lucide-person": "person",
+  "LucidePersonArmsSpread": "person-standing",
+  "lucide-person-arms-spread": "person-standing",
+  "LucidePersonCycling": "bike",
+  "lucide-person-cycling": "bike",
+  "LucidePersonEllipse": "person-ellipse",
+  "lucide-person-ellipse": "person-ellipse",
+  "LucidePersonHeight": "person-height",
+  "lucide-person-height": "person-height",
+  "LucidePersonRunning": "person-running",
+  "lucide-person-running": "person-running",
+  "LucidePersonsHoldingHands": "persons-holding-hands",
+  "lucide-persons-holding-hands": "persons-holding-hands",
+  "LucidePersonSitting": "person-sitting",
+  "lucide-person-sitting": "person-sitting",
   "LucidePersonStanding": "person-standing",
   "lucide-person-standing": "person-standing",
+  "LucidePersonSwimming": "person-swimming",
+  "lucide-person-swimming": "person-swimming",
+  "LucidePersonWalking": "person-walking",
+  "lucide-person-walking": "person-walking",
+  "LucidePersonWalkingCane": "person-walking-cane",
+  "lucide-person-walking-cane": "person-walking-cane",
+  "LucidePersonWalkingStick": "person-walking-stick",
+  "lucide-person-walking-stick": "person-walking-stick",
+  "LucidePersonWheelchair": "person-wheelchair",
+  "lucide-person-wheelchair": "person-wheelchair",
+  "LucidePersonWheelchairMobility": "accessibility",
+  "lucide-person-wheelchair-mobility": "accessibility",
   "LucidePhi": "phi",
   "lucide-phi": "phi",
   "LucidePhilippinePeso": "philippine-peso",
@@ -79814,6 +82989,8 @@ var lucideNames = {
   "lucide-plane": "plane",
   "LucidePlaneLanding": "plane-landing",
   "lucide-plane-landing": "plane-landing",
+  "LucidePlaneOff": "plane-off",
+  "lucide-plane-off": "plane-off",
   "LucidePlaneTakeoff": "plane-takeoff",
   "lucide-plane-takeoff": "plane-takeoff",
   "LucidePlantPot": "plant-pot",
@@ -79876,6 +83053,7 @@ var lucideNames = {
   "lucide-printer": "printer",
   "LucidePrinter3d": "printer-3d",
   "lucide-printer-3d": "printer-3d",
+  "LucidePrinter3D": "printer-3d",
   "LucidePrinterCheck": "printer-check",
   "lucide-printer-check": "printer-check",
   "LucidePrinterX": "printer-x",
@@ -79890,6 +83068,8 @@ var lucideNames = {
   "lucide-pyramid": "pyramid",
   "LucideQrCode": "qr-code",
   "lucide-qr-code": "qr-code",
+  "LucideQuestionMark": "question-mark",
+  "lucide-question-mark": "question-mark",
   "LucideQuote": "quote",
   "lucide-quote": "quote",
   "LucideRabbit": "rabbit",
@@ -79944,8 +83124,16 @@ var lucideNames = {
   "lucide-rectangle-goggles": "rectangle-goggles",
   "LucideRectangleHorizontal": "rectangle-horizontal",
   "lucide-rectangle-horizontal": "rectangle-horizontal",
+  "LucideRectangleHorizontalPlay": "rectangle-horizontal-play",
+  "lucide-rectangle-horizontal-play": "rectangle-horizontal-play",
+  "LucideRectangleHorizontalPlus": "rectangle-horizontal-plus",
+  "lucide-rectangle-horizontal-plus": "rectangle-horizontal-plus",
+  "LucideRectangleLandscapePlay": "rectangle-horizontal-play",
+  "lucide-rectangle-landscape-play": "rectangle-horizontal-play",
   "LucideRectangleVertical": "rectangle-vertical",
   "lucide-rectangle-vertical": "rectangle-vertical",
+  "LucideRectangleVerticalArrowDown": "rectangle-vertical-arrow-down",
+  "lucide-rectangle-vertical-arrow-down": "rectangle-vertical-arrow-down",
   "LucideRecycle": "recycle",
   "lucide-recycle": "recycle",
   "LucideRedo": "redo",
@@ -80023,6 +83211,8 @@ var lucideNames = {
   "lucide-rotate-cw-square": "rotate-cw-square",
   "LucideRoute": "route",
   "lucide-route": "route",
+  "LucideRouteArrowRight": "route-arrow-right",
+  "lucide-route-arrow-right": "route-arrow-right",
   "LucideRouteOff": "route-off",
   "lucide-route-off": "route-off",
   "LucideRouter": "router",
@@ -80031,6 +83221,10 @@ var lucideNames = {
   "lucide-rows": "rows-2",
   "LucideRows2": "rows-2",
   "lucide-rows-2": "rows-2",
+  "LucideRows2PlusBottom": "rows-2-plus-bottom",
+  "lucide-rows-2-plus-bottom": "rows-2-plus-bottom",
+  "LucideRows2PlusTop": "rows-2-plus-top",
+  "lucide-rows-2-plus-top": "rows-2-plus-top",
   "LucideRows3": "rows-3",
   "lucide-rows-3": "rows-3",
   "LucideRows4": "rows-4",
@@ -80122,6 +83316,8 @@ var lucideNames = {
   "lucide-screen-share-off": "screen-share-off",
   "LucideScrew": "screw",
   "lucide-screw": "screw",
+  "LucideScrewdriver": "screwdriver",
+  "lucide-screwdriver": "screwdriver",
   "LucideScroll": "scroll",
   "lucide-scroll": "scroll",
   "LucideScrollText": "scroll-text",
@@ -80134,8 +83330,12 @@ var lucideNames = {
   "lucide-search-check": "search-check",
   "LucideSearchCode": "search-code",
   "lucide-search-code": "search-code",
+  "LucideSearchExclamationPoint": "search-alert",
+  "lucide-search-exclamation-point": "search-alert",
   "LucideSearchSlash": "search-slash",
   "lucide-search-slash": "search-slash",
+  "LucideSearchSparkles": "search-sparkles",
+  "lucide-search-sparkles": "search-sparkles",
   "LucideSearchX": "search-x",
   "lucide-search-x": "search-x",
   "LucideSection": "section",
@@ -80158,6 +83358,8 @@ var lucideNames = {
   "lucide-server-cog": "server-cog",
   "LucideServerCrash": "server-crash",
   "lucide-server-crash": "server-crash",
+  "LucideServerNas": "server-nas",
+  "lucide-server-nas": "server-nas",
   "LucideServerOff": "server-off",
   "lucide-server-off": "server-off",
   "LucideServerPlus": "server-plus",
@@ -80194,6 +83396,8 @@ var lucideNames = {
   "lucide-shield-cog-corner": "shield-cog-corner",
   "LucideShieldEllipsis": "shield-ellipsis",
   "lucide-shield-ellipsis": "shield-ellipsis",
+  "LucideShieldExclamationPoint": "shield-alert",
+  "lucide-shield-exclamation-point": "shield-alert",
   "LucideShieldHalf": "shield-half",
   "lucide-shield-half": "shield-half",
   "LucideShieldHouse": "shield-house",
@@ -80250,6 +83454,8 @@ var lucideNames = {
   "lucide-shrub": "shrub",
   "LucideShuffle": "shuffle",
   "lucide-shuffle": "shuffle",
+  "LucideShuttlecock": "shuttlecock",
+  "lucide-shuttlecock": "shuttlecock",
   "LucideSidebar": "panel-left",
   "lucide-sidebar": "panel-left",
   "LucideSidebarClose": "panel-left-close",
@@ -80278,6 +83484,10 @@ var lucideNames = {
   "lucide-signpost-big": "signpost-big",
   "LucideSiren": "siren",
   "lucide-siren": "siren",
+  "LucideSirenOff": "siren-off",
+  "lucide-siren-off": "siren-off",
+  "LucideSixteenthNotes": "music-4",
+  "lucide-sixteenth-notes": "music-4",
   "LucideSkipBack": "skip-back",
   "lucide-skip-back": "skip-back",
   "LucideSkipForward": "skip-forward",
@@ -80302,6 +83512,8 @@ var lucideNames = {
   "lucide-smartphone-charging": "smartphone-charging",
   "LucideSmartphoneNfc": "smartphone-nfc",
   "lucide-smartphone-nfc": "smartphone-nfc",
+  "LucideSmartphoneUserRound": "smartphone-user-round",
+  "lucide-smartphone-user-round": "smartphone-user-round",
   "LucideSmile": "smile",
   "lucide-smile": "smile",
   "LucideSmilePlus": "smile-plus",
@@ -80364,12 +83576,28 @@ var lucideNames = {
   "lucide-square-activity": "square-activity",
   "LucideSquareArrowDown": "square-arrow-down",
   "lucide-square-arrow-down": "square-arrow-down",
+  "LucideSquareArrowDownEnter": "square-arrow-down-enter",
+  "lucide-square-arrow-down-enter": "square-arrow-down-enter",
+  "LucideSquareArrowDownExit": "square-arrow-down-exit",
+  "lucide-square-arrow-down-exit": "square-arrow-down-exit",
   "LucideSquareArrowDownLeft": "square-arrow-down-left",
   "lucide-square-arrow-down-left": "square-arrow-down-left",
+  "LucideSquareArrowDownLeftEnter": "square-arrow-down-left-enter",
+  "lucide-square-arrow-down-left-enter": "square-arrow-down-left-enter",
+  "LucideSquareArrowDownLeftExit": "square-arrow-out-down-left",
+  "lucide-square-arrow-down-left-exit": "square-arrow-out-down-left",
   "LucideSquareArrowDownRight": "square-arrow-down-right",
   "lucide-square-arrow-down-right": "square-arrow-down-right",
+  "LucideSquareArrowDownRightEnter": "square-arrow-down-right-enter",
+  "lucide-square-arrow-down-right-enter": "square-arrow-down-right-enter",
+  "LucideSquareArrowDownRightExit": "square-arrow-out-down-right",
+  "lucide-square-arrow-down-right-exit": "square-arrow-out-down-right",
   "LucideSquareArrowLeft": "square-arrow-left",
   "lucide-square-arrow-left": "square-arrow-left",
+  "LucideSquareArrowLeftEnter": "square-arrow-left-enter",
+  "lucide-square-arrow-left-enter": "square-arrow-left-enter",
+  "LucideSquareArrowLeftExit": "square-arrow-left-exit",
+  "lucide-square-arrow-left-exit": "square-arrow-left-exit",
   "LucideSquareArrowOutDownLeft": "square-arrow-out-down-left",
   "lucide-square-arrow-out-down-left": "square-arrow-out-down-left",
   "LucideSquareArrowOutDownRight": "square-arrow-out-down-right",
@@ -80386,12 +83614,32 @@ var lucideNames = {
   "lucide-square-arrow-right-exit": "square-arrow-right-exit",
   "LucideSquareArrowUp": "square-arrow-up",
   "lucide-square-arrow-up": "square-arrow-up",
+  "LucideSquareArrowUpEnter": "square-arrow-up-enter",
+  "lucide-square-arrow-up-enter": "square-arrow-up-enter",
+  "LucideSquareArrowUpExit": "square-arrow-up-exit",
+  "lucide-square-arrow-up-exit": "square-arrow-up-exit",
   "LucideSquareArrowUpLeft": "square-arrow-up-left",
   "lucide-square-arrow-up-left": "square-arrow-up-left",
+  "LucideSquareArrowUpLeftEnter": "square-arrow-up-left-enter",
+  "lucide-square-arrow-up-left-enter": "square-arrow-up-left-enter",
+  "LucideSquareArrowUpLeftExit": "square-arrow-out-up-left",
+  "lucide-square-arrow-up-left-exit": "square-arrow-out-up-left",
   "LucideSquareArrowUpRight": "square-arrow-up-right",
   "lucide-square-arrow-up-right": "square-arrow-up-right",
+  "LucideSquareArrowUpRightEnter": "square-arrow-up-right-enter",
+  "lucide-square-arrow-up-right-enter": "square-arrow-up-right-enter",
+  "LucideSquareArrowUpRightExit": "square-arrow-out-up-right",
+  "lucide-square-arrow-up-right-exit": "square-arrow-out-up-right",
   "LucideSquareAsterisk": "square-asterisk",
   "lucide-square-asterisk": "square-asterisk",
+  "LucideSquareAxisDashedHorizontal": "square-centerline-dashed-vertical",
+  "lucide-square-axis-dashed-horizontal": "square-centerline-dashed-vertical",
+  "LucideSquareAxisDashedVertical": "square-centerline-dashed-horizontal",
+  "lucide-square-axis-dashed-vertical": "square-centerline-dashed-horizontal",
+  "LucideSquareAxisHorizontal": "square-split-vertical",
+  "lucide-square-axis-horizontal": "square-split-vertical",
+  "LucideSquareAxisVertical": "square-split-horizontal",
+  "lucide-square-axis-vertical": "square-split-horizontal",
   "LucideSquareBookmark": "square-bookmark",
   "lucide-square-bookmark": "square-bookmark",
   "LucideSquareBottomDashedScissors": "square-bottom-dashed-scissors",
@@ -80412,6 +83660,14 @@ var lucideNames = {
   "lucide-square-chevron-left": "square-chevron-left",
   "LucideSquareChevronRight": "square-chevron-right",
   "lucide-square-chevron-right": "square-chevron-right",
+  "LucideSquareChevronsDown": "square-chevrons-down",
+  "lucide-square-chevrons-down": "square-chevrons-down",
+  "LucideSquareChevronsLeft": "square-chevrons-left",
+  "lucide-square-chevrons-left": "square-chevrons-left",
+  "LucideSquareChevronsRight": "square-chevrons-right",
+  "lucide-square-chevrons-right": "square-chevrons-right",
+  "LucideSquareChevronsUp": "square-chevrons-up",
+  "lucide-square-chevrons-up": "square-chevrons-up",
   "LucideSquareChevronUp": "square-chevron-up",
   "lucide-square-chevron-up": "square-chevron-up",
   "LucideSquareCode": "square-code",
@@ -80428,6 +83684,8 @@ var lucideNames = {
   "lucide-square-dashed-mouse-pointer": "square-dashed-mouse-pointer",
   "LucideSquareDashedPlus": "square-dashed-plus",
   "lucide-square-dashed-plus": "square-dashed-plus",
+  "LucideSquareDashedSearch": "square-dashed-search",
+  "lucide-square-dashed-search": "square-dashed-search",
   "LucideSquareDashedText": "square-dashed-text",
   "lucide-square-dashed-text": "square-dashed-text",
   "LucideSquareDashedTopSolid": "square-dashed-top-solid",
@@ -80452,8 +83710,66 @@ var lucideNames = {
   "lucide-square-gantt-chart": "square-chart-gantt",
   "LucideSquareKanban": "square-kanban",
   "lucide-square-kanban": "square-kanban",
+  "LucideSquareKanbanPlus": "square-kanban-plus",
+  "lucide-square-kanban-plus": "square-kanban-plus",
+  "LucideSquareLetterA": "square-letter-a",
+  "lucide-square-letter-a": "square-letter-a",
+  "LucideSquareLetterB": "square-letter-b",
+  "lucide-square-letter-b": "square-letter-b",
+  "LucideSquareLetterC": "square-letter-c",
+  "lucide-square-letter-c": "square-letter-c",
+  "LucideSquareLetterD": "square-letter-d",
+  "lucide-square-letter-d": "square-letter-d",
+  "LucideSquareLetterE": "square-letter-e",
+  "lucide-square-letter-e": "square-letter-e",
+  "LucideSquareLetterF": "square-letter-f",
+  "lucide-square-letter-f": "square-letter-f",
+  "LucideSquareLetterG": "square-letter-g",
+  "lucide-square-letter-g": "square-letter-g",
+  "LucideSquareLetterH": "square-letter-h",
+  "lucide-square-letter-h": "square-letter-h",
+  "LucideSquareLetterI": "square-letter-i",
+  "lucide-square-letter-i": "square-letter-i",
+  "LucideSquareLetterJ": "square-letter-j",
+  "lucide-square-letter-j": "square-letter-j",
+  "LucideSquareLetterK": "square-letter-k",
+  "lucide-square-letter-k": "square-letter-k",
+  "LucideSquareLetterL": "square-letter-l",
+  "lucide-square-letter-l": "square-letter-l",
+  "LucideSquareLetterM": "square-m",
+  "lucide-square-letter-m": "square-m",
+  "LucideSquareLetterN": "square-letter-n",
+  "lucide-square-letter-n": "square-letter-n",
+  "LucideSquareLetterO": "square-letter-o",
+  "lucide-square-letter-o": "square-letter-o",
+  "LucideSquareLetterP": "square-parking",
+  "lucide-square-letter-p": "square-parking",
+  "LucideSquareLetterPOff": "square-parking-off",
+  "lucide-square-letter-p-off": "square-parking-off",
+  "LucideSquareLetterQ": "square-letter-q",
+  "lucide-square-letter-q": "square-letter-q",
+  "LucideSquareLetterR": "square-letter-r",
+  "lucide-square-letter-r": "square-letter-r",
+  "LucideSquareLetterS": "square-letter-s",
+  "lucide-square-letter-s": "square-letter-s",
+  "LucideSquareLetterT": "square-letter-t",
+  "lucide-square-letter-t": "square-letter-t",
+  "LucideSquareLetterU": "square-letter-u",
+  "lucide-square-letter-u": "square-letter-u",
+  "LucideSquareLetterV": "square-letter-v",
+  "lucide-square-letter-v": "square-letter-v",
+  "LucideSquareLetterW": "square-letter-w",
+  "lucide-square-letter-w": "square-letter-w",
+  "LucideSquareLetterX": "square-letter-x",
+  "lucide-square-letter-x": "square-letter-x",
+  "LucideSquareLetterY": "square-letter-y",
+  "lucide-square-letter-y": "square-letter-y",
+  "LucideSquareLetterZ": "square-letter-z",
+  "lucide-square-letter-z": "square-letter-z",
   "LucideSquareLibrary": "square-library",
   "lucide-square-library": "square-library",
+  "LucideSquareList": "square-list",
+  "lucide-square-list": "square-list",
   "LucideSquareM": "square-m",
   "lucide-square-m": "square-m",
   "LucideSquareMenu": "square-menu",
@@ -80464,6 +83780,20 @@ var lucideNames = {
   "lucide-square-mouse-pointer": "square-mouse-pointer",
   "LucideSquareOff": "square-off",
   "lucide-square-off": "square-off",
+  "LucideSquarePadding": "square-padding",
+  "lucide-square-padding": "square-padding",
+  "LucideSquarePaddingBottom": "square-padding-bottom",
+  "lucide-square-padding-bottom": "square-padding-bottom",
+  "LucideSquarePaddingHorizontal": "square-padding-horizontal",
+  "lucide-square-padding-horizontal": "square-padding-horizontal",
+  "LucideSquarePaddingLeft": "square-padding-left",
+  "lucide-square-padding-left": "square-padding-left",
+  "LucideSquarePaddingRight": "square-padding-right",
+  "lucide-square-padding-right": "square-padding-right",
+  "LucideSquarePaddingTop": "square-padding-top",
+  "lucide-square-padding-top": "square-padding-top",
+  "LucideSquarePaddingVertical": "square-padding-vertical",
+  "lucide-square-padding-vertical": "square-padding-vertical",
   "LucideSquareParking": "square-parking",
   "lucide-square-parking": "square-parking",
   "LucideSquareParkingOff": "square-parking-off",
@@ -80482,6 +83812,8 @@ var lucideNames = {
   "lucide-square-play": "square-play",
   "LucideSquarePlus": "square-plus",
   "lucide-square-plus": "square-plus",
+  "LucideSquarePlusCorner": "square-plus-corner",
+  "lucide-square-plus-corner": "square-plus-corner",
   "LucideSquarePower": "square-power",
   "lucide-square-power": "square-power",
   "LucideSquareRadical": "square-radical",
@@ -80520,6 +83852,24 @@ var lucideNames = {
   "lucide-square-terminal": "square-terminal",
   "LucideSquareText": "square-text",
   "lucide-square-text": "square-text",
+  "LucideSquareTextAlignBottomCenter": "square-text-align-bottom-center",
+  "lucide-square-text-align-bottom-center": "square-text-align-bottom-center",
+  "LucideSquareTextAlignBottomLeft": "square-text-align-bottom-left",
+  "lucide-square-text-align-bottom-left": "square-text-align-bottom-left",
+  "LucideSquareTextAlignBottomRight": "square-text-align-bottom-right",
+  "lucide-square-text-align-bottom-right": "square-text-align-bottom-right",
+  "LucideSquareTextAlignMiddleCenter": "square-text-align-middle-center",
+  "lucide-square-text-align-middle-center": "square-text-align-middle-center",
+  "LucideSquareTextAlignMiddleLeft": "square-text-align-middle-left",
+  "lucide-square-text-align-middle-left": "square-text-align-middle-left",
+  "LucideSquareTextAlignMiddleRight": "square-text-align-middle-right",
+  "lucide-square-text-align-middle-right": "square-text-align-middle-right",
+  "LucideSquareTextAlignTopCenter": "square-text-align-top-center",
+  "lucide-square-text-align-top-center": "square-text-align-top-center",
+  "LucideSquareTextAlignTopLeft": "square-text-align-top-left",
+  "lucide-square-text-align-top-left": "square-text-align-top-left",
+  "LucideSquareTextAlignTopRight": "square-text-align-top-right",
+  "lucide-square-text-align-top-right": "square-text-align-top-right",
   "LucideSquareUser": "square-user",
   "lucide-square-user": "square-user",
   "LucideSquareUserRound": "square-user-round",
@@ -80532,6 +83882,10 @@ var lucideNames = {
   "lucide-squircle-dashed": "squircle-dashed",
   "LucideSquirrel": "squirrel",
   "lucide-squirrel": "squirrel",
+  "LucideStairsArrowDownLeft": "stairs-arrow-down-left",
+  "lucide-stairs-arrow-down-left": "stairs-arrow-down-left",
+  "LucideStairsArrowUpRight": "stairs-arrow-up-right",
+  "lucide-stairs-arrow-up-right": "stairs-arrow-up-right",
   "LucideStamp": "stamp",
   "lucide-stamp": "stamp",
   "LucideStar": "star",
@@ -80550,6 +83904,8 @@ var lucideNames = {
   "lucide-stars": "sparkles",
   "LucideStarX": "star-x",
   "lucide-star-x": "star-x",
+  "LucideSteeringWheel": "steering-wheel",
+  "lucide-steering-wheel": "steering-wheel",
   "LucideStepBack": "step-back",
   "lucide-step-back": "step-back",
   "LucideStepForward": "step-forward",
@@ -80584,6 +83940,20 @@ var lucideNames = {
   "lucide-stretch-vertical": "stretch-vertical",
   "LucideStrikethrough": "strikethrough",
   "lucide-strikethrough": "strikethrough",
+  "LucideStrokeLineCapButt": "stroke-line-cap-butt",
+  "lucide-stroke-line-cap-butt": "stroke-line-cap-butt",
+  "LucideStrokeLineCapRound": "stroke-line-cap-round",
+  "lucide-stroke-line-cap-round": "stroke-line-cap-round",
+  "LucideStrokeLineCapSquare": "stroke-line-cap-square",
+  "lucide-stroke-line-cap-square": "stroke-line-cap-square",
+  "LucideStrokeLineJoinBevel": "stroke-line-join-bevel",
+  "lucide-stroke-line-join-bevel": "stroke-line-join-bevel",
+  "LucideStrokeLineJoinMiter": "stroke-line-join-miter",
+  "lucide-stroke-line-join-miter": "stroke-line-join-miter",
+  "LucideStrokeLineJoinRound": "stroke-line-join-round",
+  "lucide-stroke-line-join-round": "stroke-line-join-round",
+  "LucideStrokeWidth": "stroke-width",
+  "lucide-stroke-width": "stroke-width",
   "LucideSubscript": "subscript",
   "lucide-subscript": "subscript",
   "LucideSubtitles": "captions",
@@ -80638,6 +84008,8 @@ var lucideNames = {
   "lucide-table-rows-split": "table-rows-split",
   "LucideTablet": "tablet",
   "lucide-tablet": "tablet",
+  "LucideTableTennis": "table-tennis",
+  "lucide-table-tennis": "table-tennis",
   "LucideTablets": "tablets",
   "lucide-tablets": "tablets",
   "LucideTabletSmartphone": "tablet-smartphone",
@@ -80666,6 +84038,8 @@ var lucideNames = {
   "lucide-target": "target",
   "LucideTelescope": "telescope",
   "lucide-telescope": "telescope",
+  "LucideTennisBall": "tennis-ball",
+  "lucide-tennis-ball": "tennis-ball",
   "LucideTent": "tent",
   "lucide-tent": "tent",
   "LucideTentTree": "tent-tree",
@@ -80704,6 +84078,8 @@ var lucideNames = {
   "lucide-text-cursor-input": "text-cursor-input",
   "LucideTextInitial": "text-initial",
   "lucide-text-initial": "text-initial",
+  "LucideTextPen": "text-pen",
+  "lucide-text-pen": "text-pen",
   "LucideTextQuote": "text-quote",
   "lucide-text-quote": "text-quote",
   "LucideTextSearch": "text-search",
@@ -80760,6 +84136,8 @@ var lucideNames = {
   "lucide-toggle-right": "toggle-right",
   "LucideToilet": "toilet",
   "lucide-toilet": "toilet",
+  "LucideTombstone": "tombstone",
+  "lucide-tombstone": "tombstone",
   "LucideToolbox": "toolbox",
   "lucide-toolbox": "toolbox",
   "LucideToolCase": "tool-case",
@@ -80794,6 +84172,8 @@ var lucideNames = {
   "lucide-train-front": "train-front",
   "LucideTrainFrontTunnel": "train-front-tunnel",
   "lucide-train-front-tunnel": "train-front-tunnel",
+  "LucideTrainHighSpeed": "train-high-speed",
+  "lucide-train-high-speed": "train-high-speed",
   "LucideTrainTrack": "train-track",
   "lucide-train-track": "train-track",
   "LucideTramFront": "tram-front",
@@ -80804,6 +84184,8 @@ var lucideNames = {
   "lucide-trash": "trash-2",
   "LucideTrash2": "trash-2",
   "lucide-trash-2": "trash-2",
+  "LucideTrashLeaf": "trash-leaf",
+  "lucide-trash-leaf": "trash-leaf",
   "LucideTrashOff": "trash-off",
   "lucide-trash-off": "trash-off",
   "LucideTreeDeciduous": "tree-deciduous",
@@ -80826,6 +84208,8 @@ var lucideNames = {
   "lucide-triangle-alert": "triangle-alert",
   "LucideTriangleDashed": "triangle-dashed",
   "lucide-triangle-dashed": "triangle-dashed",
+  "LucideTriangleExclamationPoint": "triangle-alert",
+  "lucide-triangle-exclamation-point": "triangle-alert",
   "LucideTriangleRight": "triangle-right",
   "lucide-triangle-right": "triangle-right",
   "LucideTrianglesCenterlineDashedHorizontal": "triangles-centerline-dashed-horizontal",
@@ -80912,6 +84296,8 @@ var lucideNames = {
   "lucide-user-cog": "user-cog",
   "LucideUserCog2": "user-round-cog",
   "lucide-user-cog-2": "user-round-cog",
+  "LucideUserExclamationPoint": "user-exclamation-point",
+  "lucide-user-exclamation-point": "user-exclamation-point",
   "LucideUserGroup": "user-group",
   "lucide-user-group": "user-group",
   "LucideUserKey": "user-key",
@@ -80934,8 +84320,12 @@ var lucideNames = {
   "lucide-user-round-arrow-left": "user-round-arrow-left",
   "LucideUserRoundCheck": "user-round-check",
   "lucide-user-round-check": "user-round-check",
+  "LucideUserRoundClock": "user-round-clock",
+  "lucide-user-round-clock": "user-round-clock",
   "LucideUserRoundCog": "user-round-cog",
   "lucide-user-round-cog": "user-round-cog",
+  "LucideUserRoundExclamationPoint": "user-round-exclamation-point",
+  "lucide-user-round-exclamation-point": "user-round-exclamation-point",
   "LucideUserRoundGroup": "user-round-group",
   "lucide-user-round-group": "user-round-group",
   "LucideUserRoundKey": "user-round-key",
@@ -80948,14 +84338,20 @@ var lucideNames = {
   "lucide-user-round-plus": "user-round-plus",
   "LucideUserRoundSearch": "user-round-search",
   "lucide-user-round-search": "user-round-search",
+  "LucideUserRoundShield": "user-round-shield",
+  "lucide-user-round-shield": "user-round-shield",
   "LucideUserRoundStar": "user-round-star",
   "lucide-user-round-star": "user-round-star",
+  "LucideUserRoundStethoscope": "user-round-stethoscope",
+  "lucide-user-round-stethoscope": "user-round-stethoscope",
   "LucideUserRoundX": "user-round-x",
   "lucide-user-round-x": "user-round-x",
   "LucideUsers": "users",
   "lucide-users": "users",
   "LucideUsers2": "users-round",
   "lucide-users-2": "users-round",
+  "LucideUsersCollaboration": "users-collaboration",
+  "lucide-users-collaboration": "users-collaboration",
   "LucideUserSearch": "user-search",
   "lucide-user-search": "user-search",
   "LucideUserShield": "user-shield",
@@ -80966,6 +84362,8 @@ var lucideNames = {
   "lucide-user-square-2": "square-user-round",
   "LucideUsersRound": "users-round",
   "lucide-users-round": "users-round",
+  "LucideUsersRoundCollaboration": "users-round-collaboration",
+  "lucide-users-round-collaboration": "users-round-collaboration",
   "LucideUserStar": "user-star",
   "lucide-user-star": "user-star",
   "LucideUserX": "user-x",
@@ -81048,6 +84446,8 @@ var lucideNames = {
   "lucide-wand-sparkles": "wand-sparkles",
   "LucideWarehouse": "warehouse",
   "lucide-warehouse": "warehouse",
+  "LucideWarehouseWaves": "warehouse-waves",
+  "lucide-warehouse-waves": "warehouse-waves",
   "LucideWashingMachine": "washing-machine",
   "lucide-washing-machine": "washing-machine",
   "LucideWatch": "watch",
@@ -81178,6 +84578,10 @@ var lucideNames = {
   "magnet-icon": "magnet",
   "Mail": "mail",
   "mail": "mail",
+  "MailAlert": "mail-warning",
+  "mail-alert": "mail-warning",
+  "MailAlertIcon": "mail-warning",
+  "mail-alert-icon": "mail-warning",
   "MailBadge": "mail-badge",
   "mail-badge": "mail-badge",
   "MailBadgeIcon": "mail-badge",
@@ -81198,6 +84602,10 @@ var lucideNames = {
   "mail-dot": "mail-dot",
   "MailDotIcon": "mail-dot",
   "mail-dot-icon": "mail-dot",
+  "MailExclamationPoint": "mail-warning",
+  "mail-exclamation-point": "mail-warning",
+  "MailExclamationPointIcon": "mail-warning",
+  "mail-exclamation-point-icon": "mail-warning",
   "MailIcon": "mail",
   "mail-icon": "mail",
   "MailMinus": "mail-minus",
@@ -81230,6 +84638,10 @@ var lucideNames = {
   "mail-search": "mail-search",
   "MailSearchIcon": "mail-search",
   "mail-search-icon": "mail-search",
+  "MailSend": "mail-send",
+  "mail-send": "mail-send",
+  "MailSendIcon": "mail-send",
+  "mail-send-icon": "mail-send",
   "MailsIcon": "mails",
   "mails-icon": "mails",
   "MailWarning": "mail-warning",
@@ -81240,6 +84652,10 @@ var lucideNames = {
   "mail-x": "mail-x",
   "MailXIcon": "mail-x",
   "mail-x-icon": "mail-x",
+  "Mango": "mango",
+  "mango": "mango",
+  "MangoIcon": "mango",
+  "mango-icon": "mango",
   "Map": "map",
   "map": "map",
   "MapIcon": "map",
@@ -81308,6 +84724,34 @@ var lucideNames = {
   "map-plus": "map-plus",
   "MapPlusIcon": "map-plus",
   "map-plus-icon": "map-plus",
+  "Margin": "margin",
+  "margin": "margin",
+  "MarginBottom": "margin-bottom",
+  "margin-bottom": "margin-bottom",
+  "MarginBottomIcon": "margin-bottom",
+  "margin-bottom-icon": "margin-bottom",
+  "MarginHorizontal": "margin-horizontal",
+  "margin-horizontal": "margin-horizontal",
+  "MarginHorizontalIcon": "margin-horizontal",
+  "margin-horizontal-icon": "margin-horizontal",
+  "MarginIcon": "margin",
+  "margin-icon": "margin",
+  "MarginLeft": "margin-left",
+  "margin-left": "margin-left",
+  "MarginLeftIcon": "margin-left",
+  "margin-left-icon": "margin-left",
+  "MarginRight": "margin-right",
+  "margin-right": "margin-right",
+  "MarginRightIcon": "margin-right",
+  "margin-right-icon": "margin-right",
+  "MarginTop": "margin-top",
+  "margin-top": "margin-top",
+  "MarginTopIcon": "margin-top",
+  "margin-top-icon": "margin-top",
+  "MarginVertical": "margin-vertical",
+  "margin-vertical": "margin-vertical",
+  "MarginVerticalIcon": "margin-vertical",
+  "margin-vertical-icon": "margin-vertical",
   "Mars": "mars",
   "mars": "mars",
   "MarsIcon": "mars",
@@ -81362,6 +84806,10 @@ var lucideNames = {
   "merge-icon": "merge",
   "MessageCircle": "message-circle",
   "message-circle": "message-circle",
+  "MessageCircleAlert": "message-circle-warning",
+  "message-circle-alert": "message-circle-warning",
+  "MessageCircleAlertIcon": "message-circle-warning",
+  "message-circle-alert-icon": "message-circle-warning",
   "MessageCircleCheck": "message-circle-check",
   "message-circle-check": "message-circle-check",
   "MessageCircleCheckIcon": "message-circle-check",
@@ -81378,6 +84826,10 @@ var lucideNames = {
   "message-circle-dashed-check-icon": "message-circle-dashed-check",
   "MessageCircleDashedIcon": "message-circle-dashed",
   "message-circle-dashed-icon": "message-circle-dashed",
+  "MessageCircleExclamationPoint": "message-circle-warning",
+  "message-circle-exclamation-point": "message-circle-warning",
+  "MessageCircleExclamationPointIcon": "message-circle-warning",
+  "message-circle-exclamation-point-icon": "message-circle-warning",
   "MessageCircleHeart": "message-circle-heart",
   "message-circle-heart": "message-circle-heart",
   "MessageCircleHeartIcon": "message-circle-heart",
@@ -81408,6 +84860,10 @@ var lucideNames = {
   "message-circle-reply": "message-circle-reply",
   "MessageCircleReplyIcon": "message-circle-reply",
   "message-circle-reply-icon": "message-circle-reply",
+  "MessageCircleText": "message-circle-text",
+  "message-circle-text": "message-circle-text",
+  "MessageCircleTextIcon": "message-circle-text",
+  "message-circle-text-icon": "message-circle-text",
   "MessageCircleWarning": "message-circle-warning",
   "message-circle-warning": "message-circle-warning",
   "MessageCircleWarningIcon": "message-circle-warning",
@@ -81422,6 +84878,10 @@ var lucideNames = {
   "messages-circle-icon": "messages-circle",
   "MessageSquare": "message-square",
   "message-square": "message-square",
+  "MessageSquareAlert": "message-square-warning",
+  "message-square-alert": "message-square-warning",
+  "MessageSquareAlertIcon": "message-square-warning",
+  "message-square-alert-icon": "message-square-warning",
   "MessageSquareCheck": "message-square-check",
   "message-square-check": "message-square-check",
   "MessageSquareCheckIcon": "message-square-check",
@@ -81442,6 +84902,10 @@ var lucideNames = {
   "message-square-dot": "message-square-dot",
   "MessageSquareDotIcon": "message-square-dot",
   "message-square-dot-icon": "message-square-dot",
+  "MessageSquareExclamationPoint": "message-square-warning",
+  "message-square-exclamation-point": "message-square-warning",
+  "MessageSquareExclamationPointIcon": "message-square-warning",
+  "message-square-exclamation-point-icon": "message-square-warning",
   "MessageSquareHeart": "message-square-heart",
   "message-square-heart": "message-square-heart",
   "MessageSquareHeartIcon": "message-square-heart",
@@ -81578,6 +85042,10 @@ var lucideNames = {
   "mirror-round-icon": "mirror-round",
   "Monitor": "monitor",
   "monitor": "monitor",
+  "MonitorActivity": "monitor-activity",
+  "monitor-activity": "monitor-activity",
+  "MonitorActivityIcon": "monitor-activity",
+  "monitor-activity-icon": "monitor-activity",
   "MonitorCheck": "monitor-check",
   "monitor-check": "monitor-check",
   "MonitorCheckIcon": "monitor-check",
@@ -81646,6 +85114,10 @@ var lucideNames = {
   "moon-star-icon": "moon-star",
   "Mop": "mop",
   "mop": "mop",
+  "Moped": "moped",
+  "moped": "moped",
+  "MopedIcon": "moped",
+  "moped-icon": "moped",
   "MopIcon": "mop",
   "mop-icon": "mop",
   "MopSparkles": "mop-sparkles",
@@ -81668,6 +85140,10 @@ var lucideNames = {
   "motorbike": "motorbike",
   "MotorbikeIcon": "motorbike",
   "motorbike-icon": "motorbike",
+  "MoundShovel": "mound-shovel",
+  "mound-shovel": "mound-shovel",
+  "MoundShovelIcon": "mound-shovel",
+  "mound-shovel-icon": "mound-shovel",
   "Mountain": "mountain",
   "mountain": "mountain",
   "MountainIcon": "mountain",
@@ -81818,6 +85294,14 @@ var lucideNames = {
   "navigation-off": "navigation-off",
   "NavigationOffIcon": "navigation-off",
   "navigation-off-icon": "navigation-off",
+  "NavigationVertical": "navigation-2",
+  "navigation-vertical": "navigation-2",
+  "NavigationVerticalIcon": "navigation-2",
+  "navigation-vertical-icon": "navigation-2",
+  "NavigationVerticalOff": "navigation-2-off",
+  "navigation-vertical-off": "navigation-2-off",
+  "NavigationVerticalOffIcon": "navigation-2-off",
+  "navigation-vertical-off-icon": "navigation-2-off",
   "NepaliRupee": "nepali-rupee",
   "nepali-rupee": "nepali-rupee",
   "NepaliRupeeIcon": "nepali-rupee",
@@ -81834,6 +85318,10 @@ var lucideNames = {
   "nfc": "nfc",
   "NfcIcon": "nfc",
   "nfc-icon": "nfc",
+  "NigerianNaira": "nigerian-naira",
+  "nigerian-naira": "nigerian-naira",
+  "NigerianNairaIcon": "nigerian-naira",
+  "nigerian-naira-icon": "nigerian-naira",
   "NonBinary": "non-binary",
   "non-binary": "non-binary",
   "NonBinaryIcon": "non-binary",
@@ -81866,6 +85354,10 @@ var lucideNames = {
   "notepad-text-dashed-icon": "notepad-text-dashed",
   "NotepadTextIcon": "notepad-text",
   "notepad-text-icon": "notepad-text",
+  "Numbers": "numbers",
+  "numbers": "numbers",
+  "NumbersIcon": "numbers",
+  "numbers-icon": "numbers",
   "Nut": "nut",
   "nut": "nut",
   "NutIcon": "nut",
@@ -81880,6 +85372,10 @@ var lucideNames = {
   "octagon-alert": "octagon-alert",
   "OctagonAlertIcon": "octagon-alert",
   "octagon-alert-icon": "octagon-alert",
+  "OctagonExclamationPoint": "octagon-alert",
+  "octagon-exclamation-point": "octagon-alert",
+  "OctagonExclamationPointIcon": "octagon-alert",
+  "octagon-exclamation-point-icon": "octagon-alert",
   "OctagonIcon": "octagon",
   "octagon-icon": "octagon",
   "OctagonMinus": "octagon-minus",
@@ -81898,6 +85394,10 @@ var lucideNames = {
   "omega": "omega",
   "OmegaIcon": "omega",
   "omega-icon": "omega",
+  "Opacity": "opacity",
+  "opacity": "opacity",
+  "OpacityIcon": "opacity",
+  "opacity-icon": "opacity",
   "Option": "option",
   "option": "option",
   "OptionIcon": "option",
@@ -81920,6 +85420,10 @@ var lucideNames = {
   "package-2": "package-2",
   "Package2Icon": "package-2",
   "package-2-icon": "package-2",
+  "PackageArrowBendUpLeft": "package-arrow-bend-up-left",
+  "package-arrow-bend-up-left": "package-arrow-bend-up-left",
+  "PackageArrowBendUpLeftIcon": "package-arrow-bend-up-left",
+  "package-arrow-bend-up-left-icon": "package-arrow-bend-up-left",
   "PackageCheck": "package-check",
   "package-check": "package-check",
   "PackageCheckIcon": "package-check",
@@ -81934,10 +85438,18 @@ var lucideNames = {
   "package-open": "package-open",
   "PackageOpenIcon": "package-open",
   "package-open-icon": "package-open",
+  "PackagePen": "package-pen",
+  "package-pen": "package-pen",
+  "PackagePenIcon": "package-pen",
+  "package-pen-icon": "package-pen",
   "PackagePlus": "package-plus",
   "package-plus": "package-plus",
   "PackagePlusIcon": "package-plus",
   "package-plus-icon": "package-plus",
+  "PackageQuestionMark": "package-question-mark",
+  "package-question-mark": "package-question-mark",
+  "PackageQuestionMarkIcon": "package-question-mark",
+  "package-question-mark-icon": "package-question-mark",
   "PackageSearch": "package-search",
   "package-search": "package-search",
   "PackageSearchIcon": "package-search",
@@ -81962,6 +85474,10 @@ var lucideNames = {
   "paint-bucket": "paint-bucket",
   "PaintBucketIcon": "paint-bucket",
   "paint-bucket-icon": "paint-bucket",
+  "PaintGun": "paint-gun",
+  "paint-gun": "paint-gun",
+  "PaintGunIcon": "paint-gun",
+  "paint-gun-icon": "paint-gun",
   "PaintRoller": "paint-roller",
   "paint-roller": "paint-roller",
   "PaintRollerIcon": "paint-roller",
@@ -82214,10 +85730,70 @@ var lucideNames = {
   "percent-square": "square-percent",
   "PercentSquareIcon": "square-percent",
   "percent-square-icon": "square-percent",
+  "PerfumeBottle": "perfume-bottle",
+  "perfume-bottle": "perfume-bottle",
+  "PerfumeBottleIcon": "perfume-bottle",
+  "perfume-bottle-icon": "perfume-bottle",
+  "Person": "person",
+  "person": "person",
+  "PersonArmsSpread": "person-standing",
+  "person-arms-spread": "person-standing",
+  "PersonArmsSpreadIcon": "person-standing",
+  "person-arms-spread-icon": "person-standing",
+  "PersonCycling": "bike",
+  "person-cycling": "bike",
+  "PersonCyclingIcon": "bike",
+  "person-cycling-icon": "bike",
+  "PersonEllipse": "person-ellipse",
+  "person-ellipse": "person-ellipse",
+  "PersonEllipseIcon": "person-ellipse",
+  "person-ellipse-icon": "person-ellipse",
+  "PersonHeight": "person-height",
+  "person-height": "person-height",
+  "PersonHeightIcon": "person-height",
+  "person-height-icon": "person-height",
+  "PersonIcon": "person",
+  "person-icon": "person",
+  "PersonRunning": "person-running",
+  "person-running": "person-running",
+  "PersonRunningIcon": "person-running",
+  "person-running-icon": "person-running",
+  "PersonsHoldingHands": "persons-holding-hands",
+  "persons-holding-hands": "persons-holding-hands",
+  "PersonsHoldingHandsIcon": "persons-holding-hands",
+  "persons-holding-hands-icon": "persons-holding-hands",
+  "PersonSitting": "person-sitting",
+  "person-sitting": "person-sitting",
+  "PersonSittingIcon": "person-sitting",
+  "person-sitting-icon": "person-sitting",
   "PersonStanding": "person-standing",
   "person-standing": "person-standing",
   "PersonStandingIcon": "person-standing",
   "person-standing-icon": "person-standing",
+  "PersonSwimming": "person-swimming",
+  "person-swimming": "person-swimming",
+  "PersonSwimmingIcon": "person-swimming",
+  "person-swimming-icon": "person-swimming",
+  "PersonWalking": "person-walking",
+  "person-walking": "person-walking",
+  "PersonWalkingCane": "person-walking-cane",
+  "person-walking-cane": "person-walking-cane",
+  "PersonWalkingCaneIcon": "person-walking-cane",
+  "person-walking-cane-icon": "person-walking-cane",
+  "PersonWalkingIcon": "person-walking",
+  "person-walking-icon": "person-walking",
+  "PersonWalkingStick": "person-walking-stick",
+  "person-walking-stick": "person-walking-stick",
+  "PersonWalkingStickIcon": "person-walking-stick",
+  "person-walking-stick-icon": "person-walking-stick",
+  "PersonWheelchair": "person-wheelchair",
+  "person-wheelchair": "person-wheelchair",
+  "PersonWheelchairIcon": "person-wheelchair",
+  "person-wheelchair-icon": "person-wheelchair",
+  "PersonWheelchairMobility": "accessibility",
+  "person-wheelchair-mobility": "accessibility",
+  "PersonWheelchairMobilityIcon": "accessibility",
+  "person-wheelchair-mobility-icon": "accessibility",
   "Phi": "phi",
   "phi": "phi",
   "PhiIcon": "phi",
@@ -82338,6 +85914,10 @@ var lucideNames = {
   "plane-landing": "plane-landing",
   "PlaneLandingIcon": "plane-landing",
   "plane-landing-icon": "plane-landing",
+  "PlaneOff": "plane-off",
+  "plane-off": "plane-off",
+  "PlaneOffIcon": "plane-off",
+  "plane-off-icon": "plane-off",
   "PlaneTakeoff": "plane-takeoff",
   "plane-takeoff": "plane-takeoff",
   "PlaneTakeoffIcon": "plane-takeoff",
@@ -82458,8 +86038,10 @@ var lucideNames = {
   "printer": "printer",
   "Printer3d": "printer-3d",
   "printer-3d": "printer-3d",
+  "Printer3D": "printer-3d",
   "Printer3dIcon": "printer-3d",
   "printer-3-d-icon": "printer-3d",
+  "Printer3DIcon": "printer-3d",
   "PrinterCheck": "printer-check",
   "printer-check": "printer-check",
   "PrinterCheckIcon": "printer-check",
@@ -82490,6 +86072,10 @@ var lucideNames = {
   "qr-code": "qr-code",
   "QrCodeIcon": "qr-code",
   "qr-code-icon": "qr-code",
+  "QuestionMark": "question-mark",
+  "question-mark": "question-mark",
+  "QuestionMarkIcon": "question-mark",
+  "question-mark-icon": "question-mark",
   "Quote": "quote",
   "quote": "quote",
   "QuoteIcon": "quote",
@@ -82598,8 +86184,24 @@ var lucideNames = {
   "rectangle-horizontal": "rectangle-horizontal",
   "RectangleHorizontalIcon": "rectangle-horizontal",
   "rectangle-horizontal-icon": "rectangle-horizontal",
+  "RectangleHorizontalPlay": "rectangle-horizontal-play",
+  "rectangle-horizontal-play": "rectangle-horizontal-play",
+  "RectangleHorizontalPlayIcon": "rectangle-horizontal-play",
+  "rectangle-horizontal-play-icon": "rectangle-horizontal-play",
+  "RectangleHorizontalPlus": "rectangle-horizontal-plus",
+  "rectangle-horizontal-plus": "rectangle-horizontal-plus",
+  "RectangleHorizontalPlusIcon": "rectangle-horizontal-plus",
+  "rectangle-horizontal-plus-icon": "rectangle-horizontal-plus",
+  "RectangleLandscapePlay": "rectangle-horizontal-play",
+  "rectangle-landscape-play": "rectangle-horizontal-play",
+  "RectangleLandscapePlayIcon": "rectangle-horizontal-play",
+  "rectangle-landscape-play-icon": "rectangle-horizontal-play",
   "RectangleVertical": "rectangle-vertical",
   "rectangle-vertical": "rectangle-vertical",
+  "RectangleVerticalArrowDown": "rectangle-vertical-arrow-down",
+  "rectangle-vertical-arrow-down": "rectangle-vertical-arrow-down",
+  "RectangleVerticalArrowDownIcon": "rectangle-vertical-arrow-down",
+  "rectangle-vertical-arrow-down-icon": "rectangle-vertical-arrow-down",
   "RectangleVerticalIcon": "rectangle-vertical",
   "rectangle-vertical-icon": "rectangle-vertical",
   "Recycle": "recycle",
@@ -82754,6 +86356,10 @@ var lucideNames = {
   "rotate-cw-square-icon": "rotate-cw-square",
   "Route": "route",
   "route": "route",
+  "RouteArrowRight": "route-arrow-right",
+  "route-arrow-right": "route-arrow-right",
+  "RouteArrowRightIcon": "route-arrow-right",
+  "route-arrow-right-icon": "route-arrow-right",
   "RouteIcon": "route",
   "route-icon": "route",
   "RouteOff": "route-off",
@@ -82770,6 +86376,14 @@ var lucideNames = {
   "rows-2": "rows-2",
   "Rows2Icon": "rows-2",
   "rows-2-icon": "rows-2",
+  "Rows2PlusBottom": "rows-2-plus-bottom",
+  "rows-2-plus-bottom": "rows-2-plus-bottom",
+  "Rows2PlusBottomIcon": "rows-2-plus-bottom",
+  "rows-2-plus-bottom-icon": "rows-2-plus-bottom",
+  "Rows2PlusTop": "rows-2-plus-top",
+  "rows-2-plus-top": "rows-2-plus-top",
+  "Rows2PlusTopIcon": "rows-2-plus-top",
+  "rows-2-plus-top-icon": "rows-2-plus-top",
   "Rows3": "rows-3",
   "rows-3": "rows-3",
   "Rows3Icon": "rows-3",
@@ -82952,6 +86566,10 @@ var lucideNames = {
   "screen-share-off-icon": "screen-share-off",
   "Screw": "screw",
   "screw": "screw",
+  "Screwdriver": "screwdriver",
+  "screwdriver": "screwdriver",
+  "ScrewdriverIcon": "screwdriver",
+  "screwdriver-icon": "screwdriver",
   "ScrewIcon": "screw",
   "screw-icon": "screw",
   "Scroll": "scroll",
@@ -82976,12 +86594,20 @@ var lucideNames = {
   "search-code": "search-code",
   "SearchCodeIcon": "search-code",
   "search-code-icon": "search-code",
+  "SearchExclamationPoint": "search-alert",
+  "search-exclamation-point": "search-alert",
+  "SearchExclamationPointIcon": "search-alert",
+  "search-exclamation-point-icon": "search-alert",
   "SearchIcon": "search",
   "search-icon": "search",
   "SearchSlash": "search-slash",
   "search-slash": "search-slash",
   "SearchSlashIcon": "search-slash",
   "search-slash-icon": "search-slash",
+  "SearchSparkles": "search-sparkles",
+  "search-sparkles": "search-sparkles",
+  "SearchSparklesIcon": "search-sparkles",
+  "search-sparkles-icon": "search-sparkles",
   "SearchX": "search-x",
   "search-x": "search-x",
   "SearchXIcon": "search-x",
@@ -83026,6 +86652,10 @@ var lucideNames = {
   "server-crash-icon": "server-crash",
   "ServerIcon": "server",
   "server-icon": "server",
+  "ServerNas": "server-nas",
+  "server-nas": "server-nas",
+  "ServerNasIcon": "server-nas",
+  "server-nas-icon": "server-nas",
   "ServerOff": "server-off",
   "server-off": "server-off",
   "ServerOffIcon": "server-off",
@@ -83096,6 +86726,10 @@ var lucideNames = {
   "shield-ellipsis": "shield-ellipsis",
   "ShieldEllipsisIcon": "shield-ellipsis",
   "shield-ellipsis-icon": "shield-ellipsis",
+  "ShieldExclamationPoint": "shield-alert",
+  "shield-exclamation-point": "shield-alert",
+  "ShieldExclamationPointIcon": "shield-alert",
+  "shield-exclamation-point-icon": "shield-alert",
   "ShieldHalf": "shield-half",
   "shield-half": "shield-half",
   "ShieldHalfIcon": "shield-half",
@@ -83210,6 +86844,10 @@ var lucideNames = {
   "shuffle": "shuffle",
   "ShuffleIcon": "shuffle",
   "shuffle-icon": "shuffle",
+  "Shuttlecock": "shuttlecock",
+  "shuttlecock": "shuttlecock",
+  "ShuttlecockIcon": "shuttlecock",
+  "shuttlecock-icon": "shuttlecock",
   "Sidebar": "panel-left",
   "sidebar": "panel-left",
   "SidebarClose": "panel-left-close",
@@ -83266,6 +86904,14 @@ var lucideNames = {
   "siren": "siren",
   "SirenIcon": "siren",
   "siren-icon": "siren",
+  "SirenOff": "siren-off",
+  "siren-off": "siren-off",
+  "SirenOffIcon": "siren-off",
+  "siren-off-icon": "siren-off",
+  "SixteenthNotes": "music-4",
+  "sixteenth-notes": "music-4",
+  "SixteenthNotesIcon": "music-4",
+  "sixteenth-notes-icon": "music-4",
   "SkipBack": "skip-back",
   "skip-back": "skip-back",
   "SkipBackIcon": "skip-back",
@@ -83314,6 +86960,10 @@ var lucideNames = {
   "smartphone-nfc": "smartphone-nfc",
   "SmartphoneNfcIcon": "smartphone-nfc",
   "smartphone-nfc-icon": "smartphone-nfc",
+  "SmartphoneUserRound": "smartphone-user-round",
+  "smartphone-user-round": "smartphone-user-round",
+  "SmartphoneUserRoundIcon": "smartphone-user-round",
+  "smartphone-user-round-icon": "smartphone-user-round",
   "Smile": "smile",
   "smile": "smile",
   "SmileIcon": "smile",
@@ -83434,18 +87084,50 @@ var lucideNames = {
   "square-activity-icon": "square-activity",
   "SquareArrowDown": "square-arrow-down",
   "square-arrow-down": "square-arrow-down",
+  "SquareArrowDownEnter": "square-arrow-down-enter",
+  "square-arrow-down-enter": "square-arrow-down-enter",
+  "SquareArrowDownEnterIcon": "square-arrow-down-enter",
+  "square-arrow-down-enter-icon": "square-arrow-down-enter",
+  "SquareArrowDownExit": "square-arrow-down-exit",
+  "square-arrow-down-exit": "square-arrow-down-exit",
+  "SquareArrowDownExitIcon": "square-arrow-down-exit",
+  "square-arrow-down-exit-icon": "square-arrow-down-exit",
   "SquareArrowDownIcon": "square-arrow-down",
   "square-arrow-down-icon": "square-arrow-down",
   "SquareArrowDownLeft": "square-arrow-down-left",
   "square-arrow-down-left": "square-arrow-down-left",
+  "SquareArrowDownLeftEnter": "square-arrow-down-left-enter",
+  "square-arrow-down-left-enter": "square-arrow-down-left-enter",
+  "SquareArrowDownLeftEnterIcon": "square-arrow-down-left-enter",
+  "square-arrow-down-left-enter-icon": "square-arrow-down-left-enter",
+  "SquareArrowDownLeftExit": "square-arrow-out-down-left",
+  "square-arrow-down-left-exit": "square-arrow-out-down-left",
+  "SquareArrowDownLeftExitIcon": "square-arrow-out-down-left",
+  "square-arrow-down-left-exit-icon": "square-arrow-out-down-left",
   "SquareArrowDownLeftIcon": "square-arrow-down-left",
   "square-arrow-down-left-icon": "square-arrow-down-left",
   "SquareArrowDownRight": "square-arrow-down-right",
   "square-arrow-down-right": "square-arrow-down-right",
+  "SquareArrowDownRightEnter": "square-arrow-down-right-enter",
+  "square-arrow-down-right-enter": "square-arrow-down-right-enter",
+  "SquareArrowDownRightEnterIcon": "square-arrow-down-right-enter",
+  "square-arrow-down-right-enter-icon": "square-arrow-down-right-enter",
+  "SquareArrowDownRightExit": "square-arrow-out-down-right",
+  "square-arrow-down-right-exit": "square-arrow-out-down-right",
+  "SquareArrowDownRightExitIcon": "square-arrow-out-down-right",
+  "square-arrow-down-right-exit-icon": "square-arrow-out-down-right",
   "SquareArrowDownRightIcon": "square-arrow-down-right",
   "square-arrow-down-right-icon": "square-arrow-down-right",
   "SquareArrowLeft": "square-arrow-left",
   "square-arrow-left": "square-arrow-left",
+  "SquareArrowLeftEnter": "square-arrow-left-enter",
+  "square-arrow-left-enter": "square-arrow-left-enter",
+  "SquareArrowLeftEnterIcon": "square-arrow-left-enter",
+  "square-arrow-left-enter-icon": "square-arrow-left-enter",
+  "SquareArrowLeftExit": "square-arrow-left-exit",
+  "square-arrow-left-exit": "square-arrow-left-exit",
+  "SquareArrowLeftExitIcon": "square-arrow-left-exit",
+  "square-arrow-left-exit-icon": "square-arrow-left-exit",
   "SquareArrowLeftIcon": "square-arrow-left",
   "square-arrow-left-icon": "square-arrow-left",
   "SquareArrowOutDownLeft": "square-arrow-out-down-left",
@@ -83478,20 +87160,60 @@ var lucideNames = {
   "square-arrow-right-icon": "square-arrow-right",
   "SquareArrowUp": "square-arrow-up",
   "square-arrow-up": "square-arrow-up",
+  "SquareArrowUpEnter": "square-arrow-up-enter",
+  "square-arrow-up-enter": "square-arrow-up-enter",
+  "SquareArrowUpEnterIcon": "square-arrow-up-enter",
+  "square-arrow-up-enter-icon": "square-arrow-up-enter",
+  "SquareArrowUpExit": "square-arrow-up-exit",
+  "square-arrow-up-exit": "square-arrow-up-exit",
+  "SquareArrowUpExitIcon": "square-arrow-up-exit",
+  "square-arrow-up-exit-icon": "square-arrow-up-exit",
   "SquareArrowUpIcon": "square-arrow-up",
   "square-arrow-up-icon": "square-arrow-up",
   "SquareArrowUpLeft": "square-arrow-up-left",
   "square-arrow-up-left": "square-arrow-up-left",
+  "SquareArrowUpLeftEnter": "square-arrow-up-left-enter",
+  "square-arrow-up-left-enter": "square-arrow-up-left-enter",
+  "SquareArrowUpLeftEnterIcon": "square-arrow-up-left-enter",
+  "square-arrow-up-left-enter-icon": "square-arrow-up-left-enter",
+  "SquareArrowUpLeftExit": "square-arrow-out-up-left",
+  "square-arrow-up-left-exit": "square-arrow-out-up-left",
+  "SquareArrowUpLeftExitIcon": "square-arrow-out-up-left",
+  "square-arrow-up-left-exit-icon": "square-arrow-out-up-left",
   "SquareArrowUpLeftIcon": "square-arrow-up-left",
   "square-arrow-up-left-icon": "square-arrow-up-left",
   "SquareArrowUpRight": "square-arrow-up-right",
   "square-arrow-up-right": "square-arrow-up-right",
+  "SquareArrowUpRightEnter": "square-arrow-up-right-enter",
+  "square-arrow-up-right-enter": "square-arrow-up-right-enter",
+  "SquareArrowUpRightEnterIcon": "square-arrow-up-right-enter",
+  "square-arrow-up-right-enter-icon": "square-arrow-up-right-enter",
+  "SquareArrowUpRightExit": "square-arrow-out-up-right",
+  "square-arrow-up-right-exit": "square-arrow-out-up-right",
+  "SquareArrowUpRightExitIcon": "square-arrow-out-up-right",
+  "square-arrow-up-right-exit-icon": "square-arrow-out-up-right",
   "SquareArrowUpRightIcon": "square-arrow-up-right",
   "square-arrow-up-right-icon": "square-arrow-up-right",
   "SquareAsterisk": "square-asterisk",
   "square-asterisk": "square-asterisk",
   "SquareAsteriskIcon": "square-asterisk",
   "square-asterisk-icon": "square-asterisk",
+  "SquareAxisDashedHorizontal": "square-centerline-dashed-vertical",
+  "square-axis-dashed-horizontal": "square-centerline-dashed-vertical",
+  "SquareAxisDashedHorizontalIcon": "square-centerline-dashed-vertical",
+  "square-axis-dashed-horizontal-icon": "square-centerline-dashed-vertical",
+  "SquareAxisDashedVertical": "square-centerline-dashed-horizontal",
+  "square-axis-dashed-vertical": "square-centerline-dashed-horizontal",
+  "SquareAxisDashedVerticalIcon": "square-centerline-dashed-horizontal",
+  "square-axis-dashed-vertical-icon": "square-centerline-dashed-horizontal",
+  "SquareAxisHorizontal": "square-split-vertical",
+  "square-axis-horizontal": "square-split-vertical",
+  "SquareAxisHorizontalIcon": "square-split-vertical",
+  "square-axis-horizontal-icon": "square-split-vertical",
+  "SquareAxisVertical": "square-split-horizontal",
+  "square-axis-vertical": "square-split-horizontal",
+  "SquareAxisVerticalIcon": "square-split-horizontal",
+  "square-axis-vertical-icon": "square-split-horizontal",
   "SquareBookmark": "square-bookmark",
   "square-bookmark": "square-bookmark",
   "SquareBookmarkIcon": "square-bookmark",
@@ -83532,6 +87254,22 @@ var lucideNames = {
   "square-chevron-right": "square-chevron-right",
   "SquareChevronRightIcon": "square-chevron-right",
   "square-chevron-right-icon": "square-chevron-right",
+  "SquareChevronsDown": "square-chevrons-down",
+  "square-chevrons-down": "square-chevrons-down",
+  "SquareChevronsDownIcon": "square-chevrons-down",
+  "square-chevrons-down-icon": "square-chevrons-down",
+  "SquareChevronsLeft": "square-chevrons-left",
+  "square-chevrons-left": "square-chevrons-left",
+  "SquareChevronsLeftIcon": "square-chevrons-left",
+  "square-chevrons-left-icon": "square-chevrons-left",
+  "SquareChevronsRight": "square-chevrons-right",
+  "square-chevrons-right": "square-chevrons-right",
+  "SquareChevronsRightIcon": "square-chevrons-right",
+  "square-chevrons-right-icon": "square-chevrons-right",
+  "SquareChevronsUp": "square-chevrons-up",
+  "square-chevrons-up": "square-chevrons-up",
+  "SquareChevronsUpIcon": "square-chevrons-up",
+  "square-chevrons-up-icon": "square-chevrons-up",
   "SquareChevronUp": "square-chevron-up",
   "square-chevron-up": "square-chevron-up",
   "SquareChevronUpIcon": "square-chevron-up",
@@ -83564,6 +87302,10 @@ var lucideNames = {
   "square-dashed-plus": "square-dashed-plus",
   "SquareDashedPlusIcon": "square-dashed-plus",
   "square-dashed-plus-icon": "square-dashed-plus",
+  "SquareDashedSearch": "square-dashed-search",
+  "square-dashed-search": "square-dashed-search",
+  "SquareDashedSearchIcon": "square-dashed-search",
+  "square-dashed-search-icon": "square-dashed-search",
   "SquareDashedText": "square-dashed-text",
   "square-dashed-text": "square-dashed-text",
   "SquareDashedTextIcon": "square-dashed-text",
@@ -83614,10 +87356,126 @@ var lucideNames = {
   "square-kanban": "square-kanban",
   "SquareKanbanIcon": "square-kanban",
   "square-kanban-icon": "square-kanban",
+  "SquareKanbanPlus": "square-kanban-plus",
+  "square-kanban-plus": "square-kanban-plus",
+  "SquareKanbanPlusIcon": "square-kanban-plus",
+  "square-kanban-plus-icon": "square-kanban-plus",
+  "SquareLetterA": "square-letter-a",
+  "square-letter-a": "square-letter-a",
+  "SquareLetterAIcon": "square-letter-a",
+  "square-letter-a-icon": "square-letter-a",
+  "SquareLetterB": "square-letter-b",
+  "square-letter-b": "square-letter-b",
+  "SquareLetterBIcon": "square-letter-b",
+  "square-letter-b-icon": "square-letter-b",
+  "SquareLetterC": "square-letter-c",
+  "square-letter-c": "square-letter-c",
+  "SquareLetterCIcon": "square-letter-c",
+  "square-letter-c-icon": "square-letter-c",
+  "SquareLetterD": "square-letter-d",
+  "square-letter-d": "square-letter-d",
+  "SquareLetterDIcon": "square-letter-d",
+  "square-letter-d-icon": "square-letter-d",
+  "SquareLetterE": "square-letter-e",
+  "square-letter-e": "square-letter-e",
+  "SquareLetterEIcon": "square-letter-e",
+  "square-letter-e-icon": "square-letter-e",
+  "SquareLetterF": "square-letter-f",
+  "square-letter-f": "square-letter-f",
+  "SquareLetterFIcon": "square-letter-f",
+  "square-letter-f-icon": "square-letter-f",
+  "SquareLetterG": "square-letter-g",
+  "square-letter-g": "square-letter-g",
+  "SquareLetterGIcon": "square-letter-g",
+  "square-letter-g-icon": "square-letter-g",
+  "SquareLetterH": "square-letter-h",
+  "square-letter-h": "square-letter-h",
+  "SquareLetterHIcon": "square-letter-h",
+  "square-letter-h-icon": "square-letter-h",
+  "SquareLetterI": "square-letter-i",
+  "square-letter-i": "square-letter-i",
+  "SquareLetterIIcon": "square-letter-i",
+  "square-letter-i-icon": "square-letter-i",
+  "SquareLetterJ": "square-letter-j",
+  "square-letter-j": "square-letter-j",
+  "SquareLetterJIcon": "square-letter-j",
+  "square-letter-j-icon": "square-letter-j",
+  "SquareLetterK": "square-letter-k",
+  "square-letter-k": "square-letter-k",
+  "SquareLetterKIcon": "square-letter-k",
+  "square-letter-k-icon": "square-letter-k",
+  "SquareLetterL": "square-letter-l",
+  "square-letter-l": "square-letter-l",
+  "SquareLetterLIcon": "square-letter-l",
+  "square-letter-l-icon": "square-letter-l",
+  "SquareLetterM": "square-m",
+  "square-letter-m": "square-m",
+  "SquareLetterMIcon": "square-m",
+  "square-letter-m-icon": "square-m",
+  "SquareLetterN": "square-letter-n",
+  "square-letter-n": "square-letter-n",
+  "SquareLetterNIcon": "square-letter-n",
+  "square-letter-n-icon": "square-letter-n",
+  "SquareLetterO": "square-letter-o",
+  "square-letter-o": "square-letter-o",
+  "SquareLetterOIcon": "square-letter-o",
+  "square-letter-o-icon": "square-letter-o",
+  "SquareLetterP": "square-parking",
+  "square-letter-p": "square-parking",
+  "SquareLetterPIcon": "square-parking",
+  "square-letter-p-icon": "square-parking",
+  "SquareLetterPOff": "square-parking-off",
+  "square-letter-p-off": "square-parking-off",
+  "SquareLetterPOffIcon": "square-parking-off",
+  "square-letter-p-off-icon": "square-parking-off",
+  "SquareLetterQ": "square-letter-q",
+  "square-letter-q": "square-letter-q",
+  "SquareLetterQIcon": "square-letter-q",
+  "square-letter-q-icon": "square-letter-q",
+  "SquareLetterR": "square-letter-r",
+  "square-letter-r": "square-letter-r",
+  "SquareLetterRIcon": "square-letter-r",
+  "square-letter-r-icon": "square-letter-r",
+  "SquareLetterS": "square-letter-s",
+  "square-letter-s": "square-letter-s",
+  "SquareLetterSIcon": "square-letter-s",
+  "square-letter-s-icon": "square-letter-s",
+  "SquareLetterT": "square-letter-t",
+  "square-letter-t": "square-letter-t",
+  "SquareLetterTIcon": "square-letter-t",
+  "square-letter-t-icon": "square-letter-t",
+  "SquareLetterU": "square-letter-u",
+  "square-letter-u": "square-letter-u",
+  "SquareLetterUIcon": "square-letter-u",
+  "square-letter-u-icon": "square-letter-u",
+  "SquareLetterV": "square-letter-v",
+  "square-letter-v": "square-letter-v",
+  "SquareLetterVIcon": "square-letter-v",
+  "square-letter-v-icon": "square-letter-v",
+  "SquareLetterW": "square-letter-w",
+  "square-letter-w": "square-letter-w",
+  "SquareLetterWIcon": "square-letter-w",
+  "square-letter-w-icon": "square-letter-w",
+  "SquareLetterX": "square-letter-x",
+  "square-letter-x": "square-letter-x",
+  "SquareLetterXIcon": "square-letter-x",
+  "square-letter-x-icon": "square-letter-x",
+  "SquareLetterY": "square-letter-y",
+  "square-letter-y": "square-letter-y",
+  "SquareLetterYIcon": "square-letter-y",
+  "square-letter-y-icon": "square-letter-y",
+  "SquareLetterZ": "square-letter-z",
+  "square-letter-z": "square-letter-z",
+  "SquareLetterZIcon": "square-letter-z",
+  "square-letter-z-icon": "square-letter-z",
   "SquareLibrary": "square-library",
   "square-library": "square-library",
   "SquareLibraryIcon": "square-library",
   "square-library-icon": "square-library",
+  "SquareList": "square-list",
+  "square-list": "square-list",
+  "SquareListIcon": "square-list",
+  "square-list-icon": "square-list",
   "SquareM": "square-m",
   "square-m": "square-m",
   "SquareMenu": "square-menu",
@@ -83638,6 +87496,34 @@ var lucideNames = {
   "square-off": "square-off",
   "SquareOffIcon": "square-off",
   "square-off-icon": "square-off",
+  "SquarePadding": "square-padding",
+  "square-padding": "square-padding",
+  "SquarePaddingBottom": "square-padding-bottom",
+  "square-padding-bottom": "square-padding-bottom",
+  "SquarePaddingBottomIcon": "square-padding-bottom",
+  "square-padding-bottom-icon": "square-padding-bottom",
+  "SquarePaddingHorizontal": "square-padding-horizontal",
+  "square-padding-horizontal": "square-padding-horizontal",
+  "SquarePaddingHorizontalIcon": "square-padding-horizontal",
+  "square-padding-horizontal-icon": "square-padding-horizontal",
+  "SquarePaddingIcon": "square-padding",
+  "square-padding-icon": "square-padding",
+  "SquarePaddingLeft": "square-padding-left",
+  "square-padding-left": "square-padding-left",
+  "SquarePaddingLeftIcon": "square-padding-left",
+  "square-padding-left-icon": "square-padding-left",
+  "SquarePaddingRight": "square-padding-right",
+  "square-padding-right": "square-padding-right",
+  "SquarePaddingRightIcon": "square-padding-right",
+  "square-padding-right-icon": "square-padding-right",
+  "SquarePaddingTop": "square-padding-top",
+  "square-padding-top": "square-padding-top",
+  "SquarePaddingTopIcon": "square-padding-top",
+  "square-padding-top-icon": "square-padding-top",
+  "SquarePaddingVertical": "square-padding-vertical",
+  "square-padding-vertical": "square-padding-vertical",
+  "SquarePaddingVerticalIcon": "square-padding-vertical",
+  "square-padding-vertical-icon": "square-padding-vertical",
   "SquareParking": "square-parking",
   "square-parking": "square-parking",
   "SquareParkingIcon": "square-parking",
@@ -83672,6 +87558,10 @@ var lucideNames = {
   "square-play-icon": "square-play",
   "SquarePlus": "square-plus",
   "square-plus": "square-plus",
+  "SquarePlusCorner": "square-plus-corner",
+  "square-plus-corner": "square-plus-corner",
+  "SquarePlusCornerIcon": "square-plus-corner",
+  "square-plus-corner-icon": "square-plus-corner",
   "SquarePlusIcon": "square-plus",
   "square-plus-icon": "square-plus",
   "SquarePower": "square-power",
@@ -83748,6 +87638,42 @@ var lucideNames = {
   "square-terminal-icon": "square-terminal",
   "SquareText": "square-text",
   "square-text": "square-text",
+  "SquareTextAlignBottomCenter": "square-text-align-bottom-center",
+  "square-text-align-bottom-center": "square-text-align-bottom-center",
+  "SquareTextAlignBottomCenterIcon": "square-text-align-bottom-center",
+  "square-text-align-bottom-center-icon": "square-text-align-bottom-center",
+  "SquareTextAlignBottomLeft": "square-text-align-bottom-left",
+  "square-text-align-bottom-left": "square-text-align-bottom-left",
+  "SquareTextAlignBottomLeftIcon": "square-text-align-bottom-left",
+  "square-text-align-bottom-left-icon": "square-text-align-bottom-left",
+  "SquareTextAlignBottomRight": "square-text-align-bottom-right",
+  "square-text-align-bottom-right": "square-text-align-bottom-right",
+  "SquareTextAlignBottomRightIcon": "square-text-align-bottom-right",
+  "square-text-align-bottom-right-icon": "square-text-align-bottom-right",
+  "SquareTextAlignMiddleCenter": "square-text-align-middle-center",
+  "square-text-align-middle-center": "square-text-align-middle-center",
+  "SquareTextAlignMiddleCenterIcon": "square-text-align-middle-center",
+  "square-text-align-middle-center-icon": "square-text-align-middle-center",
+  "SquareTextAlignMiddleLeft": "square-text-align-middle-left",
+  "square-text-align-middle-left": "square-text-align-middle-left",
+  "SquareTextAlignMiddleLeftIcon": "square-text-align-middle-left",
+  "square-text-align-middle-left-icon": "square-text-align-middle-left",
+  "SquareTextAlignMiddleRight": "square-text-align-middle-right",
+  "square-text-align-middle-right": "square-text-align-middle-right",
+  "SquareTextAlignMiddleRightIcon": "square-text-align-middle-right",
+  "square-text-align-middle-right-icon": "square-text-align-middle-right",
+  "SquareTextAlignTopCenter": "square-text-align-top-center",
+  "square-text-align-top-center": "square-text-align-top-center",
+  "SquareTextAlignTopCenterIcon": "square-text-align-top-center",
+  "square-text-align-top-center-icon": "square-text-align-top-center",
+  "SquareTextAlignTopLeft": "square-text-align-top-left",
+  "square-text-align-top-left": "square-text-align-top-left",
+  "SquareTextAlignTopLeftIcon": "square-text-align-top-left",
+  "square-text-align-top-left-icon": "square-text-align-top-left",
+  "SquareTextAlignTopRight": "square-text-align-top-right",
+  "square-text-align-top-right": "square-text-align-top-right",
+  "SquareTextAlignTopRightIcon": "square-text-align-top-right",
+  "square-text-align-top-right-icon": "square-text-align-top-right",
   "SquareTextIcon": "square-text",
   "square-text-icon": "square-text",
   "SquareUser": "square-user",
@@ -83774,6 +87700,14 @@ var lucideNames = {
   "squirrel": "squirrel",
   "SquirrelIcon": "squirrel",
   "squirrel-icon": "squirrel",
+  "StairsArrowDownLeft": "stairs-arrow-down-left",
+  "stairs-arrow-down-left": "stairs-arrow-down-left",
+  "StairsArrowDownLeftIcon": "stairs-arrow-down-left",
+  "stairs-arrow-down-left-icon": "stairs-arrow-down-left",
+  "StairsArrowUpRight": "stairs-arrow-up-right",
+  "stairs-arrow-up-right": "stairs-arrow-up-right",
+  "StairsArrowUpRightIcon": "stairs-arrow-up-right",
+  "stairs-arrow-up-right-icon": "stairs-arrow-up-right",
   "Stamp": "stamp",
   "stamp": "stamp",
   "StampIcon": "stamp",
@@ -83810,6 +87744,10 @@ var lucideNames = {
   "star-x": "star-x",
   "StarXIcon": "star-x",
   "star-x-icon": "star-x",
+  "SteeringWheel": "steering-wheel",
+  "steering-wheel": "steering-wheel",
+  "SteeringWheelIcon": "steering-wheel",
+  "steering-wheel-icon": "steering-wheel",
   "StepBack": "step-back",
   "step-back": "step-back",
   "StepBackIcon": "step-back",
@@ -83878,6 +87816,34 @@ var lucideNames = {
   "strikethrough": "strikethrough",
   "StrikethroughIcon": "strikethrough",
   "strikethrough-icon": "strikethrough",
+  "StrokeLineCapButt": "stroke-line-cap-butt",
+  "stroke-line-cap-butt": "stroke-line-cap-butt",
+  "StrokeLineCapButtIcon": "stroke-line-cap-butt",
+  "stroke-line-cap-butt-icon": "stroke-line-cap-butt",
+  "StrokeLineCapRound": "stroke-line-cap-round",
+  "stroke-line-cap-round": "stroke-line-cap-round",
+  "StrokeLineCapRoundIcon": "stroke-line-cap-round",
+  "stroke-line-cap-round-icon": "stroke-line-cap-round",
+  "StrokeLineCapSquare": "stroke-line-cap-square",
+  "stroke-line-cap-square": "stroke-line-cap-square",
+  "StrokeLineCapSquareIcon": "stroke-line-cap-square",
+  "stroke-line-cap-square-icon": "stroke-line-cap-square",
+  "StrokeLineJoinBevel": "stroke-line-join-bevel",
+  "stroke-line-join-bevel": "stroke-line-join-bevel",
+  "StrokeLineJoinBevelIcon": "stroke-line-join-bevel",
+  "stroke-line-join-bevel-icon": "stroke-line-join-bevel",
+  "StrokeLineJoinMiter": "stroke-line-join-miter",
+  "stroke-line-join-miter": "stroke-line-join-miter",
+  "StrokeLineJoinMiterIcon": "stroke-line-join-miter",
+  "stroke-line-join-miter-icon": "stroke-line-join-miter",
+  "StrokeLineJoinRound": "stroke-line-join-round",
+  "stroke-line-join-round": "stroke-line-join-round",
+  "StrokeLineJoinRoundIcon": "stroke-line-join-round",
+  "stroke-line-join-round-icon": "stroke-line-join-round",
+  "StrokeWidth": "stroke-width",
+  "stroke-width": "stroke-width",
+  "StrokeWidthIcon": "stroke-width",
+  "stroke-width-icon": "stroke-width",
   "Subscript": "subscript",
   "subscript": "subscript",
   "SubscriptIcon": "subscript",
@@ -83984,6 +87950,10 @@ var lucideNames = {
   "table-rows-split-icon": "table-rows-split",
   "Tablet": "tablet",
   "tablet": "tablet",
+  "TableTennis": "table-tennis",
+  "table-tennis": "table-tennis",
+  "TableTennisIcon": "table-tennis",
+  "table-tennis-icon": "table-tennis",
   "TabletIcon": "tablet",
   "tablet-icon": "tablet",
   "Tablets": "tablets",
@@ -84042,6 +88012,10 @@ var lucideNames = {
   "telescope": "telescope",
   "TelescopeIcon": "telescope",
   "telescope-icon": "telescope",
+  "TennisBall": "tennis-ball",
+  "tennis-ball": "tennis-ball",
+  "TennisBallIcon": "tennis-ball",
+  "tennis-ball-icon": "tennis-ball",
   "Tent": "tent",
   "tent": "tent",
   "TentIcon": "tent",
@@ -84118,6 +88092,10 @@ var lucideNames = {
   "text-initial": "text-initial",
   "TextInitialIcon": "text-initial",
   "text-initial-icon": "text-initial",
+  "TextPen": "text-pen",
+  "text-pen": "text-pen",
+  "TextPenIcon": "text-pen",
+  "text-pen-icon": "text-pen",
   "TextQuote": "text-quote",
   "text-quote": "text-quote",
   "TextQuoteIcon": "text-quote",
@@ -84230,6 +88208,10 @@ var lucideNames = {
   "toilet": "toilet",
   "ToiletIcon": "toilet",
   "toilet-icon": "toilet",
+  "Tombstone": "tombstone",
+  "tombstone": "tombstone",
+  "TombstoneIcon": "tombstone",
+  "tombstone-icon": "tombstone",
   "Toolbox": "toolbox",
   "toolbox": "toolbox",
   "ToolboxIcon": "toolbox",
@@ -84296,6 +88278,10 @@ var lucideNames = {
   "train-front-tunnel": "train-front-tunnel",
   "TrainFrontTunnelIcon": "train-front-tunnel",
   "train-front-tunnel-icon": "train-front-tunnel",
+  "TrainHighSpeed": "train-high-speed",
+  "train-high-speed": "train-high-speed",
+  "TrainHighSpeedIcon": "train-high-speed",
+  "train-high-speed-icon": "train-high-speed",
   "TrainIcon": "tram-front",
   "train-icon": "tram-front",
   "TrainTrack": "train-track",
@@ -84318,6 +88304,10 @@ var lucideNames = {
   "trash-2-icon": "trash-2",
   "TrashIcon": "trash-2",
   "trash-icon": "trash-2",
+  "TrashLeaf": "trash-leaf",
+  "trash-leaf": "trash-leaf",
+  "TrashLeafIcon": "trash-leaf",
+  "trash-leaf-icon": "trash-leaf",
   "TrashOff": "trash-off",
   "trash-off": "trash-off",
   "TrashOffIcon": "trash-off",
@@ -84360,6 +88350,10 @@ var lucideNames = {
   "triangle-dashed": "triangle-dashed",
   "TriangleDashedIcon": "triangle-dashed",
   "triangle-dashed-icon": "triangle-dashed",
+  "TriangleExclamationPoint": "triangle-alert",
+  "triangle-exclamation-point": "triangle-alert",
+  "TriangleExclamationPointIcon": "triangle-alert",
+  "triangle-exclamation-point-icon": "triangle-alert",
   "TriangleIcon": "triangle",
   "triangle-icon": "triangle",
   "TriangleRight": "triangle-right",
@@ -84532,6 +88526,10 @@ var lucideNames = {
   "user-cog-2-icon": "user-round-cog",
   "UserCogIcon": "user-cog",
   "user-cog-icon": "user-cog",
+  "UserExclamationPoint": "user-exclamation-point",
+  "user-exclamation-point": "user-exclamation-point",
+  "UserExclamationPointIcon": "user-exclamation-point",
+  "user-exclamation-point-icon": "user-exclamation-point",
   "UserGroup": "user-group",
   "user-group": "user-group",
   "UserGroupIcon": "user-group",
@@ -84576,10 +88574,18 @@ var lucideNames = {
   "user-round-check": "user-round-check",
   "UserRoundCheckIcon": "user-round-check",
   "user-round-check-icon": "user-round-check",
+  "UserRoundClock": "user-round-clock",
+  "user-round-clock": "user-round-clock",
+  "UserRoundClockIcon": "user-round-clock",
+  "user-round-clock-icon": "user-round-clock",
   "UserRoundCog": "user-round-cog",
   "user-round-cog": "user-round-cog",
   "UserRoundCogIcon": "user-round-cog",
   "user-round-cog-icon": "user-round-cog",
+  "UserRoundExclamationPoint": "user-round-exclamation-point",
+  "user-round-exclamation-point": "user-round-exclamation-point",
+  "UserRoundExclamationPointIcon": "user-round-exclamation-point",
+  "user-round-exclamation-point-icon": "user-round-exclamation-point",
   "UserRoundGroup": "user-round-group",
   "user-round-group": "user-round-group",
   "UserRoundGroupIcon": "user-round-group",
@@ -84606,10 +88612,18 @@ var lucideNames = {
   "user-round-search": "user-round-search",
   "UserRoundSearchIcon": "user-round-search",
   "user-round-search-icon": "user-round-search",
+  "UserRoundShield": "user-round-shield",
+  "user-round-shield": "user-round-shield",
+  "UserRoundShieldIcon": "user-round-shield",
+  "user-round-shield-icon": "user-round-shield",
   "UserRoundStar": "user-round-star",
   "user-round-star": "user-round-star",
   "UserRoundStarIcon": "user-round-star",
   "user-round-star-icon": "user-round-star",
+  "UserRoundStethoscope": "user-round-stethoscope",
+  "user-round-stethoscope": "user-round-stethoscope",
+  "UserRoundStethoscopeIcon": "user-round-stethoscope",
+  "user-round-stethoscope-icon": "user-round-stethoscope",
   "UserRoundX": "user-round-x",
   "user-round-x": "user-round-x",
   "UserRoundXIcon": "user-round-x",
@@ -84620,6 +88634,10 @@ var lucideNames = {
   "users-2": "users-round",
   "Users2Icon": "users-round",
   "users-2-icon": "users-round",
+  "UsersCollaboration": "users-collaboration",
+  "users-collaboration": "users-collaboration",
+  "UsersCollaborationIcon": "users-collaboration",
+  "users-collaboration-icon": "users-collaboration",
   "UserSearch": "user-search",
   "user-search": "user-search",
   "UserSearchIcon": "user-search",
@@ -84640,6 +88658,10 @@ var lucideNames = {
   "user-square-icon": "square-user",
   "UsersRound": "users-round",
   "users-round": "users-round",
+  "UsersRoundCollaboration": "users-round-collaboration",
+  "users-round-collaboration": "users-round-collaboration",
+  "UsersRoundCollaborationIcon": "users-round-collaboration",
+  "users-round-collaboration-icon": "users-round-collaboration",
   "UsersRoundIcon": "users-round",
   "users-round-icon": "users-round",
   "UserStar": "user-star",
@@ -84806,6 +88828,10 @@ var lucideNames = {
   "warehouse": "warehouse",
   "WarehouseIcon": "warehouse",
   "warehouse-icon": "warehouse",
+  "WarehouseWaves": "warehouse-waves",
+  "warehouse-waves": "warehouse-waves",
+  "WarehouseWavesIcon": "warehouse-waves",
+  "warehouse-waves-icon": "warehouse-waves",
   "WashingMachine": "washing-machine",
   "washing-machine": "washing-machine",
   "WashingMachineIcon": "washing-machine",
@@ -85108,7 +89134,6 @@ var lucideSymbols = {
   "a-arrow-down": "AArrowDown",
   "a-arrow-up": "AArrowUp",
   "a-large-small": "ALargeSmall",
-  "accessibility": "Accessibility",
   "activity": "Activity",
   "ad": "Ad",
   "air-vent": "AirVent",
@@ -85152,9 +89177,16 @@ var lucideSymbols = {
   "aperture": "Aperture",
   "app-window": "AppWindow",
   "app-window-mac": "AppWindowMac",
+  "app-window-mac-minus": "AppWindowMacMinus",
+  "app-window-mac-plus": "AppWindowMacPlus",
+  "app-window-mac-x": "AppWindowMacX",
+  "app-window-minus": "AppWindowMinus",
+  "app-window-plus": "AppWindowPlus",
+  "app-window-x": "AppWindowX",
   "apple": "Apple",
   "archive": "Archive",
-  "archive-restore": "ArchiveRestore",
+  "archive-arrow-down": "ArchiveArrowDown",
+  "archive-restore": "ArchiveArrowUp",
   "archive-x": "ArchiveX",
   "armchair": "Armchair",
   "armenian-dram": "ArmenianDram",
@@ -85200,8 +89232,17 @@ var lucideSymbols = {
   "arrow-up-to-line": "ArrowUpToLine",
   "arrow-up-wide-narrow": "ArrowUpWideNarrow",
   "arrow-up-za": "ArrowUpZA",
+  "unfold-vertical": "ArrowsFromAxisDashedHorizontal",
+  "unfold-horizontal": "ArrowsFromAxisDashedVertical",
+  "arrows-from-axis-horizontal": "ArrowsFromAxisHorizontal",
+  "arrows-from-axis-vertical": "ArrowsFromAxisVertical",
+  "fold-vertical": "ArrowsToAxisDashedHorizontal",
+  "fold-horizontal": "ArrowsToAxisDashedVertical",
+  "arrows-to-axis-horizontal": "ArrowsToAxisHorizontal",
+  "arrows-to-axis-vertical": "ArrowsToAxisVertical",
   "arrows-up-from-line": "ArrowsUpFromLine",
   "asterisk": "Asterisk",
+  "asterism": "Asterism",
   "astroid": "Astroid",
   "at-sign": "AtSign",
   "atom": "Atom",
@@ -85209,17 +89250,20 @@ var lucideSymbols = {
   "audio-lines-off": "AudioLinesOff",
   "audio-lines-x": "AudioLinesX",
   "audio-waveform": "AudioWaveform",
+  "avocado": "Avocado",
   "award": "Award",
   "axe": "Axe",
   "axis-3d": "Axis3d",
+  "azerbaijani-manat": "AzerbaijaniManat",
   "baby": "Baby",
   "backpack": "Backpack",
+  "bacon": "Bacon",
   "badge": "Badge",
-  "badge-alert": "BadgeAlert",
   "badge-cent": "BadgeCent",
   "badge-check": "BadgeCheck",
   "badge-dollar-sign": "BadgeDollarSign",
   "badge-euro": "BadgeEuro",
+  "badge-alert": "BadgeExclamationPoint",
   "badge-indian-rupee": "BadgeIndianRupee",
   "badge-info": "BadgeInfo",
   "badge-japanese-yen": "BadgeJapaneseYen",
@@ -85233,6 +89277,8 @@ var lucideSymbols = {
   "badge-turkish-lira": "BadgeTurkishLira",
   "badge-x": "BadgeX",
   "baggage-claim": "BaggageClaim",
+  "balcony": "Balcony",
+  "ball-wave": "BallWave",
   "balloon": "Balloon",
   "ban": "Ban",
   "banana": "Banana",
@@ -85245,15 +89291,18 @@ var lucideSymbols = {
   "banknote-x": "BanknoteX",
   "barcode": "Barcode",
   "barrel": "Barrel",
+  "baseball": "Baseball",
   "baseline": "Baseline",
+  "basketball": "Basketball",
   "bath": "Bath",
   "battery": "Battery",
   "battery-charging": "BatteryCharging",
+  "battery-warning": "BatteryExclamationPoint",
   "battery-full": "BatteryFull",
   "battery-low": "BatteryLow",
   "battery-medium": "BatteryMedium",
   "battery-plus": "BatteryPlus",
-  "battery-warning": "BatteryWarning",
+  "beach-ball": "BeachBall",
   "beaker": "Beaker",
   "bean": "Bean",
   "bean-off": "BeanOff",
@@ -85264,6 +89313,7 @@ var lucideSymbols = {
   "beef-off": "BeefOff",
   "beer": "Beer",
   "beer-off": "BeerOff",
+  "belarusian-ruble": "BelarusianRuble",
   "bell": "Bell",
   "bell-check": "BellCheck",
   "bell-dot": "BellDot",
@@ -85277,7 +89327,6 @@ var lucideSymbols = {
   "between-vertical-end": "BetweenVerticalEnd",
   "between-vertical-start": "BetweenVerticalStart",
   "biceps-flexed": "BicepsFlexed",
-  "bike": "Bike",
   "binary": "Binary",
   "binoculars": "Binoculars",
   "biohazard": "Biohazard",
@@ -85292,20 +89341,19 @@ var lucideSymbols = {
   "bluetooth-connected": "BluetoothConnected",
   "bluetooth-off": "BluetoothOff",
   "bluetooth-searching": "BluetoothSearching",
-  "bold": "Bold",
   "bolt": "Bolt",
   "bomb": "Bomb",
   "bone": "Bone",
   "bone-fracture": "BoneFracture",
   "book": "Book",
   "book-a": "BookA",
-  "book-alert": "BookAlert",
   "book-audio": "BookAudio",
   "book-bookmark": "BookBookmark",
   "book-check": "BookCheck",
   "book-copy": "BookCopy",
   "book-dashed": "BookDashed",
   "book-down": "BookDown",
+  "book-alert": "BookExclamationPoint",
   "book-headphones": "BookHeadphones",
   "book-heart": "BookHeart",
   "book-image": "BookImage",
@@ -85331,17 +89379,28 @@ var lucideSymbols = {
   "bookmark-x": "BookmarkX",
   "boom-box": "BoomBox",
   "bot": "Bot",
+  "bot-check": "BotCheck",
   "bot-message-square": "BotMessageSquare",
+  "bot-minus": "BotMinus",
   "bot-off": "BotOff",
+  "bot-plus": "BotPlus",
+  "bot-x": "BotX",
   "bottle-wine": "BottleWine",
   "bow-arrow": "BowArrow",
+  "bowl-chopsticks": "BowlChopsticks",
+  "bowling": "Bowling",
   "box": "Box",
+  "box-dashed": "BoxDashed",
   "boxes": "Boxes",
+  "boxes-linked": "BoxesLinked",
+  "boxing-glove": "BoxingGlove",
   "braces": "Braces",
+  "braces-sigma": "BracesSigma",
   "brackets": "Brackets",
   "brain": "Brain",
   "brain-circuit": "BrainCircuit",
   "brain-cog": "BrainCog",
+  "brain-off": "BrainOff",
   "brick-wall": "BrickWall",
   "brick-wall-fire": "BrickWallFire",
   "brick-wall-shield": "BrickWallShield",
@@ -85361,6 +89420,8 @@ var lucideSymbols = {
   "bug": "Bug",
   "bug-off": "BugOff",
   "bug-play": "BugPlay",
+  "bug-stop": "BugStop",
+  "bug-x": "BugX",
   "building": "Building",
   "building-complex": "BuildingComplex",
   "building-complex-plus": "BuildingComplexPlus",
@@ -85374,9 +89435,12 @@ var lucideSymbols = {
   "calendar": "Calendar",
   "calendar-1": "Calendar1",
   "calendar-arrow-down": "CalendarArrowDown",
+  "calendar-arrow-left": "CalendarArrowLeft",
+  "calendar-arrow-right": "CalendarArrowRight",
   "calendar-arrow-up": "CalendarArrowUp",
   "calendar-check": "CalendarCheck",
   "calendar-check-2": "CalendarCheck2",
+  "calendar-chevrons-left": "CalendarChevronsLeft",
   "calendar-chevrons-right": "CalendarChevronsRight",
   "calendar-clock": "CalendarClock",
   "calendar-cog": "CalendarCog",
@@ -85403,6 +89467,7 @@ var lucideSymbols = {
   "candy-off": "CandyOff",
   "cannabis": "Cannabis",
   "cannabis-off": "CannabisOff",
+  "cap": "Cap",
   "captions": "Captions",
   "captions-off": "CaptionsOff",
   "car": "Car",
@@ -85411,6 +89476,14 @@ var lucideSymbols = {
   "car-taxi-front": "CarTaxiFront",
   "caravan": "Caravan",
   "card-sim": "CardSim",
+  "carets-from-axis-dashed-horizontal": "CaretsFromAxisDashedHorizontal",
+  "carets-from-axis-dashed-vertical": "CaretsFromAxisDashedVertical",
+  "carets-from-axis-horizontal": "CaretsFromAxisHorizontal",
+  "carets-from-axis-vertical": "CaretsFromAxisVertical",
+  "triangles-centerline-dashed-horizontal": "CaretsToAxisDashedHorizontal",
+  "triangles-centerline-dashed-vertical": "CaretsToAxisDashedVertical",
+  "carets-to-axis-horizontal": "CaretsToAxisHorizontal",
+  "carets-to-axis-vertical": "CaretsToAxisVertical",
   "carrot": "Carrot",
   "carton": "Carton",
   "carton-off": "CartonOff",
@@ -85423,12 +89496,14 @@ var lucideSymbols = {
   "cat": "Cat",
   "cctv": "Cctv",
   "cctv-off": "CctvOff",
+  "certificate": "Certificate",
   "chart-area": "ChartArea",
   "chart-bar": "ChartBar",
   "chart-bar-big": "ChartBarBig",
   "chart-bar-decreasing": "ChartBarDecreasing",
   "chart-bar-increasing": "ChartBarIncreasing",
   "chart-bar-stacked": "ChartBarStacked",
+  "chart-bell-curve": "ChartBellCurve",
   "chart-candlestick": "ChartCandlestick",
   "chart-column": "ChartColumn",
   "chart-column-big": "ChartColumnBig",
@@ -85444,11 +89519,14 @@ var lucideSymbols = {
   "chart-no-axes-combined": "ChartNoAxesCombined",
   "chart-no-axes-gantt": "ChartNoAxesGantt",
   "chart-pie": "ChartPie",
+  "chart-quadrant": "ChartQuadrant",
+  "chart-radar": "ChartRadar",
   "chart-scatter": "ChartScatter",
   "chart-spline": "ChartSpline",
   "check": "Check",
   "check-check": "CheckCheck",
   "check-line": "CheckLine",
+  "cheese": "Cheese",
   "chef-hat": "ChefHat",
   "cherry": "Cherry",
   "chess-bishop": "ChessBishop",
@@ -85465,32 +89543,48 @@ var lucideSymbols = {
   "chevron-up": "ChevronUp",
   "chevrons-down": "ChevronsDown",
   "chevrons-down-up": "ChevronsDownUp",
+  "chevrons-down-up-offset": "ChevronsDownUpOffset",
+  "chevrons-from-axis-dashed-horizontal": "ChevronsFromAxisDashedHorizontal",
+  "chevrons-from-axis-dashed-vertical": "ChevronsFromAxisDashedVertical",
+  "chevrons-from-axis-horizontal": "ChevronsFromAxisHorizontal",
+  "chevrons-from-axis-vertical": "ChevronsFromAxisVertical",
   "chevrons-left": "ChevronsLeft",
   "chevrons-left-right": "ChevronsLeftRight",
   "chevrons-left-right-ellipsis": "ChevronsLeftRightEllipsis",
   "chevrons-right": "ChevronsRight",
   "chevrons-right-left": "ChevronsRightLeft",
+  "chevrons-right-left-offset": "ChevronsRightLeftOffset",
+  "chevrons-to-axis-dashed-horizontal": "ChevronsToAxisDashedHorizontal",
+  "chevrons-to-axis-dashed-vertical": "ChevronsToAxisDashedVertical",
+  "chevrons-to-axis-horizontal": "ChevronsToAxisHorizontal",
+  "chevrons-to-axis-vertical": "ChevronsToAxisVertical",
   "chevrons-up": "ChevronsUp",
   "chevrons-up-down": "ChevronsUpDown",
+  "chocolate-bar": "ChocolateBar",
   "church": "Church",
   "cigarette": "Cigarette",
   "cigarette-off": "CigaretteOff",
+  "cinema": "Cinema",
   "circle": "Circle",
-  "circle-alert": "CircleAlert",
   "circle-arrow-down": "CircleArrowDown",
+  "circle-arrow-out-down-left": "CircleArrowDownLeftExit",
+  "circle-arrow-out-down-right": "CircleArrowDownRightExit",
   "circle-arrow-left": "CircleArrowLeft",
-  "circle-arrow-out-down-left": "CircleArrowOutDownLeft",
-  "circle-arrow-out-down-right": "CircleArrowOutDownRight",
-  "circle-arrow-out-up-left": "CircleArrowOutUpLeft",
-  "circle-arrow-out-up-right": "CircleArrowOutUpRight",
   "circle-arrow-right": "CircleArrowRight",
   "circle-arrow-up": "CircleArrowUp",
+  "circle-arrow-out-up-left": "CircleArrowUpLeftExit",
+  "circle-arrow-out-up-right": "CircleArrowUpRightExit",
+  "circle-bounce": "CircleBounce",
   "circle-check": "CircleCheck",
   "circle-check-big": "CircleCheckBig",
   "circle-chevron-down": "CircleChevronDown",
   "circle-chevron-left": "CircleChevronLeft",
   "circle-chevron-right": "CircleChevronRight",
   "circle-chevron-up": "CircleChevronUp",
+  "circle-chevrons-down": "CircleChevronsDown",
+  "circle-chevrons-left": "CircleChevronsLeft",
+  "circle-chevrons-right": "CircleChevronsRight",
+  "circle-chevrons-up": "CircleChevronsUp",
   "circle-dashed": "CircleDashed",
   "circle-dashed-check": "CircleDashedCheck",
   "circle-divide": "CircleDivide",
@@ -85500,15 +89594,45 @@ var lucideSymbols = {
   "circle-ellipsis": "CircleEllipsis",
   "circle-equal": "CircleEqual",
   "circle-euro": "CircleEuro",
+  "circle-alert": "CircleExclamationPoint",
   "circle-fading-arrow-up": "CircleFadingArrowUp",
+  "circle-fading-check": "CircleFadingCheck",
+  "circle-fading-play": "CircleFadingPlay",
   "circle-fading-plus": "CircleFadingPlus",
   "circle-gauge": "CircleGauge",
+  "circle-letter-a": "CircleLetterA",
+  "circle-letter-b": "CircleLetterB",
+  "copyright": "CircleLetterC",
+  "circle-letter-d": "CircleLetterD",
+  "circle-letter-e": "CircleLetterE",
+  "circle-letter-f": "CircleLetterF",
+  "circle-letter-g": "CircleLetterG",
+  "circle-letter-h": "CircleLetterH",
+  "circle-letter-i": "CircleLetterI",
+  "circle-letter-j": "CircleLetterJ",
+  "circle-letter-k": "CircleLetterK",
+  "circle-letter-l": "CircleLetterL",
+  "circle-letter-m": "CircleLetterM",
+  "circle-letter-n": "CircleLetterN",
+  "circle-letter-o": "CircleLetterO",
+  "circle-parking": "CircleLetterP",
+  "circle-parking-off": "CircleLetterPOff",
+  "circle-letter-q": "CircleLetterQ",
+  "circle-letter-r": "CircleLetterR",
+  "circle-letter-s": "CircleLetterS",
+  "circle-letter-t": "CircleLetterT",
+  "circle-letter-u": "CircleLetterU",
+  "circle-letter-v": "CircleLetterV",
+  "circle-letter-w": "CircleLetterW",
+  "circle-letter-x": "CircleLetterX",
+  "circle-letter-y": "CircleLetterY",
+  "circle-letter-z": "CircleLetterZ",
+  "circle-list": "CircleList",
   "circle-minus": "CircleMinus",
   "circle-off": "CircleOff",
-  "circle-parking": "CircleParking",
-  "circle-parking-off": "CircleParkingOff",
   "circle-pause": "CirclePause",
   "circle-percent": "CirclePercent",
+  "circle-person-arms-spread": "CirclePersonArmsSpread",
   "circle-pile": "CirclePile",
   "circle-play": "CirclePlay",
   "circle-plus": "CirclePlus",
@@ -85518,6 +89642,7 @@ var lucideSymbols = {
   "circle-slash": "CircleSlash",
   "circle-slash-2": "CircleSlash2",
   "circle-small": "CircleSmall",
+  "circle-speed-lines": "CircleSpeedLines",
   "circle-star": "CircleStar",
   "circle-stop": "CircleStop",
   "circle-user": "CircleUser",
@@ -85554,22 +89679,22 @@ var lucideSymbols = {
   "clock-7": "Clock7",
   "clock-8": "Clock8",
   "clock-9": "Clock9",
-  "clock-alert": "ClockAlert",
   "clock-arrow-down": "ClockArrowDown",
   "clock-arrow-left": "ClockArrowLeft",
   "clock-arrow-right": "ClockArrowRight",
   "clock-arrow-up": "ClockArrowUp",
   "clock-check": "ClockCheck",
+  "clock-alert": "ClockExclamationPoint",
   "clock-fading": "ClockFading",
   "clock-plus": "ClockPlus",
   "closed-caption": "ClosedCaption",
   "cloud": "Cloud",
-  "cloud-alert": "CloudAlert",
   "cloud-backup": "CloudBackup",
   "cloud-check": "CloudCheck",
   "cloud-cog": "CloudCog",
   "cloud-download": "CloudDownload",
   "cloud-drizzle": "CloudDrizzle",
+  "cloud-alert": "CloudExclamationPoint",
   "cloud-fog": "CloudFog",
   "cloud-hail": "CloudHail",
   "cloud-lightning": "CloudLightning",
@@ -85592,6 +89717,8 @@ var lucideSymbols = {
   "cog": "Cog",
   "coins": "Coins",
   "columns-2": "Columns2",
+  "columns-2-plus-left": "Columns2PlusLeft",
+  "columns-2-plus-right": "Columns2PlusRight",
   "columns-3": "Columns3",
   "columns-3-cog": "Columns3Cog",
   "columns-4": "Columns4",
@@ -85616,7 +89743,6 @@ var lucideSymbols = {
   "copy-slash": "CopySlash",
   "copy-x": "CopyX",
   "copyleft": "Copyleft",
-  "copyright": "Copyright",
   "corner-down-left": "CornerDownLeft",
   "corner-down-right": "CornerDownRight",
   "corner-left-down": "CornerLeftDown",
@@ -85626,6 +89752,7 @@ var lucideSymbols = {
   "corner-up-left": "CornerUpLeft",
   "corner-up-right": "CornerUpRight",
   "cpu": "Cpu",
+  "cpu-ai": "CpuAi",
   "creative-commons": "CreativeCommons",
   "credit-card": "CreditCard",
   "credit-card-check": "CreditCardCheck",
@@ -85649,6 +89776,7 @@ var lucideSymbols = {
   "database-arrow-up": "DatabaseArrowUp",
   "database-backup": "DatabaseBackup",
   "database-check": "DatabaseCheck",
+  "database-cog": "DatabaseCog",
   "database-minus": "DatabaseMinus",
   "database-plus": "DatabasePlus",
   "database-search": "DatabaseSearch",
@@ -85658,6 +89786,9 @@ var lucideSymbols = {
   "decimals-arrow-right": "DecimalsArrowRight",
   "delete": "Delete",
   "dessert": "Dessert",
+  "diagram-flow-horizontal": "DiagramFlowHorizontal",
+  "diagram-flow-vertical": "DiagramFlowVertical",
+  "diagram-sankey": "DiagramSankey",
   "diameter": "Diameter",
   "diamond": "Diamond",
   "diamond-minus": "DiamondMinus",
@@ -85675,11 +89806,13 @@ var lucideSymbols = {
   "disc-2": "Disc2",
   "disc-3": "Disc3",
   "disc-album": "DiscAlbum",
+  "display-port": "DisplayPort",
   "divide": "Divide",
   "dna": "Dna",
   "dna-off": "DnaOff",
   "dock": "Dock",
   "dog": "Dog",
+  "doghouse": "Doghouse",
   "dollar-sign": "DollarSign",
   "dome": "Dome",
   "donut": "Donut",
@@ -85703,16 +89836,22 @@ var lucideSymbols = {
   "dumbbell": "Dumbbell",
   "ear": "Ear",
   "ear-off": "EarOff",
+  "earbuds": "Earbuds",
+  "earbuds-off": "EarbudsOff",
   "earth": "Earth",
   "earth-lock": "EarthLock",
   "eclipse": "Eclipse",
   "egg": "Egg",
   "egg-fried": "EggFried",
   "egg-off": "EggOff",
+  "music-2": "EighthNote",
+  "music": "EighthNotes",
   "eject": "Eject",
+  "elevator": "Elevator",
   "ellipse": "Ellipse",
   "ellipsis": "Ellipsis",
   "ellipsis-vertical": "EllipsisVertical",
+  "emirati-dirham": "EmiratiDirham",
   "engine": "Engine",
   "equal": "Equal",
   "equal-approximately": "EqualApproximately",
@@ -85722,6 +89861,7 @@ var lucideSymbols = {
   "ethernet-port": "EthernetPort",
   "euro": "Euro",
   "ev-charger": "EvCharger",
+  "exclamation-mark": "ExclamationMark",
   "expand": "Expand",
   "external-link": "ExternalLink",
   "eye": "Eye",
@@ -85759,6 +89899,7 @@ var lucideSymbols = {
   "file-code": "FileCode",
   "file-code-corner": "FileCodeCorner",
   "file-cog": "FileCog",
+  "file-database": "FileDatabase",
   "file-diff": "FileDiff",
   "file-digit": "FileDigit",
   "file-down": "FileDown",
@@ -85789,6 +89930,7 @@ var lucideSymbols = {
   "file-symlink": "FileSymlink",
   "file-terminal": "FileTerminal",
   "file-text": "FileText",
+  "file-text-sparkles": "FileTextSparkles",
   "file-type": "FileType",
   "file-type-corner": "FileTypeCorner",
   "file-up": "FileUp",
@@ -85820,8 +89962,6 @@ var lucideSymbols = {
   "flower": "Flower",
   "flower-2": "Flower2",
   "focus": "Focus",
-  "fold-horizontal": "FoldHorizontal",
-  "fold-vertical": "FoldVertical",
   "folder": "Folder",
   "folder-archive": "FolderArchive",
   "folder-bookmark": "FolderBookmark",
@@ -85840,11 +89980,13 @@ var lucideSymbols = {
   "folder-key": "FolderKey",
   "folder-lock": "FolderLock",
   "folder-minus": "FolderMinus",
+  "folder-network": "FolderNetwork",
   "folder-open": "FolderOpen",
   "folder-open-dot": "FolderOpenDot",
   "folder-output": "FolderOutput",
   "folder-pen": "FolderPen",
   "folder-plus": "FolderPlus",
+  "folder-plus-corner": "FolderPlusCorner",
   "folder-root": "FolderRoot",
   "folder-search": "FolderSearch",
   "folder-search-2": "FolderSearch2",
@@ -85852,8 +89994,12 @@ var lucideSymbols = {
   "folder-sync": "FolderSync",
   "folder-tree": "FolderTree",
   "folder-up": "FolderUp",
+  "folder-user": "FolderUser",
+  "folder-users": "FolderUsers",
   "folder-x": "FolderX",
   "folders": "Folders",
+  "football": "Football",
+  "football-helmet": "FootballHelmet",
   "footprints": "Footprints",
   "forklift": "Forklift",
   "form": "Form",
@@ -85903,27 +90049,41 @@ var lucideSymbols = {
   "glass-water": "GlassWater",
   "glasses": "Glasses",
   "globe": "Globe",
+  "globe-ban": "GlobeBan",
   "globe-check": "GlobeCheck",
+  "globe-clock": "GlobeClock",
   "globe-code": "GlobeCode",
   "globe-lock": "GlobeLock",
   "globe-off": "GlobeOff",
+  "globe-plus": "GlobePlus",
   "globe-x": "GlobeX",
   "goal": "Goal",
+  "golf-ball": "GolfBall",
   "gpu": "Gpu",
   "graduation-cap": "GraduationCap",
   "grape": "Grape",
+  "graph-hub": "GraphHub",
+  "graph-path": "GraphPath",
+  "graph-ring": "GraphRing",
+  "graph-star": "GraphStar",
   "grid-2-x-2": "Grid2x2",
   "grid-2-x-2-check": "Grid2x2Check",
   "grid-2-x-2-plus": "Grid2x2Plus",
   "grid-2-x-2-x": "Grid2x2X",
   "grid-3-x-2": "Grid3x2",
   "grid-3-x-3": "Grid3x3",
+  "grid-3-x-3-off": "Grid3x3Off",
+  "grid-lines": "GridLines",
+  "grid-lines-horizontal": "GridLinesHorizontal",
+  "grid-lines-vertical": "GridLinesVertical",
   "grip": "Grip",
   "grip-horizontal": "GripHorizontal",
   "grip-vertical": "GripVertical",
   "groceries": "Groceries",
   "group": "Group",
   "guitar": "Guitar",
+  "guitar-electric": "GuitarElectric",
+  "music-3": "HalfNote",
   "ham": "Ham",
   "hamburger": "Hamburger",
   "hammer": "Hammer",
@@ -85935,8 +90095,10 @@ var lucideSymbols = {
   "hand-helping": "HandHelping",
   "hand-metal": "HandMetal",
   "hand-platter": "HandPlatter",
+  "hand-truck": "HandTruck",
   "handbag": "Handbag",
   "handle-bottom-right": "HandleBottomRight",
+  "hands-folded": "HandsFolded",
   "handshake": "Handshake",
   "hard-drive": "HardDrive",
   "hard-drive-download": "HardDriveDownload",
@@ -85947,7 +90109,6 @@ var lucideSymbols = {
   "haze": "Haze",
   "hd": "Hd",
   "hdmi-port": "HdmiPort",
-  "heading": "Heading",
   "heading-1": "Heading1",
   "heading-2": "Heading2",
   "heading-3": "Heading3",
@@ -85970,21 +90131,28 @@ var lucideSymbols = {
   "hexagon": "Hexagon",
   "highlighter": "Highlighter",
   "hiking-stick": "HikingStick",
+  "hockey-stick": "HockeyStick",
+  "hole": "Hole",
   "hop": "Hop",
   "hop-off": "HopOff",
   "hospital": "Hospital",
+  "hot-air-balloon": "HotAirBalloon",
   "hotel": "Hotel",
   "hourglass": "Hourglass",
   "hourglass-cog": "HourglassCog",
   "home": "House",
+  "house-arrow-left": "HouseArrowLeft",
+  "house-arrow-right": "HouseArrowRight",
   "house-cog": "HouseCog",
   "house-heart": "HouseHeart",
   "house-plug": "HousePlug",
   "house-plus": "HousePlus",
+  "house-plus-center": "HousePlusCenter",
   "house-wifi": "HouseWifi",
   "houses": "Houses",
   "ice-cream-bowl": "IceCreamBowl",
   "ice-cream-cone": "IceCreamCone",
+  "ice-skate": "IceSkate",
   "id-card": "IdCard",
   "id-card-lanyard": "IdCardLanyard",
   "image": "Image",
@@ -85993,6 +90161,7 @@ var lucideSymbols = {
   "image-off": "ImageOff",
   "image-play": "ImagePlay",
   "image-plus": "ImagePlus",
+  "image-sparkles": "ImageSparkles",
   "image-up": "ImageUp",
   "image-upscale": "ImageUpscale",
   "images": "Images",
@@ -86006,6 +90175,7 @@ var lucideSymbols = {
   "iteration-ccw": "IterationCcw",
   "iteration-cw": "IterationCw",
   "iv-bag": "IvBag",
+  "jacket": "Jacket",
   "japanese-yen": "JapaneseYen",
   "joystick": "Joystick",
   "kanban": "Kanban",
@@ -86030,6 +90200,7 @@ var lucideSymbols = {
   "laptop": "Laptop",
   "laptop-minimal": "LaptopMinimal",
   "laptop-minimal-check": "LaptopMinimalCheck",
+  "laser": "Laser",
   "lasso": "Lasso",
   "lasso-select": "LassoSelect",
   "layer-arrow-down": "LayerArrowDown",
@@ -86046,6 +90217,7 @@ var lucideSymbols = {
   "layout-freeform": "LayoutFreeform",
   "layout-grid": "LayoutGrid",
   "layout-grid-circles": "LayoutGridCircles",
+  "layout-grid-plus": "LayoutGridPlus",
   "layout-list": "LayoutList",
   "layout-panel-left": "LayoutPanelLeft",
   "layout-panel-top": "LayoutPanelTop",
@@ -86056,6 +90228,33 @@ var lucideSymbols = {
   "lens": "Lens",
   "lens-concave": "LensConcave",
   "lens-convex": "LensConvex",
+  "letter-a": "LetterA",
+  "bold": "LetterB",
+  "letter-c": "LetterC",
+  "letter-d": "LetterD",
+  "letter-e": "LetterE",
+  "letter-f": "LetterF",
+  "letter-g": "LetterG",
+  "heading": "LetterH",
+  "letter-i": "LetterI",
+  "letter-j": "LetterJ",
+  "letter-k": "LetterK",
+  "letter-l": "LetterL",
+  "letter-m": "LetterM",
+  "letter-n": "LetterN",
+  "letter-o": "LetterO",
+  "letter-p": "LetterP",
+  "letter-q": "LetterQ",
+  "letter-r": "LetterR",
+  "letter-s": "LetterS",
+  "letter-spacing": "LetterSpacing",
+  "letter-t": "LetterT",
+  "letter-u": "LetterU",
+  "letter-v": "LetterV",
+  "letter-w": "LetterW",
+  "letter-x": "LetterX",
+  "letter-y": "LetterY",
+  "letter-z": "LetterZ",
   "letters": "Letters",
   "library": "Library",
   "library-big": "LibraryBig",
@@ -86068,11 +90267,16 @@ var lucideSymbols = {
   "line-dot-left-horizontal": "LineDotLeftHorizontal",
   "line-dot-right-horizontal": "LineDotRightHorizontal",
   "line-dot-top-vertical": "LineDotTopVertical",
+  "line-height": "LineHeight",
   "line-squiggle": "LineSquiggle",
   "line-style": "LineStyle",
   "link": "Link",
-  "link-2": "Link2",
-  "link-2-off": "Link2Off",
+  "unlink": "LinkBroken",
+  "link-2": "LinkHorizontal",
+  "unlink-2": "LinkHorizontalBroken",
+  "link-2-off": "LinkHorizontalOff",
+  "link-interlocked": "LinkInterlocked",
+  "link-off": "LinkOff",
   "list": "List",
   "list-check": "ListCheck",
   "list-checks": "ListChecks",
@@ -86097,6 +90301,7 @@ var lucideSymbols = {
   "list-tree": "ListTree",
   "list-video": "ListVideo",
   "list-x": "ListX",
+  "list-x-corner": "ListXCorner",
   "loader": "Loader",
   "loader-circle": "LoaderCircle",
   "loader-pinwheel": "LoaderPinwheel",
@@ -86118,16 +90323,18 @@ var lucideSymbols = {
   "mail-check": "MailCheck",
   "mail-clock": "MailClock",
   "mail-dot": "MailDot",
+  "mail-warning": "MailExclamationPoint",
   "mail-minus": "MailMinus",
   "mail-open": "MailOpen",
   "mail-pen": "MailPen",
   "mail-plus": "MailPlus",
   "mail-question-mark": "MailQuestionMark",
   "mail-search": "MailSearch",
-  "mail-warning": "MailWarning",
+  "mail-send": "MailSend",
   "mail-x": "MailX",
   "mailbox": "Mailbox",
   "mails": "Mails",
+  "mango": "Mango",
   "map": "Map",
   "map-minus": "MapMinus",
   "map-pin": "MapPin",
@@ -86145,6 +90352,13 @@ var lucideSymbols = {
   "map-pin-x-inside": "MapPinXInside",
   "map-pinned": "MapPinned",
   "map-plus": "MapPlus",
+  "margin": "Margin",
+  "margin-bottom": "MarginBottom",
+  "margin-horizontal": "MarginHorizontal",
+  "margin-left": "MarginLeft",
+  "margin-right": "MarginRight",
+  "margin-top": "MarginTop",
+  "margin-vertical": "MarginVertical",
   "mars": "Mars",
   "mars-stroke": "MarsStroke",
   "martini": "Martini",
@@ -86161,13 +90375,14 @@ var lucideSymbols = {
   "message-circle-code": "MessageCircleCode",
   "message-circle-dashed": "MessageCircleDashed",
   "message-circle-dashed-check": "MessageCircleDashedCheck",
+  "message-circle-warning": "MessageCircleExclamationPoint",
   "message-circle-heart": "MessageCircleHeart",
   "message-circle-more": "MessageCircleMore",
   "message-circle-off": "MessageCircleOff",
   "message-circle-plus": "MessageCirclePlus",
   "message-circle-question": "MessageCircleQuestionMark",
   "message-circle-reply": "MessageCircleReply",
-  "message-circle-warning": "MessageCircleWarning",
+  "message-circle-text": "MessageCircleText",
   "message-circle-x": "MessageCircleX",
   "message-square": "MessageSquare",
   "message-square-check": "MessageSquareCheck",
@@ -86175,6 +90390,7 @@ var lucideSymbols = {
   "message-square-dashed": "MessageSquareDashed",
   "message-square-diff": "MessageSquareDiff",
   "message-square-dot": "MessageSquareDot",
+  "message-square-warning": "MessageSquareExclamationPoint",
   "message-square-heart": "MessageSquareHeart",
   "message-square-lock": "MessageSquareLock",
   "message-square-more": "MessageSquareMore",
@@ -86184,7 +90400,6 @@ var lucideSymbols = {
   "message-square-reply": "MessageSquareReply",
   "message-square-share": "MessageSquareShare",
   "message-square-text": "MessageSquareText",
-  "message-square-warning": "MessageSquareWarning",
   "message-square-x": "MessageSquareX",
   "messages-circle": "MessagesCircle",
   "messages-square": "MessagesSquare",
@@ -86207,6 +90422,7 @@ var lucideSymbols = {
   "mirror-rectangular": "MirrorRectangular",
   "mirror-round": "MirrorRound",
   "monitor": "Monitor",
+  "monitor-activity": "MonitorActivity",
   "monitor-check": "MonitorCheck",
   "monitor-cloud": "MonitorCloud",
   "monitor-cog": "MonitorCog",
@@ -86225,8 +90441,10 @@ var lucideSymbols = {
   "moon-star": "MoonStar",
   "mop": "Mop",
   "mop-sparkles": "MopSparkles",
+  "moped": "Moped",
   "mosque": "Mosque",
   "motorbike": "Motorbike",
+  "mound-shovel": "MoundShovel",
   "mountain": "Mountain",
   "mountain-snow": "MountainSnow",
   "mouse": "Mouse",
@@ -86254,18 +90472,15 @@ var lucideSymbols = {
   "move-up-left": "MoveUpLeft",
   "move-up-right": "MoveUpRight",
   "move-vertical": "MoveVertical",
-  "music": "Music",
-  "music-2": "Music2",
-  "music-3": "Music3",
-  "music-4": "Music4",
   "navigation": "Navigation",
-  "navigation-2": "Navigation2",
-  "navigation-2-off": "Navigation2Off",
   "navigation-off": "NavigationOff",
+  "navigation-2": "NavigationVertical",
+  "navigation-2-off": "NavigationVerticalOff",
   "nepali-rupee": "NepaliRupee",
   "network": "Network",
   "newspaper": "Newspaper",
   "nfc": "Nfc",
+  "nigerian-naira": "NigerianNaira",
   "non-binary": "NonBinary",
   "notebook": "Notebook",
   "notebook-dot": "NotebookDot",
@@ -86274,26 +90489,32 @@ var lucideSymbols = {
   "notebook-text": "NotebookText",
   "notepad-text": "NotepadText",
   "notepad-text-dashed": "NotepadTextDashed",
+  "numbers": "Numbers",
   "nut": "Nut",
   "nut-off": "NutOff",
   "octagon": "Octagon",
-  "octagon-alert": "OctagonAlert",
+  "octagon-alert": "OctagonExclamationPoint",
   "octagon-minus": "OctagonMinus",
   "octagon-pause": "OctagonPause",
   "octagon-x": "OctagonX",
   "omega": "Omega",
+  "opacity": "Opacity",
   "option": "Option",
   "orbit": "Orbit",
   "origami": "Origami",
   "package": "Package",
   "package-2": "Package2",
+  "package-arrow-bend-up-left": "PackageArrowBendUpLeft",
   "package-check": "PackageCheck",
   "package-minus": "PackageMinus",
   "package-open": "PackageOpen",
+  "package-pen": "PackagePen",
   "package-plus": "PackagePlus",
+  "package-question-mark": "PackageQuestionMark",
   "package-search": "PackageSearch",
   "package-x": "PackageX",
   "paint-bucket": "PaintBucket",
+  "paint-gun": "PaintGun",
   "paint-roller": "PaintRoller",
   "paintbrush": "Paintbrush",
   "paintbrush-vertical": "PaintbrushVertical",
@@ -86341,7 +90562,21 @@ var lucideSymbols = {
   "pencil-sparkles": "PencilSparkles",
   "pentagon": "Pentagon",
   "percent": "Percent",
-  "person-standing": "PersonStanding",
+  "perfume-bottle": "PerfumeBottle",
+  "person": "Person",
+  "person-standing": "PersonArmsSpread",
+  "bike": "PersonCycling",
+  "person-ellipse": "PersonEllipse",
+  "person-height": "PersonHeight",
+  "person-running": "PersonRunning",
+  "person-sitting": "PersonSitting",
+  "person-swimming": "PersonSwimming",
+  "person-walking": "PersonWalking",
+  "person-walking-cane": "PersonWalkingCane",
+  "person-walking-stick": "PersonWalkingStick",
+  "person-wheelchair": "PersonWheelchair",
+  "accessibility": "PersonWheelchairMobility",
+  "persons-holding-hands": "PersonsHoldingHands",
   "phi": "Phi",
   "philippine-peso": "PhilippinePeso",
   "phone": "Phone",
@@ -86369,6 +90604,7 @@ var lucideSymbols = {
   "pizza": "Pizza",
   "plane": "Plane",
   "plane-landing": "PlaneLanding",
+  "plane-off": "PlaneOff",
   "plane-takeoff": "PlaneTakeoff",
   "plant-pot": "PlantPot",
   "play": "Play",
@@ -86399,6 +90635,7 @@ var lucideSymbols = {
   "puzzle": "Puzzle",
   "pyramid": "Pyramid",
   "qr-code": "QrCode",
+  "question-mark": "QuestionMark",
   "quote": "Quote",
   "rabbit": "Rabbit",
   "radar": "Radar",
@@ -86426,7 +90663,10 @@ var lucideSymbols = {
   "rectangle-ellipsis": "RectangleEllipsis",
   "rectangle-goggles": "RectangleGoggles",
   "rectangle-horizontal": "RectangleHorizontal",
+  "rectangle-horizontal-play": "RectangleHorizontalPlay",
+  "rectangle-horizontal-plus": "RectangleHorizontalPlus",
   "rectangle-vertical": "RectangleVertical",
+  "rectangle-vertical-arrow-down": "RectangleVerticalArrowDown",
   "recycle": "Recycle",
   "redo": "Redo",
   "redo-2": "Redo2",
@@ -86465,9 +90705,12 @@ var lucideSymbols = {
   "rotate-cw-fading-clock": "RotateCwFadingClock",
   "rotate-cw-square": "RotateCwSquare",
   "route": "Route",
+  "route-arrow-right": "RouteArrowRight",
   "route-off": "RouteOff",
   "router": "Router",
   "rows-2": "Rows2",
+  "rows-2-plus-bottom": "Rows2PlusBottom",
+  "rows-2-plus-top": "Rows2PlusTop",
   "rows-3": "Rows3",
   "rows-4": "Rows4",
   "rss": "Rss",
@@ -86509,13 +90752,15 @@ var lucideSymbols = {
   "screen-share": "ScreenShare",
   "screen-share-off": "ScreenShareOff",
   "screw": "Screw",
+  "screwdriver": "Screwdriver",
   "scroll": "Scroll",
   "scroll-text": "ScrollText",
   "search": "Search",
-  "search-alert": "SearchAlert",
   "search-check": "SearchCheck",
   "search-code": "SearchCode",
+  "search-alert": "SearchExclamationPoint",
   "search-slash": "SearchSlash",
+  "search-sparkles": "SearchSparkles",
   "search-x": "SearchX",
   "section": "Section",
   "send": "Send",
@@ -86526,6 +90771,7 @@ var lucideSymbols = {
   "server": "Server",
   "server-cog": "ServerCog",
   "server-crash": "ServerCrash",
+  "server-nas": "ServerNas",
   "server-off": "ServerOff",
   "server-plus": "ServerPlus",
   "settings": "Settings",
@@ -86537,12 +90783,12 @@ var lucideSymbols = {
   "shell": "Shell",
   "shelving-unit": "ShelvingUnit",
   "shield": "Shield",
-  "shield-alert": "ShieldAlert",
   "shield-ban": "ShieldBan",
   "shield-check": "ShieldCheck",
   "shield-cog": "ShieldCog",
   "shield-cog-corner": "ShieldCogCorner",
   "shield-ellipsis": "ShieldEllipsis",
+  "shield-alert": "ShieldExclamationPoint",
   "shield-half": "ShieldHalf",
   "shield-house": "ShieldHouse",
   "shield-keyhole": "ShieldKeyhole",
@@ -86570,6 +90816,7 @@ var lucideSymbols = {
   "shrink": "Shrink",
   "shrub": "Shrub",
   "shuffle": "Shuffle",
+  "shuttlecock": "Shuttlecock",
   "sigma": "Sigma",
   "signal": "Signal",
   "signal-high": "SignalHigh",
@@ -86580,6 +90827,8 @@ var lucideSymbols = {
   "signpost": "Signpost",
   "signpost-big": "SignpostBig",
   "siren": "Siren",
+  "siren-off": "SirenOff",
+  "music-4": "SixteenthNotes",
   "skip-back": "SkipBack",
   "skip-forward": "SkipForward",
   "skull": "Skull",
@@ -86590,6 +90839,7 @@ var lucideSymbols = {
   "smartphone": "Smartphone",
   "smartphone-charging": "SmartphoneCharging",
   "smartphone-nfc": "SmartphoneNfc",
+  "smartphone-user-round": "SmartphoneUserRound",
   "snail": "Snail",
   "snowflake": "Snowflake",
   "soap-dispenser-droplet": "SoapDispenserDroplet",
@@ -86615,24 +90865,36 @@ var lucideSymbols = {
   "square": "Square",
   "square-activity": "SquareActivity",
   "square-arrow-down": "SquareArrowDown",
+  "square-arrow-down-enter": "SquareArrowDownEnter",
+  "square-arrow-down-exit": "SquareArrowDownExit",
   "square-arrow-down-left": "SquareArrowDownLeft",
+  "square-arrow-down-left-enter": "SquareArrowDownLeftEnter",
+  "square-arrow-out-down-left": "SquareArrowDownLeftExit",
   "square-arrow-down-right": "SquareArrowDownRight",
+  "square-arrow-down-right-enter": "SquareArrowDownRightEnter",
+  "square-arrow-out-down-right": "SquareArrowDownRightExit",
   "square-arrow-left": "SquareArrowLeft",
-  "square-arrow-out-down-left": "SquareArrowOutDownLeft",
-  "square-arrow-out-down-right": "SquareArrowOutDownRight",
-  "square-arrow-out-up-left": "SquareArrowOutUpLeft",
-  "square-arrow-out-up-right": "SquareArrowOutUpRight",
+  "square-arrow-left-enter": "SquareArrowLeftEnter",
+  "square-arrow-left-exit": "SquareArrowLeftExit",
   "square-arrow-right": "SquareArrowRight",
   "square-arrow-right-enter": "SquareArrowRightEnter",
   "square-arrow-right-exit": "SquareArrowRightExit",
   "square-arrow-up": "SquareArrowUp",
+  "square-arrow-up-enter": "SquareArrowUpEnter",
+  "square-arrow-up-exit": "SquareArrowUpExit",
   "square-arrow-up-left": "SquareArrowUpLeft",
+  "square-arrow-up-left-enter": "SquareArrowUpLeftEnter",
+  "square-arrow-out-up-left": "SquareArrowUpLeftExit",
   "square-arrow-up-right": "SquareArrowUpRight",
+  "square-arrow-up-right-enter": "SquareArrowUpRightEnter",
+  "square-arrow-out-up-right": "SquareArrowUpRightExit",
   "square-asterisk": "SquareAsterisk",
+  "square-centerline-dashed-vertical": "SquareAxisDashedHorizontal",
+  "square-centerline-dashed-horizontal": "SquareAxisDashedVertical",
+  "square-split-vertical": "SquareAxisHorizontal",
+  "square-split-horizontal": "SquareAxisVertical",
   "square-bookmark": "SquareBookmark",
   "square-bottom-dashed-scissors": "SquareBottomDashedScissors",
-  "square-centerline-dashed-horizontal": "SquareCenterlineDashedHorizontal",
-  "square-centerline-dashed-vertical": "SquareCenterlineDashedVertical",
   "square-chart-gantt": "SquareChartGantt",
   "square-check": "SquareCheck",
   "square-check-big": "SquareCheckBig",
@@ -86640,6 +90902,10 @@ var lucideSymbols = {
   "square-chevron-left": "SquareChevronLeft",
   "square-chevron-right": "SquareChevronRight",
   "square-chevron-up": "SquareChevronUp",
+  "square-chevrons-down": "SquareChevronsDown",
+  "square-chevrons-left": "SquareChevronsLeft",
+  "square-chevrons-right": "SquareChevronsRight",
+  "square-chevrons-up": "SquareChevronsUp",
   "square-code": "SquareCode",
   "square-dashed": "SquareDashed",
   "square-dashed-bottom": "SquareDashedBottom",
@@ -86647,6 +90913,7 @@ var lucideSymbols = {
   "square-dashed-kanban": "SquareDashedKanban",
   "square-dashed-mouse-pointer": "SquareDashedMousePointer",
   "square-dashed-plus": "SquareDashedPlus",
+  "square-dashed-search": "SquareDashedSearch",
   "square-dashed-text": "SquareDashedText",
   "square-dashed-top-solid": "SquareDashedTopSolid",
   "square-dashed-x": "SquareDashedX",
@@ -86658,14 +90925,47 @@ var lucideSymbols = {
   "square-exclamation-point": "SquareExclamationPoint",
   "square-function": "SquareFunction",
   "square-kanban": "SquareKanban",
+  "square-kanban-plus": "SquareKanbanPlus",
+  "square-letter-a": "SquareLetterA",
+  "square-letter-b": "SquareLetterB",
+  "square-letter-c": "SquareLetterC",
+  "square-letter-d": "SquareLetterD",
+  "square-letter-e": "SquareLetterE",
+  "square-letter-f": "SquareLetterF",
+  "square-letter-g": "SquareLetterG",
+  "square-letter-h": "SquareLetterH",
+  "square-letter-i": "SquareLetterI",
+  "square-letter-j": "SquareLetterJ",
+  "square-letter-k": "SquareLetterK",
+  "square-letter-l": "SquareLetterL",
+  "square-m": "SquareLetterM",
+  "square-letter-n": "SquareLetterN",
+  "square-letter-o": "SquareLetterO",
+  "square-parking": "SquareLetterP",
+  "square-parking-off": "SquareLetterPOff",
+  "square-letter-q": "SquareLetterQ",
+  "square-letter-r": "SquareLetterR",
+  "square-letter-s": "SquareLetterS",
+  "square-letter-t": "SquareLetterT",
+  "square-letter-u": "SquareLetterU",
+  "square-letter-v": "SquareLetterV",
+  "square-letter-w": "SquareLetterW",
+  "square-letter-x": "SquareLetterX",
+  "square-letter-y": "SquareLetterY",
+  "square-letter-z": "SquareLetterZ",
   "square-library": "SquareLibrary",
-  "square-m": "SquareM",
+  "square-list": "SquareList",
   "square-menu": "SquareMenu",
   "square-minus": "SquareMinus",
   "square-mouse-pointer": "SquareMousePointer",
   "square-off": "SquareOff",
-  "square-parking": "SquareParking",
-  "square-parking-off": "SquareParkingOff",
+  "square-padding": "SquarePadding",
+  "square-padding-bottom": "SquarePaddingBottom",
+  "square-padding-horizontal": "SquarePaddingHorizontal",
+  "square-padding-left": "SquarePaddingLeft",
+  "square-padding-right": "SquarePaddingRight",
+  "square-padding-top": "SquarePaddingTop",
+  "square-padding-vertical": "SquarePaddingVertical",
   "square-pause": "SquarePause",
   "square-pen": "SquarePen",
   "square-percent": "SquarePercent",
@@ -86673,6 +90973,7 @@ var lucideSymbols = {
   "square-pilcrow": "SquarePilcrow",
   "square-play": "SquarePlay",
   "square-plus": "SquarePlus",
+  "square-plus-corner": "SquarePlusCorner",
   "square-power": "SquarePower",
   "square-radical": "SquareRadical",
   "square-round-corner": "SquareRoundCorner",
@@ -86680,14 +90981,21 @@ var lucideSymbols = {
   "square-sigma": "SquareSigma",
   "square-slash": "SquareSlash",
   "square-sparkles": "SquareSparkles",
-  "square-split-horizontal": "SquareSplitHorizontal",
-  "square-split-vertical": "SquareSplitVertical",
   "square-square": "SquareSquare",
   "square-stack": "SquareStack",
   "square-star": "SquareStar",
   "square-stop": "SquareStop",
   "square-terminal": "SquareTerminal",
   "square-text": "SquareText",
+  "square-text-align-bottom-center": "SquareTextAlignBottomCenter",
+  "square-text-align-bottom-left": "SquareTextAlignBottomLeft",
+  "square-text-align-bottom-right": "SquareTextAlignBottomRight",
+  "square-text-align-middle-center": "SquareTextAlignMiddleCenter",
+  "square-text-align-middle-left": "SquareTextAlignMiddleLeft",
+  "square-text-align-middle-right": "SquareTextAlignMiddleRight",
+  "square-text-align-top-center": "SquareTextAlignTopCenter",
+  "square-text-align-top-left": "SquareTextAlignTopLeft",
+  "square-text-align-top-right": "SquareTextAlignTopRight",
   "square-user": "SquareUser",
   "square-user-round": "SquareUserRound",
   "square-x": "SquareX",
@@ -86698,6 +91006,8 @@ var lucideSymbols = {
   "squircle": "Squircle",
   "squircle-dashed": "SquircleDashed",
   "squirrel": "Squirrel",
+  "stairs-arrow-down-left": "StairsArrowDownLeft",
+  "stairs-arrow-up-right": "StairsArrowUpRight",
   "stamp": "Stamp",
   "star": "Star",
   "star-check": "StarCheck",
@@ -86706,6 +91016,7 @@ var lucideSymbols = {
   "star-off": "StarOff",
   "star-plus": "StarPlus",
   "star-x": "StarX",
+  "steering-wheel": "SteeringWheel",
   "step-back": "StepBack",
   "step-forward": "StepForward",
   "stethoscope": "Stethoscope",
@@ -86722,6 +91033,13 @@ var lucideSymbols = {
   "stretch-horizontal": "StretchHorizontal",
   "stretch-vertical": "StretchVertical",
   "strikethrough": "Strikethrough",
+  "stroke-line-cap-butt": "StrokeLineCapButt",
+  "stroke-line-cap-round": "StrokeLineCapRound",
+  "stroke-line-cap-square": "StrokeLineCapSquare",
+  "stroke-line-join-bevel": "StrokeLineJoinBevel",
+  "stroke-line-join-miter": "StrokeLineJoinMiter",
+  "stroke-line-join-round": "StrokeLineJoinRound",
+  "stroke-width": "StrokeWidth",
   "subscript": "Subscript",
   "summary": "Summary",
   "sun": "Sun",
@@ -86746,6 +91064,7 @@ var lucideSymbols = {
   "table-of-contents": "TableOfContents",
   "table-properties": "TableProperties",
   "table-rows-split": "TableRowsSplit",
+  "table-tennis": "TableTennis",
   "tablet": "Tablet",
   "tablet-smartphone": "TabletSmartphone",
   "tablets": "Tablets",
@@ -86761,6 +91080,7 @@ var lucideSymbols = {
   "tangent": "Tangent",
   "target": "Target",
   "telescope": "Telescope",
+  "tennis-ball": "TennisBall",
   "tent": "Tent",
   "tent-tree": "TentTree",
   "terminal": "Terminal",
@@ -86777,6 +91097,7 @@ var lucideSymbols = {
   "text-cursor": "TextCursor",
   "text-cursor-input": "TextCursorInput",
   "text-initial": "TextInitial",
+  "text-pen": "TextPen",
   "text-quote": "TextQuote",
   "text-search": "TextSearch",
   "text-wrap": "TextWrap",
@@ -86803,6 +91124,7 @@ var lucideSymbols = {
   "toggle-left": "ToggleLeft",
   "toggle-right": "ToggleRight",
   "toilet": "Toilet",
+  "tombstone": "Tombstone",
   "tool-case": "ToolCase",
   "toolbox": "Toolbox",
   "toothbrush": "Toothbrush",
@@ -86819,10 +91141,12 @@ var lucideSymbols = {
   "trailer": "Trailer",
   "train-front": "TrainFront",
   "train-front-tunnel": "TrainFrontTunnel",
+  "train-high-speed": "TrainHighSpeed",
   "train-track": "TrainTrack",
   "tram-front": "TramFront",
   "transgender": "Transgender",
   "trash-2": "Trash",
+  "trash-leaf": "TrashLeaf",
   "trash-off": "TrashOff",
   "tree-deciduous": "TreeDeciduous",
   "tree-palm": "TreePalm",
@@ -86832,11 +91156,9 @@ var lucideSymbols = {
   "trending-up": "TrendingUp",
   "trending-up-down": "TrendingUpDown",
   "triangle": "Triangle",
-  "triangle-alert": "TriangleAlert",
   "triangle-dashed": "TriangleDashed",
+  "triangle-alert": "TriangleExclamationPoint",
   "triangle-right": "TriangleRight",
-  "triangles-centerline-dashed-horizontal": "TrianglesCenterlineDashedHorizontal",
-  "triangles-centerline-dashed-vertical": "TrianglesCenterlineDashedVertical",
   "trophy": "Trophy",
   "truck": "Truck",
   "truck-electric": "TruckElectric",
@@ -86855,12 +91177,8 @@ var lucideSymbols = {
   "undo": "Undo",
   "undo-2": "Undo2",
   "undo-dot": "UndoDot",
-  "unfold-horizontal": "UnfoldHorizontal",
-  "unfold-vertical": "UnfoldVertical",
   "ungroup": "Ungroup",
   "university": "University",
-  "unlink": "Unlink",
-  "unlink-2": "Unlink2",
   "unplug": "Unplug",
   "upload": "Upload",
   "usb": "Usb",
@@ -86868,6 +91186,7 @@ var lucideSymbols = {
   "user": "User",
   "user-check": "UserCheck",
   "user-cog": "UserCog",
+  "user-exclamation-point": "UserExclamationPoint",
   "user-group": "UserGroup",
   "user-key": "UserKey",
   "user-lock": "UserLock",
@@ -86877,21 +91196,27 @@ var lucideSymbols = {
   "user-round": "UserRound",
   "user-round-arrow-left": "UserRoundArrowLeft",
   "user-round-check": "UserRoundCheck",
+  "user-round-clock": "UserRoundClock",
   "user-round-cog": "UserRoundCog",
+  "user-round-exclamation-point": "UserRoundExclamationPoint",
   "user-round-group": "UserRoundGroup",
   "user-round-key": "UserRoundKey",
   "user-round-minus": "UserRoundMinus",
   "user-round-pen": "UserRoundPen",
   "user-round-plus": "UserRoundPlus",
   "user-round-search": "UserRoundSearch",
+  "user-round-shield": "UserRoundShield",
   "user-round-star": "UserRoundStar",
+  "user-round-stethoscope": "UserRoundStethoscope",
   "user-round-x": "UserRoundX",
   "user-search": "UserSearch",
   "user-shield": "UserShield",
   "user-star": "UserStar",
   "user-x": "UserX",
   "users": "Users",
+  "users-collaboration": "UsersCollaboration",
   "users-round": "UsersRound",
+  "users-round-collaboration": "UsersRoundCollaboration",
   "utensils": "Utensils",
   "utensils-crossed": "UtensilsCrossed",
   "utility-pole": "UtilityPole",
@@ -86927,6 +91252,7 @@ var lucideSymbols = {
   "wand": "Wand",
   "wand-sparkles": "WandSparkles",
   "warehouse": "Warehouse",
+  "warehouse-waves": "WarehouseWaves",
   "washing-machine": "WashingMachine",
   "watch": "Watch",
   "waves-arrow-down": "WavesArrowDown",
@@ -87118,9 +91444,25 @@ export {
   AppWindowIcon,
   AppWindowMac,
   AppWindowMacIcon,
+  AppWindowMacMinus,
+  AppWindowMacMinusIcon,
+  AppWindowMacPlus,
+  AppWindowMacPlusIcon,
+  AppWindowMacX,
+  AppWindowMacXIcon,
+  AppWindowMinus,
+  AppWindowMinusIcon,
+  AppWindowPlus,
+  AppWindowPlusIcon,
+  AppWindowX,
+  AppWindowXIcon,
   Apple,
   AppleIcon,
   Archive,
+  ArchiveArrowDown,
+  ArchiveArrowDownIcon,
+  ArchiveArrowUp,
+  ArchiveArrowUpIcon,
   ArchiveIcon,
   ArchiveRestore,
   ArchiveRestoreIcon,
@@ -87264,12 +91606,30 @@ export {
   ArrowUpZAIcon,
   ArrowUpZa,
   ArrowUpZaIcon,
+  ArrowsFromAxisDashedHorizontal,
+  ArrowsFromAxisDashedHorizontalIcon,
+  ArrowsFromAxisDashedVertical,
+  ArrowsFromAxisDashedVerticalIcon,
+  ArrowsFromAxisHorizontal,
+  ArrowsFromAxisHorizontalIcon,
+  ArrowsFromAxisVertical,
+  ArrowsFromAxisVerticalIcon,
+  ArrowsToAxisDashedHorizontal,
+  ArrowsToAxisDashedHorizontalIcon,
+  ArrowsToAxisDashedVertical,
+  ArrowsToAxisDashedVerticalIcon,
+  ArrowsToAxisHorizontal,
+  ArrowsToAxisHorizontalIcon,
+  ArrowsToAxisVertical,
+  ArrowsToAxisVerticalIcon,
   ArrowsUpFromLine,
   ArrowsUpFromLineIcon,
   Asterisk,
   AsteriskIcon,
   AsteriskSquare,
   AsteriskSquareIcon,
+  Asterism,
+  AsterismIcon,
   Astroid,
   AstroidIcon,
   AtSign,
@@ -87284,6 +91644,8 @@ export {
   AudioLinesXIcon,
   AudioWaveform,
   AudioWaveformIcon,
+  Avocado,
+  AvocadoIcon,
   Award,
   AwardIcon,
   Axe,
@@ -87292,10 +91654,14 @@ export {
   Axis3DIcon,
   Axis3d,
   Axis3dIcon,
+  AzerbaijaniManat,
+  AzerbaijaniManatIcon,
   Baby,
   BabyIcon,
   Backpack,
   BackpackIcon,
+  Bacon,
+  BaconIcon,
   Badge,
   BadgeAlert,
   BadgeAlertIcon,
@@ -87307,6 +91673,8 @@ export {
   BadgeDollarSignIcon,
   BadgeEuro,
   BadgeEuroIcon,
+  BadgeExclamationPoint,
+  BadgeExclamationPointIcon,
   BadgeHelp,
   BadgeHelpIcon,
   BadgeIcon,
@@ -87336,6 +91704,10 @@ export {
   BadgeXIcon,
   BaggageClaim,
   BaggageClaimIcon,
+  Balcony,
+  BalconyIcon,
+  BallWave,
+  BallWaveIcon,
   Balloon,
   BalloonIcon,
   Ban,
@@ -87374,13 +91746,19 @@ export {
   BarcodeIcon,
   Barrel,
   BarrelIcon,
+  Baseball,
+  BaseballIcon,
   Baseline,
   BaselineIcon,
+  Basketball,
+  BasketballIcon,
   Bath,
   BathIcon,
   Battery,
   BatteryCharging,
   BatteryChargingIcon,
+  BatteryExclamationPoint,
+  BatteryExclamationPointIcon,
   BatteryFull,
   BatteryFullIcon,
   BatteryIcon,
@@ -87392,6 +91770,8 @@ export {
   BatteryPlusIcon,
   BatteryWarning,
   BatteryWarningIcon,
+  BeachBall,
+  BeachBallIcon,
   Beaker,
   BeakerIcon,
   Bean,
@@ -87412,6 +91792,8 @@ export {
   BeerIcon,
   BeerOff,
   BeerOffIcon,
+  BelarusianRuble,
+  BelarusianRubleIcon,
   Bell,
   BellCheck,
   BellCheckIcon,
@@ -87499,6 +91881,8 @@ export {
   BookDashedIcon,
   BookDown,
   BookDownIcon,
+  BookExclamationPoint,
+  BookExclamationPointIcon,
   BookHeadphones,
   BookHeadphonesIcon,
   BookHeart,
@@ -87553,23 +91937,43 @@ export {
   BoomBox,
   BoomBoxIcon,
   Bot,
+  BotCheck,
+  BotCheckIcon,
   BotIcon,
   BotMessageSquare,
   BotMessageSquareIcon,
+  BotMinus,
+  BotMinusIcon,
   BotOff,
   BotOffIcon,
+  BotPlus,
+  BotPlusIcon,
+  BotX,
+  BotXIcon,
   BottleWine,
   BottleWineIcon,
   BowArrow,
   BowArrowIcon,
+  BowlChopsticks,
+  BowlChopsticksIcon,
+  Bowling,
+  BowlingIcon,
   Box,
+  BoxDashed,
+  BoxDashedIcon,
   BoxIcon,
   BoxSelect,
   BoxSelectIcon,
   Boxes,
   BoxesIcon,
+  BoxesLinked,
+  BoxesLinkedIcon,
+  BoxingGlove,
+  BoxingGloveIcon,
   Braces,
   BracesIcon,
+  BracesSigma,
+  BracesSigmaIcon,
   Brackets,
   BracketsIcon,
   Brain,
@@ -87578,6 +91982,8 @@ export {
   BrainCog,
   BrainCogIcon,
   BrainIcon,
+  BrainOff,
+  BrainOffIcon,
   BrickWall,
   BrickWallFire,
   BrickWallFireIcon,
@@ -87616,6 +92022,10 @@ export {
   BugOffIcon,
   BugPlay,
   BugPlayIcon,
+  BugStop,
+  BugStopIcon,
+  BugX,
+  BugXIcon,
   Building,
   Building2,
   Building2Icon,
@@ -87643,12 +92053,18 @@ export {
   Calendar1Icon,
   CalendarArrowDown,
   CalendarArrowDownIcon,
+  CalendarArrowLeft,
+  CalendarArrowLeftIcon,
+  CalendarArrowRight,
+  CalendarArrowRightIcon,
   CalendarArrowUp,
   CalendarArrowUpIcon,
   CalendarCheck,
   CalendarCheck2,
   CalendarCheck2Icon,
   CalendarCheckIcon,
+  CalendarChevronsLeft,
+  CalendarChevronsLeftIcon,
   CalendarChevronsRight,
   CalendarChevronsRightIcon,
   CalendarClock,
@@ -87704,6 +92120,8 @@ export {
   CannabisIcon,
   CannabisOff,
   CannabisOffIcon,
+  Cap,
+  CapIcon,
   Captions,
   CaptionsIcon,
   CaptionsOff,
@@ -87720,6 +92138,22 @@ export {
   CaravanIcon,
   CardSim,
   CardSimIcon,
+  CaretsFromAxisDashedHorizontal,
+  CaretsFromAxisDashedHorizontalIcon,
+  CaretsFromAxisDashedVertical,
+  CaretsFromAxisDashedVerticalIcon,
+  CaretsFromAxisHorizontal,
+  CaretsFromAxisHorizontalIcon,
+  CaretsFromAxisVertical,
+  CaretsFromAxisVerticalIcon,
+  CaretsToAxisDashedHorizontal,
+  CaretsToAxisDashedHorizontalIcon,
+  CaretsToAxisDashedVertical,
+  CaretsToAxisDashedVerticalIcon,
+  CaretsToAxisHorizontal,
+  CaretsToAxisHorizontalIcon,
+  CaretsToAxisVertical,
+  CaretsToAxisVerticalIcon,
   Carrot,
   CarrotIcon,
   Carton,
@@ -87744,6 +92178,8 @@ export {
   CctvIcon,
   CctvOff,
   CctvOffIcon,
+  Certificate,
+  CertificateIcon,
   ChartArea,
   ChartAreaIcon,
   ChartBar,
@@ -87756,6 +92192,8 @@ export {
   ChartBarIncreasingIcon,
   ChartBarStacked,
   ChartBarStackedIcon,
+  ChartBellCurve,
+  ChartBellCurveIcon,
   ChartCandlestick,
   ChartCandlestickIcon,
   ChartColumn,
@@ -87786,6 +92224,10 @@ export {
   ChartNoAxesGanttIcon,
   ChartPie,
   ChartPieIcon,
+  ChartQuadrant,
+  ChartQuadrantIcon,
+  ChartRadar,
+  ChartRadarIcon,
   ChartScatter,
   ChartScatterIcon,
   ChartSpline,
@@ -87804,6 +92246,8 @@ export {
   CheckSquare2,
   CheckSquare2Icon,
   CheckSquareIcon,
+  Cheese,
+  CheeseIcon,
   ChefHat,
   ChefHatIcon,
   Cherry,
@@ -87852,6 +92296,16 @@ export {
   ChevronsDownIcon,
   ChevronsDownUp,
   ChevronsDownUpIcon,
+  ChevronsDownUpOffset,
+  ChevronsDownUpOffsetIcon,
+  ChevronsFromAxisDashedHorizontal,
+  ChevronsFromAxisDashedHorizontalIcon,
+  ChevronsFromAxisDashedVertical,
+  ChevronsFromAxisDashedVerticalIcon,
+  ChevronsFromAxisHorizontal,
+  ChevronsFromAxisHorizontalIcon,
+  ChevronsFromAxisVertical,
+  ChevronsFromAxisVerticalIcon,
   ChevronsLeft,
   ChevronsLeftIcon,
   ChevronsLeftRight,
@@ -87862,10 +92316,22 @@ export {
   ChevronsRightIcon,
   ChevronsRightLeft,
   ChevronsRightLeftIcon,
+  ChevronsRightLeftOffset,
+  ChevronsRightLeftOffsetIcon,
+  ChevronsToAxisDashedHorizontal,
+  ChevronsToAxisDashedHorizontalIcon,
+  ChevronsToAxisDashedVertical,
+  ChevronsToAxisDashedVerticalIcon,
+  ChevronsToAxisHorizontal,
+  ChevronsToAxisHorizontalIcon,
+  ChevronsToAxisVertical,
+  ChevronsToAxisVerticalIcon,
   ChevronsUp,
   ChevronsUpDown,
   ChevronsUpDownIcon,
   ChevronsUpIcon,
+  ChocolateBar,
+  ChocolateBarIcon,
   Chrome,
   ChromeIcon,
   Church,
@@ -87874,11 +92340,17 @@ export {
   CigaretteIcon,
   CigaretteOff,
   CigaretteOffIcon,
+  Cinema,
+  CinemaIcon,
   Circle,
   CircleAlert,
   CircleAlertIcon,
   CircleArrowDown,
   CircleArrowDownIcon,
+  CircleArrowDownLeftExit,
+  CircleArrowDownLeftExitIcon,
+  CircleArrowDownRightExit,
+  CircleArrowDownRightExitIcon,
   CircleArrowLeft,
   CircleArrowLeftIcon,
   CircleArrowOutDownLeft,
@@ -87893,6 +92365,12 @@ export {
   CircleArrowRightIcon,
   CircleArrowUp,
   CircleArrowUpIcon,
+  CircleArrowUpLeftExit,
+  CircleArrowUpLeftExitIcon,
+  CircleArrowUpRightExit,
+  CircleArrowUpRightExitIcon,
+  CircleBounce,
+  CircleBounceIcon,
   CircleCheck,
   CircleCheckBig,
   CircleCheckBigIcon,
@@ -87905,6 +92383,14 @@ export {
   CircleChevronRightIcon,
   CircleChevronUp,
   CircleChevronUpIcon,
+  CircleChevronsDown,
+  CircleChevronsDownIcon,
+  CircleChevronsLeft,
+  CircleChevronsLeftIcon,
+  CircleChevronsRight,
+  CircleChevronsRightIcon,
+  CircleChevronsUp,
+  CircleChevronsUpIcon,
   CircleDashed,
   CircleDashedCheck,
   CircleDashedCheckIcon,
@@ -87923,8 +92409,14 @@ export {
   CircleEqualIcon,
   CircleEuro,
   CircleEuroIcon,
+  CircleExclamationPoint,
+  CircleExclamationPointIcon,
   CircleFadingArrowUp,
   CircleFadingArrowUpIcon,
+  CircleFadingCheck,
+  CircleFadingCheckIcon,
+  CircleFadingPlay,
+  CircleFadingPlayIcon,
   CircleFadingPlus,
   CircleFadingPlusIcon,
   CircleGauge,
@@ -87932,6 +92424,62 @@ export {
   CircleHelp,
   CircleHelpIcon,
   CircleIcon,
+  CircleLetterA,
+  CircleLetterAIcon,
+  CircleLetterB,
+  CircleLetterBIcon,
+  CircleLetterC,
+  CircleLetterCIcon,
+  CircleLetterD,
+  CircleLetterDIcon,
+  CircleLetterE,
+  CircleLetterEIcon,
+  CircleLetterF,
+  CircleLetterFIcon,
+  CircleLetterG,
+  CircleLetterGIcon,
+  CircleLetterH,
+  CircleLetterHIcon,
+  CircleLetterI,
+  CircleLetterIIcon,
+  CircleLetterJ,
+  CircleLetterJIcon,
+  CircleLetterK,
+  CircleLetterKIcon,
+  CircleLetterL,
+  CircleLetterLIcon,
+  CircleLetterM,
+  CircleLetterMIcon,
+  CircleLetterN,
+  CircleLetterNIcon,
+  CircleLetterO,
+  CircleLetterOIcon,
+  CircleLetterP,
+  CircleLetterPIcon,
+  CircleLetterPOff,
+  CircleLetterPOffIcon,
+  CircleLetterQ,
+  CircleLetterQIcon,
+  CircleLetterR,
+  CircleLetterRIcon,
+  CircleLetterS,
+  CircleLetterSIcon,
+  CircleLetterT,
+  CircleLetterTIcon,
+  CircleLetterU,
+  CircleLetterUIcon,
+  CircleLetterV,
+  CircleLetterVIcon,
+  CircleLetterW,
+  CircleLetterWIcon,
+  CircleLetterX,
+  CircleLetterXIcon,
+  CircleLetterY,
+  CircleLetterYIcon,
+  CircleLetterZ,
+  CircleLetterZIcon,
+  CircleList,
+  CircleListIcon,
   CircleMinus,
   CircleMinusIcon,
   CircleOff,
@@ -87944,6 +92492,8 @@ export {
   CirclePauseIcon,
   CirclePercent,
   CirclePercentIcon,
+  CirclePersonArmsSpread,
+  CirclePersonArmsSpreadIcon,
   CirclePile,
   CirclePileIcon,
   CirclePlay,
@@ -87964,6 +92514,8 @@ export {
   CircleSlashedIcon,
   CircleSmall,
   CircleSmallIcon,
+  CircleSpeedLines,
+  CircleSpeedLinesIcon,
   CircleStar,
   CircleStarIcon,
   CircleStop,
@@ -88053,6 +92605,8 @@ export {
   ClockArrowUpIcon,
   ClockCheck,
   ClockCheckIcon,
+  ClockExclamationPoint,
+  ClockExclamationPointIcon,
   ClockFading,
   ClockFadingIcon,
   ClockIcon,
@@ -88073,6 +92627,8 @@ export {
   CloudDownloadIcon,
   CloudDrizzle,
   CloudDrizzleIcon,
+  CloudExclamationPoint,
+  CloudExclamationPointIcon,
   CloudFog,
   CloudFogIcon,
   CloudHail,
@@ -88123,6 +92679,10 @@ export {
   Columns,
   Columns2,
   Columns2Icon,
+  Columns2PlusLeft,
+  Columns2PlusLeftIcon,
+  Columns2PlusRight,
+  Columns2PlusRightIcon,
   Columns3,
   Columns3Cog,
   Columns3CogIcon,
@@ -88195,6 +92755,8 @@ export {
   CornerUpRight,
   CornerUpRightIcon,
   Cpu,
+  CpuAi,
+  CpuAiIcon,
   CpuIcon,
   CreativeCommons,
   CreativeCommonsIcon,
@@ -88243,6 +92805,8 @@ export {
   DatabaseBackupIcon,
   DatabaseCheck,
   DatabaseCheckIcon,
+  DatabaseCog,
+  DatabaseCogIcon,
   DatabaseIcon,
   DatabaseMinus,
   DatabaseMinusIcon,
@@ -88262,6 +92826,12 @@ export {
   DeleteIcon,
   Dessert,
   DessertIcon,
+  DiagramFlowHorizontal,
+  DiagramFlowHorizontalIcon,
+  DiagramFlowVertical,
+  DiagramFlowVerticalIcon,
+  DiagramSankey,
+  DiagramSankeyIcon,
   Diameter,
   DiameterIcon,
   Diamond,
@@ -88298,6 +92868,8 @@ export {
   DiscIcon,
   Discord,
   DiscordIcon,
+  DisplayPort,
+  DisplayPortIcon,
   Divide,
   DivideCircle,
   DivideCircleIcon,
@@ -88312,6 +92884,8 @@ export {
   DockIcon,
   Dog,
   DogIcon,
+  Doghouse,
+  DoghouseIcon,
   DollarSign,
   DollarSignIcon,
   Dome,
@@ -88364,6 +92938,10 @@ export {
   EarIcon,
   EarOff,
   EarOffIcon,
+  Earbuds,
+  EarbudsIcon,
+  EarbudsOff,
+  EarbudsOffIcon,
   Earth,
   EarthIcon,
   EarthLock,
@@ -88382,14 +92960,22 @@ export {
   EggIcon,
   EggOff,
   EggOffIcon,
+  EighthNote,
+  EighthNoteIcon,
+  EighthNotes,
+  EighthNotesIcon,
   Eject,
   EjectIcon,
+  Elevator,
+  ElevatorIcon,
   Ellipse,
   EllipseIcon,
   Ellipsis,
   EllipsisIcon,
   EllipsisVertical,
   EllipsisVerticalIcon,
+  EmiratiDirham,
+  EmiratiDirhamIcon,
   Engine,
   EngineIcon,
   Equal,
@@ -88410,6 +92996,8 @@ export {
   EuroIcon,
   EvCharger,
   EvChargerIcon,
+  ExclamationMark,
+  ExclamationMarkIcon,
   Expand,
   ExpandIcon,
   ExternalLink,
@@ -88505,6 +93093,8 @@ export {
   FileCog2,
   FileCog2Icon,
   FileCogIcon,
+  FileDatabase,
+  FileDatabaseIcon,
   FileDiff,
   FileDiffIcon,
   FileDigit,
@@ -88590,6 +93180,8 @@ export {
   FileTerminalIcon,
   FileText,
   FileTextIcon,
+  FileTextSparkles,
+  FileTextSparklesIcon,
   FileType,
   FileType2,
   FileType2Icon,
@@ -88722,6 +93314,8 @@ export {
   FolderLockIcon,
   FolderMinus,
   FolderMinusIcon,
+  FolderNetwork,
+  FolderNetworkIcon,
   FolderOpen,
   FolderOpenDot,
   FolderOpenDotIcon,
@@ -88731,6 +93325,8 @@ export {
   FolderPen,
   FolderPenIcon,
   FolderPlus,
+  FolderPlusCorner,
+  FolderPlusCornerIcon,
   FolderPlusIcon,
   FolderRoot,
   FolderRootIcon,
@@ -88746,10 +93342,18 @@ export {
   FolderTreeIcon,
   FolderUp,
   FolderUpIcon,
+  FolderUser,
+  FolderUserIcon,
+  FolderUsers,
+  FolderUsersIcon,
   FolderX,
   FolderXIcon,
   Folders,
   FoldersIcon,
+  Football,
+  FootballHelmet,
+  FootballHelmetIcon,
+  FootballIcon,
   Footprints,
   FootprintsIcon,
   ForkKnife,
@@ -88871,8 +93475,12 @@ export {
   Globe,
   Globe2,
   Globe2Icon,
+  GlobeBan,
+  GlobeBanIcon,
   GlobeCheck,
   GlobeCheckIcon,
+  GlobeClock,
+  GlobeClockIcon,
   GlobeCode,
   GlobeCodeIcon,
   GlobeIcon,
@@ -88880,10 +93488,14 @@ export {
   GlobeLockIcon,
   GlobeOff,
   GlobeOffIcon,
+  GlobePlus,
+  GlobePlusIcon,
   GlobeX,
   GlobeXIcon,
   Goal,
   GoalIcon,
+  GolfBall,
+  GolfBallIcon,
   Gpu,
   GpuIcon,
   Grab,
@@ -88892,6 +93504,14 @@ export {
   GraduationCapIcon,
   Grape,
   GrapeIcon,
+  GraphHub,
+  GraphHubIcon,
+  GraphPath,
+  GraphPathIcon,
+  GraphRing,
+  GraphRingIcon,
+  GraphStar,
+  GraphStarIcon,
   Grid,
   Grid2X2,
   Grid2X2Check,
@@ -88909,13 +93529,25 @@ export {
   Grid2x2PlusIcon,
   Grid2x2X,
   Grid2x2XIcon,
+  Grid3X2,
+  Grid3X2Icon,
   Grid3X3,
   Grid3X3Icon,
+  Grid3X3Off,
+  Grid3X3OffIcon,
   Grid3x2,
   Grid3x2Icon,
   Grid3x3,
   Grid3x3Icon,
+  Grid3x3Off,
+  Grid3x3OffIcon,
   GridIcon,
+  GridLines,
+  GridLinesHorizontal,
+  GridLinesHorizontalIcon,
+  GridLinesIcon,
+  GridLinesVertical,
+  GridLinesVerticalIcon,
   Grip,
   GripHorizontal,
   GripHorizontalIcon,
@@ -88927,7 +93559,11 @@ export {
   Group,
   GroupIcon,
   Guitar,
+  GuitarElectric,
+  GuitarElectricIcon,
   GuitarIcon,
+  HalfNote,
+  HalfNoteIcon,
   Ham,
   HamIcon,
   Hamburger,
@@ -88950,10 +93586,14 @@ export {
   HandMetalIcon,
   HandPlatter,
   HandPlatterIcon,
+  HandTruck,
+  HandTruckIcon,
   Handbag,
   HandbagIcon,
   HandleBottomRight,
   HandleBottomRightIcon,
+  HandsFolded,
+  HandsFoldedIcon,
   Handshake,
   HandshakeIcon,
   HardDrive,
@@ -89026,6 +93666,10 @@ export {
   HikingStickIcon,
   History,
   HistoryIcon,
+  HockeyStick,
+  HockeyStickIcon,
+  Hole,
+  HoleIcon,
   Home,
   HomeIcon,
   Hop,
@@ -89034,6 +93678,8 @@ export {
   HopOffIcon,
   Hospital,
   HospitalIcon,
+  HotAirBalloon,
+  HotAirBalloonIcon,
   Hotel,
   HotelIcon,
   Hourglass,
@@ -89041,6 +93687,10 @@ export {
   HourglassCogIcon,
   HourglassIcon,
   House,
+  HouseArrowLeft,
+  HouseArrowLeftIcon,
+  HouseArrowRight,
+  HouseArrowRightIcon,
   HouseCog,
   HouseCogIcon,
   HouseHeart,
@@ -89049,6 +93699,8 @@ export {
   HousePlug,
   HousePlugIcon,
   HousePlus,
+  HousePlusCenter,
+  HousePlusCenterIcon,
   HousePlusIcon,
   HouseWifi,
   HouseWifiIcon,
@@ -89062,6 +93714,10 @@ export {
   IceCreamCone,
   IceCreamConeIcon,
   IceCreamIcon,
+  IceHockey,
+  IceHockeyIcon,
+  IceSkate,
+  IceSkateIcon,
   Icon,
   IdCard,
   IdCardIcon,
@@ -89079,6 +93735,8 @@ export {
   ImagePlayIcon,
   ImagePlus,
   ImagePlusIcon,
+  ImageSparkles,
+  ImageSparklesIcon,
   ImageUp,
   ImageUpIcon,
   ImageUpscale,
@@ -89115,6 +93773,8 @@ export {
   IterationCwIcon,
   IvBag,
   IvBagIcon,
+  Jacket,
+  JacketIcon,
   JapaneseYen,
   JapaneseYenIcon,
   Joystick,
@@ -89169,6 +93829,8 @@ export {
   LaptopMinimalCheck,
   LaptopMinimalCheckIcon,
   LaptopMinimalIcon,
+  Laser,
+  LaserIcon,
   Lasso,
   LassoIcon,
   LassoSelect,
@@ -89206,6 +93868,8 @@ export {
   LayoutGridCircles,
   LayoutGridCirclesIcon,
   LayoutGridIcon,
+  LayoutGridPlus,
+  LayoutGridPlusIcon,
   LayoutIcon,
   LayoutList,
   LayoutListIcon,
@@ -89227,8 +93891,62 @@ export {
   LensConvex,
   LensConvexIcon,
   LensIcon,
+  LetterA,
+  LetterAIcon,
+  LetterB,
+  LetterBIcon,
+  LetterC,
+  LetterCIcon,
+  LetterD,
+  LetterDIcon,
+  LetterE,
+  LetterEIcon,
+  LetterF,
+  LetterFIcon,
+  LetterG,
+  LetterGIcon,
+  LetterH,
+  LetterHIcon,
+  LetterI,
+  LetterIIcon,
+  LetterJ,
+  LetterJIcon,
+  LetterK,
+  LetterKIcon,
+  LetterL,
+  LetterLIcon,
+  LetterM,
+  LetterMIcon,
+  LetterN,
+  LetterNIcon,
+  LetterO,
+  LetterOIcon,
+  LetterP,
+  LetterPIcon,
+  LetterQ,
+  LetterQIcon,
+  LetterR,
+  LetterRIcon,
+  LetterS,
+  LetterSIcon,
+  LetterSpacing,
+  LetterSpacingIcon,
+  LetterT,
+  LetterTIcon,
   LetterText,
   LetterTextIcon,
+  LetterU,
+  LetterUIcon,
+  LetterV,
+  LetterVIcon,
+  LetterW,
+  LetterWIcon,
+  LetterX,
+  LetterXIcon,
+  LetterY,
+  LetterYIcon,
+  LetterZ,
+  LetterZIcon,
   Letters,
   LettersIcon,
   Library,
@@ -89257,6 +93975,8 @@ export {
   LineDotRightHorizontalIcon,
   LineDotTopVertical,
   LineDotTopVerticalIcon,
+  LineHeight,
+  LineHeightIcon,
   LineSquiggle,
   LineSquiggleIcon,
   LineStyle,
@@ -89266,7 +93986,19 @@ export {
   Link2Icon,
   Link2Off,
   Link2OffIcon,
+  LinkBroken,
+  LinkBrokenIcon,
+  LinkHorizontal,
+  LinkHorizontalBroken,
+  LinkHorizontalBrokenIcon,
+  LinkHorizontalIcon,
+  LinkHorizontalOff,
+  LinkHorizontalOffIcon,
   LinkIcon,
+  LinkInterlocked,
+  LinkInterlockedIcon,
+  LinkOff,
+  LinkOffIcon,
   Linkedin,
   LinkedinIcon,
   List,
@@ -89316,6 +94048,8 @@ export {
   ListVideo,
   ListVideoIcon,
   ListX,
+  ListXCorner,
+  ListXCornerIcon,
   ListXIcon,
   Loader,
   Loader2,
@@ -89410,8 +94144,16 @@ export {
   LucideAperture,
   LucideAppWindow,
   LucideAppWindowMac,
+  LucideAppWindowMacMinus,
+  LucideAppWindowMacPlus,
+  LucideAppWindowMacX,
+  LucideAppWindowMinus,
+  LucideAppWindowPlus,
+  LucideAppWindowX,
   LucideApple,
   LucideArchive,
+  LucideArchiveArrowDown,
+  LucideArchiveArrowUp,
   LucideArchiveRestore,
   LucideArchiveX,
   LucideAreaChart,
@@ -89483,9 +94225,18 @@ export {
   LucideArrowUpWideNarrow,
   LucideArrowUpZA,
   LucideArrowUpZa,
+  LucideArrowsFromAxisDashedHorizontal,
+  LucideArrowsFromAxisDashedVertical,
+  LucideArrowsFromAxisHorizontal,
+  LucideArrowsFromAxisVertical,
+  LucideArrowsToAxisDashedHorizontal,
+  LucideArrowsToAxisDashedVertical,
+  LucideArrowsToAxisHorizontal,
+  LucideArrowsToAxisVertical,
   LucideArrowsUpFromLine,
   LucideAsterisk,
   LucideAsteriskSquare,
+  LucideAsterism,
   LucideAstroid,
   LucideAtSign,
   LucideAtom,
@@ -89493,18 +94244,22 @@ export {
   LucideAudioLinesOff,
   LucideAudioLinesX,
   LucideAudioWaveform,
+  LucideAvocado,
   LucideAward,
   LucideAxe,
   LucideAxis3D,
   LucideAxis3d,
+  LucideAzerbaijaniManat,
   LucideBaby,
   LucideBackpack,
+  LucideBacon,
   LucideBadge,
   LucideBadgeAlert,
   LucideBadgeCent,
   LucideBadgeCheck,
   LucideBadgeDollarSign,
   LucideBadgeEuro,
+  LucideBadgeExclamationPoint,
   LucideBadgeHelp,
   LucideBadgeIndianRupee,
   LucideBadgeInfo,
@@ -89519,6 +94274,8 @@ export {
   LucideBadgeTurkishLira,
   LucideBadgeX,
   LucideBaggageClaim,
+  LucideBalcony,
+  LucideBallWave,
   LucideBalloon,
   LucideBan,
   LucideBanana,
@@ -89538,15 +94295,19 @@ export {
   LucideBarChartHorizontalBig,
   LucideBarcode,
   LucideBarrel,
+  LucideBaseball,
   LucideBaseline,
+  LucideBasketball,
   LucideBath,
   LucideBattery,
   LucideBatteryCharging,
+  LucideBatteryExclamationPoint,
   LucideBatteryFull,
   LucideBatteryLow,
   LucideBatteryMedium,
   LucideBatteryPlus,
   LucideBatteryWarning,
+  LucideBeachBall,
   LucideBeaker,
   LucideBean,
   LucideBeanOff,
@@ -89557,6 +94318,7 @@ export {
   LucideBeefOff,
   LucideBeer,
   LucideBeerOff,
+  LucideBelarusianRuble,
   LucideBell,
   LucideBellCheck,
   LucideBellDot,
@@ -89601,6 +94363,7 @@ export {
   LucideBookCopy,
   LucideBookDashed,
   LucideBookDown,
+  LucideBookExclamationPoint,
   LucideBookHeadphones,
   LucideBookHeart,
   LucideBookImage,
@@ -89628,18 +94391,29 @@ export {
   LucideBookmarkX,
   LucideBoomBox,
   LucideBot,
+  LucideBotCheck,
   LucideBotMessageSquare,
+  LucideBotMinus,
   LucideBotOff,
+  LucideBotPlus,
+  LucideBotX,
   LucideBottleWine,
   LucideBowArrow,
+  LucideBowlChopsticks,
+  LucideBowling,
   LucideBox,
+  LucideBoxDashed,
   LucideBoxSelect,
   LucideBoxes,
+  LucideBoxesLinked,
+  LucideBoxingGlove,
   LucideBraces,
+  LucideBracesSigma,
   LucideBrackets,
   LucideBrain,
   LucideBrainCircuit,
   LucideBrainCog,
+  LucideBrainOff,
   LucideBrickWall,
   LucideBrickWallFire,
   LucideBrickWallShield,
@@ -89659,6 +94433,8 @@ export {
   LucideBug,
   LucideBugOff,
   LucideBugPlay,
+  LucideBugStop,
+  LucideBugX,
   LucideBuilding,
   LucideBuilding2,
   LucideBuildingComplex,
@@ -89673,9 +94449,12 @@ export {
   LucideCalendar,
   LucideCalendar1,
   LucideCalendarArrowDown,
+  LucideCalendarArrowLeft,
+  LucideCalendarArrowRight,
   LucideCalendarArrowUp,
   LucideCalendarCheck,
   LucideCalendarCheck2,
+  LucideCalendarChevronsLeft,
   LucideCalendarChevronsRight,
   LucideCalendarClock,
   LucideCalendarCog,
@@ -89703,6 +94482,7 @@ export {
   LucideCandyOff,
   LucideCannabis,
   LucideCannabisOff,
+  LucideCap,
   LucideCaptions,
   LucideCaptionsOff,
   LucideCar,
@@ -89711,6 +94491,14 @@ export {
   LucideCarTaxiFront,
   LucideCaravan,
   LucideCardSim,
+  LucideCaretsFromAxisDashedHorizontal,
+  LucideCaretsFromAxisDashedVertical,
+  LucideCaretsFromAxisHorizontal,
+  LucideCaretsFromAxisVertical,
+  LucideCaretsToAxisDashedHorizontal,
+  LucideCaretsToAxisDashedVertical,
+  LucideCaretsToAxisHorizontal,
+  LucideCaretsToAxisVertical,
   LucideCarrot,
   LucideCarton,
   LucideCartonOff,
@@ -89723,12 +94511,14 @@ export {
   LucideCat,
   LucideCctv,
   LucideCctvOff,
+  LucideCertificate,
   LucideChartArea,
   LucideChartBar,
   LucideChartBarBig,
   LucideChartBarDecreasing,
   LucideChartBarIncreasing,
   LucideChartBarStacked,
+  LucideChartBellCurve,
   LucideChartCandlestick,
   LucideChartColumn,
   LucideChartColumnBig,
@@ -89744,6 +94534,8 @@ export {
   LucideChartNoAxesCombined,
   LucideChartNoAxesGantt,
   LucideChartPie,
+  LucideChartQuadrant,
+  LucideChartRadar,
   LucideChartScatter,
   LucideChartSpline,
   LucideCheck,
@@ -89753,6 +94545,7 @@ export {
   LucideCheckLine,
   LucideCheckSquare,
   LucideCheckSquare2,
+  LucideCheese,
   LucideChefHat,
   LucideCherry,
   LucideChessBishop,
@@ -89777,20 +94570,34 @@ export {
   LucideChevronUpSquare,
   LucideChevronsDown,
   LucideChevronsDownUp,
+  LucideChevronsDownUpOffset,
+  LucideChevronsFromAxisDashedHorizontal,
+  LucideChevronsFromAxisDashedVertical,
+  LucideChevronsFromAxisHorizontal,
+  LucideChevronsFromAxisVertical,
   LucideChevronsLeft,
   LucideChevronsLeftRight,
   LucideChevronsLeftRightEllipsis,
   LucideChevronsRight,
   LucideChevronsRightLeft,
+  LucideChevronsRightLeftOffset,
+  LucideChevronsToAxisDashedHorizontal,
+  LucideChevronsToAxisDashedVertical,
+  LucideChevronsToAxisHorizontal,
+  LucideChevronsToAxisVertical,
   LucideChevronsUp,
   LucideChevronsUpDown,
+  LucideChocolateBar,
   LucideChrome,
   LucideChurch,
   LucideCigarette,
   LucideCigaretteOff,
+  LucideCinema,
   LucideCircle,
   LucideCircleAlert,
   LucideCircleArrowDown,
+  LucideCircleArrowDownLeftExit,
+  LucideCircleArrowDownRightExit,
   LucideCircleArrowLeft,
   LucideCircleArrowOutDownLeft,
   LucideCircleArrowOutDownRight,
@@ -89798,12 +94605,19 @@ export {
   LucideCircleArrowOutUpRight,
   LucideCircleArrowRight,
   LucideCircleArrowUp,
+  LucideCircleArrowUpLeftExit,
+  LucideCircleArrowUpRightExit,
+  LucideCircleBounce,
   LucideCircleCheck,
   LucideCircleCheckBig,
   LucideCircleChevronDown,
   LucideCircleChevronLeft,
   LucideCircleChevronRight,
   LucideCircleChevronUp,
+  LucideCircleChevronsDown,
+  LucideCircleChevronsLeft,
+  LucideCircleChevronsRight,
+  LucideCircleChevronsUp,
   LucideCircleDashed,
   LucideCircleDashedCheck,
   LucideCircleDivide,
@@ -89813,16 +94627,48 @@ export {
   LucideCircleEllipsis,
   LucideCircleEqual,
   LucideCircleEuro,
+  LucideCircleExclamationPoint,
   LucideCircleFadingArrowUp,
+  LucideCircleFadingCheck,
+  LucideCircleFadingPlay,
   LucideCircleFadingPlus,
   LucideCircleGauge,
   LucideCircleHelp,
+  LucideCircleLetterA,
+  LucideCircleLetterB,
+  LucideCircleLetterC,
+  LucideCircleLetterD,
+  LucideCircleLetterE,
+  LucideCircleLetterF,
+  LucideCircleLetterG,
+  LucideCircleLetterH,
+  LucideCircleLetterI,
+  LucideCircleLetterJ,
+  LucideCircleLetterK,
+  LucideCircleLetterL,
+  LucideCircleLetterM,
+  LucideCircleLetterN,
+  LucideCircleLetterO,
+  LucideCircleLetterP,
+  LucideCircleLetterPOff,
+  LucideCircleLetterQ,
+  LucideCircleLetterR,
+  LucideCircleLetterS,
+  LucideCircleLetterT,
+  LucideCircleLetterU,
+  LucideCircleLetterV,
+  LucideCircleLetterW,
+  LucideCircleLetterX,
+  LucideCircleLetterY,
+  LucideCircleLetterZ,
+  LucideCircleList,
   LucideCircleMinus,
   LucideCircleOff,
   LucideCircleParking,
   LucideCircleParkingOff,
   LucideCirclePause,
   LucideCirclePercent,
+  LucideCirclePersonArmsSpread,
   LucideCirclePile,
   LucideCirclePlay,
   LucideCirclePlus,
@@ -89833,6 +94679,7 @@ export {
   LucideCircleSlash2,
   LucideCircleSlashed,
   LucideCircleSmall,
+  LucideCircleSpeedLines,
   LucideCircleStar,
   LucideCircleStop,
   LucideCircleUser,
@@ -89878,6 +94725,7 @@ export {
   LucideClockArrowRight,
   LucideClockArrowUp,
   LucideClockCheck,
+  LucideClockExclamationPoint,
   LucideClockFading,
   LucideClockPlus,
   LucideClosedCaption,
@@ -89888,6 +94736,7 @@ export {
   LucideCloudCog,
   LucideCloudDownload,
   LucideCloudDrizzle,
+  LucideCloudExclamationPoint,
   LucideCloudFog,
   LucideCloudHail,
   LucideCloudLightning,
@@ -89913,6 +94762,8 @@ export {
   LucideCoins,
   LucideColumns,
   LucideColumns2,
+  LucideColumns2PlusLeft,
+  LucideColumns2PlusRight,
   LucideColumns3,
   LucideColumns3Cog,
   LucideColumns4,
@@ -89949,6 +94800,7 @@ export {
   LucideCornerUpLeft,
   LucideCornerUpRight,
   LucideCpu,
+  LucideCpuAi,
   LucideCreativeCommons,
   LucideCreditCard,
   LucideCreditCardCheck,
@@ -89973,6 +94825,7 @@ export {
   LucideDatabaseArrowUp,
   LucideDatabaseBackup,
   LucideDatabaseCheck,
+  LucideDatabaseCog,
   LucideDatabaseMinus,
   LucideDatabasePlus,
   LucideDatabaseSearch,
@@ -89982,6 +94835,9 @@ export {
   LucideDecimalsArrowRight,
   LucideDelete,
   LucideDessert,
+  LucideDiagramFlowHorizontal,
+  LucideDiagramFlowVertical,
+  LucideDiagramSankey,
   LucideDiameter,
   LucideDiamond,
   LucideDiamondMinus,
@@ -90000,6 +94856,7 @@ export {
   LucideDisc3,
   LucideDiscAlbum,
   LucideDiscord,
+  LucideDisplayPort,
   LucideDivide,
   LucideDivideCircle,
   LucideDivideSquare,
@@ -90007,6 +94864,7 @@ export {
   LucideDnaOff,
   LucideDock,
   LucideDog,
+  LucideDoghouse,
   LucideDollarSign,
   LucideDome,
   LucideDonut,
@@ -90033,6 +94891,8 @@ export {
   LucideDumbbell,
   LucideEar,
   LucideEarOff,
+  LucideEarbuds,
+  LucideEarbudsOff,
   LucideEarth,
   LucideEarthLock,
   LucideEclipse,
@@ -90042,10 +94902,14 @@ export {
   LucideEgg,
   LucideEggFried,
   LucideEggOff,
+  LucideEighthNote,
+  LucideEighthNotes,
   LucideEject,
+  LucideElevator,
   LucideEllipse,
   LucideEllipsis,
   LucideEllipsisVertical,
+  LucideEmiratiDirham,
   LucideEngine,
   LucideEqual,
   LucideEqualApproximately,
@@ -90056,6 +94920,7 @@ export {
   LucideEthernetPort,
   LucideEuro,
   LucideEvCharger,
+  LucideExclamationMark,
   LucideExpand,
   LucideExternalLink,
   LucideEye,
@@ -90104,6 +94969,7 @@ export {
   LucideFileCodeCorner,
   LucideFileCog,
   LucideFileCog2,
+  LucideFileDatabase,
   LucideFileDiff,
   LucideFileDigit,
   LucideFileDown,
@@ -90146,6 +95012,7 @@ export {
   LucideFileSymlink,
   LucideFileTerminal,
   LucideFileText,
+  LucideFileTextSparkles,
   LucideFileType,
   LucideFileType2,
   LucideFileTypeCorner,
@@ -90212,11 +95079,13 @@ export {
   LucideFolderKey,
   LucideFolderLock,
   LucideFolderMinus,
+  LucideFolderNetwork,
   LucideFolderOpen,
   LucideFolderOpenDot,
   LucideFolderOutput,
   LucideFolderPen,
   LucideFolderPlus,
+  LucideFolderPlusCorner,
   LucideFolderRoot,
   LucideFolderSearch,
   LucideFolderSearch2,
@@ -90224,8 +95093,12 @@ export {
   LucideFolderSync,
   LucideFolderTree,
   LucideFolderUp,
+  LucideFolderUser,
+  LucideFolderUsers,
   LucideFolderX,
   LucideFolders,
+  LucideFootball,
+  LucideFootballHelmet,
   LucideFootprints,
   LucideForkKnife,
   LucideForkKnifeCrossed,
@@ -90287,16 +95160,24 @@ export {
   LucideGlasses,
   LucideGlobe,
   LucideGlobe2,
+  LucideGlobeBan,
   LucideGlobeCheck,
+  LucideGlobeClock,
   LucideGlobeCode,
   LucideGlobeLock,
   LucideGlobeOff,
+  LucideGlobePlus,
   LucideGlobeX,
   LucideGoal,
+  LucideGolfBall,
   LucideGpu,
   LucideGrab,
   LucideGraduationCap,
   LucideGrape,
+  LucideGraphHub,
+  LucideGraphPath,
+  LucideGraphRing,
+  LucideGraphStar,
   LucideGrid,
   LucideGrid2X2,
   LucideGrid2X2Check,
@@ -90306,15 +95187,23 @@ export {
   LucideGrid2x2Check,
   LucideGrid2x2Plus,
   LucideGrid2x2X,
+  LucideGrid3X2,
   LucideGrid3X3,
+  LucideGrid3X3Off,
   LucideGrid3x2,
   LucideGrid3x3,
+  LucideGrid3x3Off,
+  LucideGridLines,
+  LucideGridLinesHorizontal,
+  LucideGridLinesVertical,
   LucideGrip,
   LucideGripHorizontal,
   LucideGripVertical,
   LucideGroceries,
   LucideGroup,
   LucideGuitar,
+  LucideGuitarElectric,
+  LucideHalfNote,
   LucideHam,
   LucideHamburger,
   LucideHammer,
@@ -90326,8 +95215,10 @@ export {
   LucideHandHelping,
   LucideHandMetal,
   LucideHandPlatter,
+  LucideHandTruck,
   LucideHandbag,
   LucideHandleBottomRight,
+  LucideHandsFolded,
   LucideHandshake,
   LucideHardDrive,
   LucideHardDriveDownload,
@@ -90364,24 +95255,32 @@ export {
   LucideHighlighter,
   LucideHikingStick,
   LucideHistory,
+  LucideHockeyStick,
+  LucideHole,
   LucideHome,
   LucideHop,
   LucideHopOff,
   LucideHospital,
+  LucideHotAirBalloon,
   LucideHotel,
   LucideHourglass,
   LucideHourglassCog,
   LucideHouse,
+  LucideHouseArrowLeft,
+  LucideHouseArrowRight,
   LucideHouseCog,
   LucideHouseHeart,
   LucideHousePlug,
   LucideHousePlus,
+  LucideHousePlusCenter,
   LucideHouseWifi,
   LucideHouses,
   LucideIceCream,
   LucideIceCream2,
   LucideIceCreamBowl,
   LucideIceCreamCone,
+  LucideIceHockey,
+  LucideIceSkate,
   LucideIdCard,
   LucideIdCardLanyard,
   LucideImage,
@@ -90390,6 +95289,7 @@ export {
   LucideImageOff,
   LucideImagePlay,
   LucideImagePlus,
+  LucideImageSparkles,
   LucideImageUp,
   LucideImageUpscale,
   LucideImages,
@@ -90408,6 +95308,7 @@ export {
   LucideIterationCcw,
   LucideIterationCw,
   LucideIvBag,
+  LucideJacket,
   LucideJapaneseYen,
   LucideJoystick,
   LucideKanban,
@@ -90435,6 +95336,7 @@ export {
   LucideLaptop2,
   LucideLaptopMinimal,
   LucideLaptopMinimalCheck,
+  LucideLaser,
   LucideLasso,
   LucideLassoSelect,
   LucideLaugh,
@@ -90454,6 +95356,7 @@ export {
   LucideLayoutFreeform,
   LucideLayoutGrid,
   LucideLayoutGridCircles,
+  LucideLayoutGridPlus,
   LucideLayoutList,
   LucideLayoutPanelLeft,
   LucideLayoutPanelTop,
@@ -90464,7 +95367,34 @@ export {
   LucideLens,
   LucideLensConcave,
   LucideLensConvex,
+  LucideLetterA,
+  LucideLetterB,
+  LucideLetterC,
+  LucideLetterD,
+  LucideLetterE,
+  LucideLetterF,
+  LucideLetterG,
+  LucideLetterH,
+  LucideLetterI,
+  LucideLetterJ,
+  LucideLetterK,
+  LucideLetterL,
+  LucideLetterM,
+  LucideLetterN,
+  LucideLetterO,
+  LucideLetterP,
+  LucideLetterQ,
+  LucideLetterR,
+  LucideLetterS,
+  LucideLetterSpacing,
+  LucideLetterT,
   LucideLetterText,
+  LucideLetterU,
+  LucideLetterV,
+  LucideLetterW,
+  LucideLetterX,
+  LucideLetterY,
+  LucideLetterZ,
   LucideLetters,
   LucideLibrary,
   LucideLibraryBig,
@@ -90479,11 +95409,18 @@ export {
   LucideLineDotLeftHorizontal,
   LucideLineDotRightHorizontal,
   LucideLineDotTopVertical,
+  LucideLineHeight,
   LucideLineSquiggle,
   LucideLineStyle,
   LucideLink,
   LucideLink2,
   LucideLink2Off,
+  LucideLinkBroken,
+  LucideLinkHorizontal,
+  LucideLinkHorizontalBroken,
+  LucideLinkHorizontalOff,
+  LucideLinkInterlocked,
+  LucideLinkOff,
   LucideLinkedin,
   LucideList,
   LucideListCheck,
@@ -90509,6 +95446,7 @@ export {
   LucideListTree,
   LucideListVideo,
   LucideListX,
+  LucideListXCorner,
   LucideLoader,
   LucideLoader2,
   LucideLoaderCircle,
@@ -90529,10 +95467,12 @@ export {
   LucideMSquare,
   LucideMagnet,
   LucideMail,
+  LucideMailAlert,
   LucideMailBadge,
   LucideMailCheck,
   LucideMailClock,
   LucideMailDot,
+  LucideMailExclamationPoint,
   LucideMailMinus,
   LucideMailOpen,
   LucideMailPen,
@@ -90540,10 +95480,12 @@ export {
   LucideMailQuestion,
   LucideMailQuestionMark,
   LucideMailSearch,
+  LucideMailSend,
   LucideMailWarning,
   LucideMailX,
   LucideMailbox,
   LucideMails,
+  LucideMango,
   LucideMap,
   LucideMapMinus,
   LucideMapPin,
@@ -90561,6 +95503,13 @@ export {
   LucideMapPinXInside,
   LucideMapPinned,
   LucideMapPlus,
+  LucideMargin,
+  LucideMarginBottom,
+  LucideMarginHorizontal,
+  LucideMarginLeft,
+  LucideMarginRight,
+  LucideMarginTop,
+  LucideMarginVertical,
   LucideMars,
   LucideMarsStroke,
   LucideMartini,
@@ -90575,10 +95524,12 @@ export {
   LucideMenuSquare,
   LucideMerge,
   LucideMessageCircle,
+  LucideMessageCircleAlert,
   LucideMessageCircleCheck,
   LucideMessageCircleCode,
   LucideMessageCircleDashed,
   LucideMessageCircleDashedCheck,
+  LucideMessageCircleExclamationPoint,
   LucideMessageCircleHeart,
   LucideMessageCircleMore,
   LucideMessageCircleOff,
@@ -90586,14 +95537,17 @@ export {
   LucideMessageCircleQuestion,
   LucideMessageCircleQuestionMark,
   LucideMessageCircleReply,
+  LucideMessageCircleText,
   LucideMessageCircleWarning,
   LucideMessageCircleX,
   LucideMessageSquare,
+  LucideMessageSquareAlert,
   LucideMessageSquareCheck,
   LucideMessageSquareCode,
   LucideMessageSquareDashed,
   LucideMessageSquareDiff,
   LucideMessageSquareDot,
+  LucideMessageSquareExclamationPoint,
   LucideMessageSquareHeart,
   LucideMessageSquareLock,
   LucideMessageSquareMore,
@@ -90629,6 +95583,7 @@ export {
   LucideMirrorRectangular,
   LucideMirrorRound,
   LucideMonitor,
+  LucideMonitorActivity,
   LucideMonitorCheck,
   LucideMonitorCloud,
   LucideMonitorCog,
@@ -90647,10 +95602,12 @@ export {
   LucideMoonStar,
   LucideMop,
   LucideMopSparkles,
+  LucideMoped,
   LucideMoreHorizontal,
   LucideMoreVertical,
   LucideMosque,
   LucideMotorbike,
+  LucideMoundShovel,
   LucideMountain,
   LucideMountainSnow,
   LucideMouse,
@@ -90688,10 +95645,13 @@ export {
   LucideNavigation2,
   LucideNavigation2Off,
   LucideNavigationOff,
+  LucideNavigationVertical,
+  LucideNavigationVerticalOff,
   LucideNepaliRupee,
   LucideNetwork,
   LucideNewspaper,
   LucideNfc,
+  LucideNigerianNaira,
   LucideNonBinary,
   LucideNotebook,
   LucideNotebookDot,
@@ -90700,27 +95660,34 @@ export {
   LucideNotebookText,
   LucideNotepadText,
   LucideNotepadTextDashed,
+  LucideNumbers,
   LucideNut,
   LucideNutOff,
   LucideOctagon,
   LucideOctagonAlert,
+  LucideOctagonExclamationPoint,
   LucideOctagonMinus,
   LucideOctagonPause,
   LucideOctagonX,
   LucideOmega,
+  LucideOpacity,
   LucideOption,
   LucideOrbit,
   LucideOrigami,
   LucideOutdent,
   LucidePackage,
   LucidePackage2,
+  LucidePackageArrowBendUpLeft,
   LucidePackageCheck,
   LucidePackageMinus,
   LucidePackageOpen,
+  LucidePackagePen,
   LucidePackagePlus,
+  LucidePackageQuestionMark,
   LucidePackageSearch,
   LucidePackageX,
   LucidePaintBucket,
+  LucidePaintGun,
   LucidePaintRoller,
   LucidePaintbrush,
   LucidePaintbrush2,
@@ -90787,7 +95754,22 @@ export {
   LucidePercentCircle,
   LucidePercentDiamond,
   LucidePercentSquare,
+  LucidePerfumeBottle,
+  LucidePerson,
+  LucidePersonArmsSpread,
+  LucidePersonCycling,
+  LucidePersonEllipse,
+  LucidePersonHeight,
+  LucidePersonRunning,
+  LucidePersonSitting,
   LucidePersonStanding,
+  LucidePersonSwimming,
+  LucidePersonWalking,
+  LucidePersonWalkingCane,
+  LucidePersonWalkingStick,
+  LucidePersonWheelchair,
+  LucidePersonWheelchairMobility,
+  LucidePersonsHoldingHands,
   LucidePhi,
   LucidePhilippinePeso,
   LucidePhone,
@@ -90818,6 +95800,7 @@ export {
   LucidePizza,
   LucidePlane,
   LucidePlaneLanding,
+  LucidePlaneOff,
   LucidePlaneTakeoff,
   LucidePlantPot,
   LucidePlay,
@@ -90848,6 +95831,7 @@ export {
   LucidePowerSquare,
   LucidePresentation,
   LucidePrinter,
+  LucidePrinter3D,
   LucidePrinter3d,
   LucidePrinterCheck,
   LucidePrinterX,
@@ -90856,6 +95840,7 @@ export {
   LucidePuzzle,
   LucidePyramid,
   LucideQrCode,
+  LucideQuestionMark,
   LucideQuote,
   LucideRabbit,
   LucideRadar,
@@ -90883,7 +95868,11 @@ export {
   LucideRectangleEllipsis,
   LucideRectangleGoggles,
   LucideRectangleHorizontal,
+  LucideRectangleHorizontalPlay,
+  LucideRectangleHorizontalPlus,
+  LucideRectangleLandscapePlay,
   LucideRectangleVertical,
+  LucideRectangleVerticalArrowDown,
   LucideRecycle,
   LucideRedo,
   LucideRedo2,
@@ -90923,10 +95912,13 @@ export {
   LucideRotateCwFadingClock,
   LucideRotateCwSquare,
   LucideRoute,
+  LucideRouteArrowRight,
   LucideRouteOff,
   LucideRouter,
   LucideRows,
   LucideRows2,
+  LucideRows2PlusBottom,
+  LucideRows2PlusTop,
   LucideRows3,
   LucideRows4,
   LucideRss,
@@ -90973,13 +95965,16 @@ export {
   LucideScreenShare,
   LucideScreenShareOff,
   LucideScrew,
+  LucideScrewdriver,
   LucideScroll,
   LucideScrollText,
   LucideSearch,
   LucideSearchAlert,
   LucideSearchCheck,
   LucideSearchCode,
+  LucideSearchExclamationPoint,
   LucideSearchSlash,
+  LucideSearchSparkles,
   LucideSearchX,
   LucideSection,
   LucideSend,
@@ -90991,6 +95986,7 @@ export {
   LucideServer,
   LucideServerCog,
   LucideServerCrash,
+  LucideServerNas,
   LucideServerOff,
   LucideServerPlus,
   LucideSettings,
@@ -91009,6 +96005,7 @@ export {
   LucideShieldCog,
   LucideShieldCogCorner,
   LucideShieldEllipsis,
+  LucideShieldExclamationPoint,
   LucideShieldHalf,
   LucideShieldHouse,
   LucideShieldKeyhole,
@@ -91037,6 +96034,7 @@ export {
   LucideShrink,
   LucideShrub,
   LucideShuffle,
+  LucideShuttlecock,
   LucideSidebar,
   LucideSidebarClose,
   LucideSidebarOpen,
@@ -91051,6 +96049,8 @@ export {
   LucideSignpost,
   LucideSignpostBig,
   LucideSiren,
+  LucideSirenOff,
+  LucideSixteenthNotes,
   LucideSkipBack,
   LucideSkipForward,
   LucideSkull,
@@ -91063,6 +96063,7 @@ export {
   LucideSmartphone,
   LucideSmartphoneCharging,
   LucideSmartphoneNfc,
+  LucideSmartphoneUserRound,
   LucideSmile,
   LucideSmilePlus,
   LucideSnail,
@@ -91094,9 +96095,17 @@ export {
   LucideSquare,
   LucideSquareActivity,
   LucideSquareArrowDown,
+  LucideSquareArrowDownEnter,
+  LucideSquareArrowDownExit,
   LucideSquareArrowDownLeft,
+  LucideSquareArrowDownLeftEnter,
+  LucideSquareArrowDownLeftExit,
   LucideSquareArrowDownRight,
+  LucideSquareArrowDownRightEnter,
+  LucideSquareArrowDownRightExit,
   LucideSquareArrowLeft,
+  LucideSquareArrowLeftEnter,
+  LucideSquareArrowLeftExit,
   LucideSquareArrowOutDownLeft,
   LucideSquareArrowOutDownRight,
   LucideSquareArrowOutUpLeft,
@@ -91105,9 +96114,19 @@ export {
   LucideSquareArrowRightEnter,
   LucideSquareArrowRightExit,
   LucideSquareArrowUp,
+  LucideSquareArrowUpEnter,
+  LucideSquareArrowUpExit,
   LucideSquareArrowUpLeft,
+  LucideSquareArrowUpLeftEnter,
+  LucideSquareArrowUpLeftExit,
   LucideSquareArrowUpRight,
+  LucideSquareArrowUpRightEnter,
+  LucideSquareArrowUpRightExit,
   LucideSquareAsterisk,
+  LucideSquareAxisDashedHorizontal,
+  LucideSquareAxisDashedVertical,
+  LucideSquareAxisHorizontal,
+  LucideSquareAxisVertical,
   LucideSquareBookmark,
   LucideSquareBottomDashedScissors,
   LucideSquareCenterlineDashedHorizontal,
@@ -91119,6 +96138,10 @@ export {
   LucideSquareChevronLeft,
   LucideSquareChevronRight,
   LucideSquareChevronUp,
+  LucideSquareChevronsDown,
+  LucideSquareChevronsLeft,
+  LucideSquareChevronsRight,
+  LucideSquareChevronsUp,
   LucideSquareCode,
   LucideSquareDashed,
   LucideSquareDashedBottom,
@@ -91126,6 +96149,7 @@ export {
   LucideSquareDashedKanban,
   LucideSquareDashedMousePointer,
   LucideSquareDashedPlus,
+  LucideSquareDashedSearch,
   LucideSquareDashedText,
   LucideSquareDashedTopSolid,
   LucideSquareDashedX,
@@ -91138,12 +96162,48 @@ export {
   LucideSquareFunction,
   LucideSquareGanttChart,
   LucideSquareKanban,
+  LucideSquareKanbanPlus,
+  LucideSquareLetterA,
+  LucideSquareLetterB,
+  LucideSquareLetterC,
+  LucideSquareLetterD,
+  LucideSquareLetterE,
+  LucideSquareLetterF,
+  LucideSquareLetterG,
+  LucideSquareLetterH,
+  LucideSquareLetterI,
+  LucideSquareLetterJ,
+  LucideSquareLetterK,
+  LucideSquareLetterL,
+  LucideSquareLetterM,
+  LucideSquareLetterN,
+  LucideSquareLetterO,
+  LucideSquareLetterP,
+  LucideSquareLetterPOff,
+  LucideSquareLetterQ,
+  LucideSquareLetterR,
+  LucideSquareLetterS,
+  LucideSquareLetterT,
+  LucideSquareLetterU,
+  LucideSquareLetterV,
+  LucideSquareLetterW,
+  LucideSquareLetterX,
+  LucideSquareLetterY,
+  LucideSquareLetterZ,
   LucideSquareLibrary,
+  LucideSquareList,
   LucideSquareM,
   LucideSquareMenu,
   LucideSquareMinus,
   LucideSquareMousePointer,
   LucideSquareOff,
+  LucideSquarePadding,
+  LucideSquarePaddingBottom,
+  LucideSquarePaddingHorizontal,
+  LucideSquarePaddingLeft,
+  LucideSquarePaddingRight,
+  LucideSquarePaddingTop,
+  LucideSquarePaddingVertical,
   LucideSquareParking,
   LucideSquareParkingOff,
   LucideSquarePause,
@@ -91153,6 +96213,7 @@ export {
   LucideSquarePilcrow,
   LucideSquarePlay,
   LucideSquarePlus,
+  LucideSquarePlusCorner,
   LucideSquarePower,
   LucideSquareRadical,
   LucideSquareRoundCorner,
@@ -91168,6 +96229,15 @@ export {
   LucideSquareStop,
   LucideSquareTerminal,
   LucideSquareText,
+  LucideSquareTextAlignBottomCenter,
+  LucideSquareTextAlignBottomLeft,
+  LucideSquareTextAlignBottomRight,
+  LucideSquareTextAlignMiddleCenter,
+  LucideSquareTextAlignMiddleLeft,
+  LucideSquareTextAlignMiddleRight,
+  LucideSquareTextAlignTopCenter,
+  LucideSquareTextAlignTopLeft,
+  LucideSquareTextAlignTopRight,
   LucideSquareUser,
   LucideSquareUserRound,
   LucideSquareX,
@@ -91178,6 +96248,8 @@ export {
   LucideSquircle,
   LucideSquircleDashed,
   LucideSquirrel,
+  LucideStairsArrowDownLeft,
+  LucideStairsArrowUpRight,
   LucideStamp,
   LucideStar,
   LucideStarCheck,
@@ -91187,6 +96259,7 @@ export {
   LucideStarPlus,
   LucideStarX,
   LucideStars,
+  LucideSteeringWheel,
   LucideStepBack,
   LucideStepForward,
   LucideStethoscope,
@@ -91204,6 +96277,13 @@ export {
   LucideStretchHorizontal,
   LucideStretchVertical,
   LucideStrikethrough,
+  LucideStrokeLineCapButt,
+  LucideStrokeLineCapRound,
+  LucideStrokeLineCapSquare,
+  LucideStrokeLineJoinBevel,
+  LucideStrokeLineJoinMiter,
+  LucideStrokeLineJoinRound,
+  LucideStrokeWidth,
   LucideSubscript,
   LucideSubtitles,
   LucideSummary,
@@ -91230,6 +96310,7 @@ export {
   LucideTableOfContents,
   LucideTableProperties,
   LucideTableRowsSplit,
+  LucideTableTennis,
   LucideTablet,
   LucideTabletSmartphone,
   LucideTablets,
@@ -91245,6 +96326,7 @@ export {
   LucideTangent,
   LucideTarget,
   LucideTelescope,
+  LucideTennisBall,
   LucideTent,
   LucideTentTree,
   LucideTerminal,
@@ -91264,6 +96346,7 @@ export {
   LucideTextCursor,
   LucideTextCursorInput,
   LucideTextInitial,
+  LucideTextPen,
   LucideTextQuote,
   LucideTextSearch,
   LucideTextSelect,
@@ -91292,6 +96375,7 @@ export {
   LucideToggleLeft,
   LucideToggleRight,
   LucideToilet,
+  LucideTombstone,
   LucideToolCase,
   LucideToolbox,
   LucideToothbrush,
@@ -91309,11 +96393,13 @@ export {
   LucideTrain,
   LucideTrainFront,
   LucideTrainFrontTunnel,
+  LucideTrainHighSpeed,
   LucideTrainTrack,
   LucideTramFront,
   LucideTransgender,
   LucideTrash,
   LucideTrash2,
+  LucideTrashLeaf,
   LucideTrashOff,
   LucideTreeDeciduous,
   LucideTreePalm,
@@ -91325,6 +96411,7 @@ export {
   LucideTriangle,
   LucideTriangleAlert,
   LucideTriangleDashed,
+  LucideTriangleExclamationPoint,
   LucideTriangleRight,
   LucideTrianglesCenterlineDashedHorizontal,
   LucideTrianglesCenterlineDashedVertical,
@@ -91370,6 +96457,7 @@ export {
   LucideUserCircle2,
   LucideUserCog,
   LucideUserCog2,
+  LucideUserExclamationPoint,
   LucideUserGroup,
   LucideUserKey,
   LucideUserLock,
@@ -91381,14 +96469,18 @@ export {
   LucideUserRound,
   LucideUserRoundArrowLeft,
   LucideUserRoundCheck,
+  LucideUserRoundClock,
   LucideUserRoundCog,
+  LucideUserRoundExclamationPoint,
   LucideUserRoundGroup,
   LucideUserRoundKey,
   LucideUserRoundMinus,
   LucideUserRoundPen,
   LucideUserRoundPlus,
   LucideUserRoundSearch,
+  LucideUserRoundShield,
   LucideUserRoundStar,
+  LucideUserRoundStethoscope,
   LucideUserRoundX,
   LucideUserSearch,
   LucideUserShield,
@@ -91399,7 +96491,9 @@ export {
   LucideUserX2,
   LucideUsers,
   LucideUsers2,
+  LucideUsersCollaboration,
   LucideUsersRound,
+  LucideUsersRoundCollaboration,
   LucideUtensils,
   LucideUtensilsCrossed,
   LucideUtilityPole,
@@ -91438,6 +96532,7 @@ export {
   LucideWand2,
   LucideWandSparkles,
   LucideWarehouse,
+  LucideWarehouseWaves,
   LucideWashingMachine,
   LucideWatch,
   LucideWaves,
@@ -91506,6 +96601,8 @@ export {
   Magnet,
   MagnetIcon,
   Mail,
+  MailAlert,
+  MailAlertIcon,
   MailBadge,
   MailBadgeIcon,
   MailCheck,
@@ -91514,6 +96611,8 @@ export {
   MailClockIcon,
   MailDot,
   MailDotIcon,
+  MailExclamationPoint,
+  MailExclamationPointIcon,
   MailIcon,
   MailMinus,
   MailMinusIcon,
@@ -91529,6 +96628,8 @@ export {
   MailQuestionMarkIcon,
   MailSearch,
   MailSearchIcon,
+  MailSend,
+  MailSendIcon,
   MailWarning,
   MailWarningIcon,
   MailX,
@@ -91537,6 +96638,8 @@ export {
   MailboxIcon,
   Mails,
   MailsIcon,
+  Mango,
+  MangoIcon,
   Map,
   MapIcon,
   MapMinus,
@@ -91571,6 +96674,20 @@ export {
   MapPinnedIcon,
   MapPlus,
   MapPlusIcon,
+  Margin,
+  MarginBottom,
+  MarginBottomIcon,
+  MarginHorizontal,
+  MarginHorizontalIcon,
+  MarginIcon,
+  MarginLeft,
+  MarginLeftIcon,
+  MarginRight,
+  MarginRightIcon,
+  MarginTop,
+  MarginTopIcon,
+  MarginVertical,
+  MarginVerticalIcon,
   Mars,
   MarsIcon,
   MarsStroke,
@@ -91598,6 +96715,8 @@ export {
   Merge,
   MergeIcon,
   MessageCircle,
+  MessageCircleAlert,
+  MessageCircleAlertIcon,
   MessageCircleCheck,
   MessageCircleCheckIcon,
   MessageCircleCode,
@@ -91606,6 +96725,8 @@ export {
   MessageCircleDashedCheck,
   MessageCircleDashedCheckIcon,
   MessageCircleDashedIcon,
+  MessageCircleExclamationPoint,
+  MessageCircleExclamationPointIcon,
   MessageCircleHeart,
   MessageCircleHeartIcon,
   MessageCircleIcon,
@@ -91621,11 +96742,15 @@ export {
   MessageCircleQuestionMarkIcon,
   MessageCircleReply,
   MessageCircleReplyIcon,
+  MessageCircleText,
+  MessageCircleTextIcon,
   MessageCircleWarning,
   MessageCircleWarningIcon,
   MessageCircleX,
   MessageCircleXIcon,
   MessageSquare,
+  MessageSquareAlert,
+  MessageSquareAlertIcon,
   MessageSquareCheck,
   MessageSquareCheckIcon,
   MessageSquareCode,
@@ -91636,6 +96761,8 @@ export {
   MessageSquareDiffIcon,
   MessageSquareDot,
   MessageSquareDotIcon,
+  MessageSquareExclamationPoint,
+  MessageSquareExclamationPointIcon,
   MessageSquareHeart,
   MessageSquareHeartIcon,
   MessageSquareIcon,
@@ -91706,6 +96833,8 @@ export {
   MirrorRound,
   MirrorRoundIcon,
   Monitor,
+  MonitorActivity,
+  MonitorActivityIcon,
   MonitorCheck,
   MonitorCheckIcon,
   MonitorCloud,
@@ -91743,6 +96872,8 @@ export {
   MopIcon,
   MopSparkles,
   MopSparklesIcon,
+  Moped,
+  MopedIcon,
   MoreHorizontal,
   MoreHorizontalIcon,
   MoreVertical,
@@ -91751,6 +96882,8 @@ export {
   MosqueIcon,
   Motorbike,
   MotorbikeIcon,
+  MoundShovel,
+  MoundShovelIcon,
   Mountain,
   MountainIcon,
   MountainSnow,
@@ -91825,6 +96958,10 @@ export {
   NavigationIcon,
   NavigationOff,
   NavigationOffIcon,
+  NavigationVertical,
+  NavigationVerticalIcon,
+  NavigationVerticalOff,
+  NavigationVerticalOffIcon,
   NepaliRupee,
   NepaliRupeeIcon,
   Network,
@@ -91833,6 +96970,8 @@ export {
   NewspaperIcon,
   Nfc,
   NfcIcon,
+  NigerianNaira,
+  NigerianNairaIcon,
   NonBinary,
   NonBinaryIcon,
   Notebook,
@@ -91849,6 +96988,8 @@ export {
   NotepadTextDashed,
   NotepadTextDashedIcon,
   NotepadTextIcon,
+  Numbers,
+  NumbersIcon,
   Nut,
   NutIcon,
   NutOff,
@@ -91856,6 +96997,8 @@ export {
   Octagon,
   OctagonAlert,
   OctagonAlertIcon,
+  OctagonExclamationPoint,
+  OctagonExclamationPointIcon,
   OctagonIcon,
   OctagonMinus,
   OctagonMinusIcon,
@@ -91865,6 +97008,8 @@ export {
   OctagonXIcon,
   Omega,
   OmegaIcon,
+  Opacity,
+  OpacityIcon,
   Option,
   OptionIcon,
   Orbit,
@@ -91876,6 +97021,8 @@ export {
   Package,
   Package2,
   Package2Icon,
+  PackageArrowBendUpLeft,
+  PackageArrowBendUpLeftIcon,
   PackageCheck,
   PackageCheckIcon,
   PackageIcon,
@@ -91883,14 +97030,20 @@ export {
   PackageMinusIcon,
   PackageOpen,
   PackageOpenIcon,
+  PackagePen,
+  PackagePenIcon,
   PackagePlus,
   PackagePlusIcon,
+  PackageQuestionMark,
+  PackageQuestionMarkIcon,
   PackageSearch,
   PackageSearchIcon,
   PackageX,
   PackageXIcon,
   PaintBucket,
   PaintBucketIcon,
+  PaintGun,
+  PaintGunIcon,
   PaintRoller,
   PaintRollerIcon,
   Paintbrush,
@@ -92023,8 +97176,38 @@ export {
   PercentIcon,
   PercentSquare,
   PercentSquareIcon,
+  PerfumeBottle,
+  PerfumeBottleIcon,
+  Person,
+  PersonArmsSpread,
+  PersonArmsSpreadIcon,
+  PersonCycling,
+  PersonCyclingIcon,
+  PersonEllipse,
+  PersonEllipseIcon,
+  PersonHeight,
+  PersonHeightIcon,
+  PersonIcon,
+  PersonRunning,
+  PersonRunningIcon,
+  PersonSitting,
+  PersonSittingIcon,
   PersonStanding,
   PersonStandingIcon,
+  PersonSwimming,
+  PersonSwimmingIcon,
+  PersonWalking,
+  PersonWalkingCane,
+  PersonWalkingCaneIcon,
+  PersonWalkingIcon,
+  PersonWalkingStick,
+  PersonWalkingStickIcon,
+  PersonWheelchair,
+  PersonWheelchairIcon,
+  PersonWheelchairMobility,
+  PersonWheelchairMobilityIcon,
+  PersonsHoldingHands,
+  PersonsHoldingHandsIcon,
   Phi,
   PhiIcon,
   PhilippinePeso,
@@ -92085,6 +97268,8 @@ export {
   PlaneIcon,
   PlaneLanding,
   PlaneLandingIcon,
+  PlaneOff,
+  PlaneOffIcon,
   PlaneTakeoff,
   PlaneTakeoffIcon,
   PlantPot,
@@ -92144,6 +97329,8 @@ export {
   Presentation,
   PresentationIcon,
   Printer,
+  Printer3D,
+  Printer3DIcon,
   Printer3d,
   Printer3dIcon,
   PrinterCheck,
@@ -92161,6 +97348,8 @@ export {
   PyramidIcon,
   QrCode,
   QrCodeIcon,
+  QuestionMark,
+  QuestionMarkIcon,
   Quote,
   QuoteIcon,
   Rabbit,
@@ -92215,7 +97404,15 @@ export {
   RectangleGogglesIcon,
   RectangleHorizontal,
   RectangleHorizontalIcon,
+  RectangleHorizontalPlay,
+  RectangleHorizontalPlayIcon,
+  RectangleHorizontalPlus,
+  RectangleHorizontalPlusIcon,
+  RectangleLandscapePlay,
+  RectangleLandscapePlayIcon,
   RectangleVertical,
+  RectangleVerticalArrowDown,
+  RectangleVerticalArrowDownIcon,
   RectangleVerticalIcon,
   Recycle,
   RecycleIcon,
@@ -92294,6 +97491,8 @@ export {
   RotateCwSquare,
   RotateCwSquareIcon,
   Route,
+  RouteArrowRight,
+  RouteArrowRightIcon,
   RouteIcon,
   RouteOff,
   RouteOffIcon,
@@ -92302,6 +97501,10 @@ export {
   Rows,
   Rows2,
   Rows2Icon,
+  Rows2PlusBottom,
+  Rows2PlusBottomIcon,
+  Rows2PlusTop,
+  Rows2PlusTopIcon,
   Rows3,
   Rows3Icon,
   Rows4,
@@ -92395,6 +97598,8 @@ export {
   ScreenShareOffIcon,
   Screw,
   ScrewIcon,
+  Screwdriver,
+  ScrewdriverIcon,
   Scroll,
   ScrollIcon,
   ScrollText,
@@ -92406,9 +97611,13 @@ export {
   SearchCheckIcon,
   SearchCode,
   SearchCodeIcon,
+  SearchExclamationPoint,
+  SearchExclamationPointIcon,
   SearchIcon,
   SearchSlash,
   SearchSlashIcon,
+  SearchSparkles,
+  SearchSparklesIcon,
   SearchX,
   SearchXIcon,
   Section,
@@ -92431,6 +97640,8 @@ export {
   ServerCrash,
   ServerCrashIcon,
   ServerIcon,
+  ServerNas,
+  ServerNasIcon,
   ServerOff,
   ServerOffIcon,
   ServerPlus,
@@ -92466,6 +97677,8 @@ export {
   ShieldCogIcon,
   ShieldEllipsis,
   ShieldEllipsisIcon,
+  ShieldExclamationPoint,
+  ShieldExclamationPointIcon,
   ShieldHalf,
   ShieldHalfIcon,
   ShieldHouse,
@@ -92523,6 +97736,8 @@ export {
   ShrubIcon,
   Shuffle,
   ShuffleIcon,
+  Shuttlecock,
+  ShuttlecockIcon,
   Sidebar,
   SidebarClose,
   SidebarCloseIcon,
@@ -92551,6 +97766,10 @@ export {
   SignpostIcon,
   Siren,
   SirenIcon,
+  SirenOff,
+  SirenOffIcon,
+  SixteenthNotes,
+  SixteenthNotesIcon,
   SkipBack,
   SkipBackIcon,
   SkipForward,
@@ -92575,6 +97794,8 @@ export {
   SmartphoneIcon,
   SmartphoneNfc,
   SmartphoneNfcIcon,
+  SmartphoneUserRound,
+  SmartphoneUserRoundIcon,
   Smile,
   SmileIcon,
   SmilePlus,
@@ -92635,12 +97856,28 @@ export {
   SquareActivity,
   SquareActivityIcon,
   SquareArrowDown,
+  SquareArrowDownEnter,
+  SquareArrowDownEnterIcon,
+  SquareArrowDownExit,
+  SquareArrowDownExitIcon,
   SquareArrowDownIcon,
   SquareArrowDownLeft,
+  SquareArrowDownLeftEnter,
+  SquareArrowDownLeftEnterIcon,
+  SquareArrowDownLeftExit,
+  SquareArrowDownLeftExitIcon,
   SquareArrowDownLeftIcon,
   SquareArrowDownRight,
+  SquareArrowDownRightEnter,
+  SquareArrowDownRightEnterIcon,
+  SquareArrowDownRightExit,
+  SquareArrowDownRightExitIcon,
   SquareArrowDownRightIcon,
   SquareArrowLeft,
+  SquareArrowLeftEnter,
+  SquareArrowLeftEnterIcon,
+  SquareArrowLeftExit,
+  SquareArrowLeftExitIcon,
   SquareArrowLeftIcon,
   SquareArrowOutDownLeft,
   SquareArrowOutDownLeftIcon,
@@ -92657,13 +97894,33 @@ export {
   SquareArrowRightExitIcon,
   SquareArrowRightIcon,
   SquareArrowUp,
+  SquareArrowUpEnter,
+  SquareArrowUpEnterIcon,
+  SquareArrowUpExit,
+  SquareArrowUpExitIcon,
   SquareArrowUpIcon,
   SquareArrowUpLeft,
+  SquareArrowUpLeftEnter,
+  SquareArrowUpLeftEnterIcon,
+  SquareArrowUpLeftExit,
+  SquareArrowUpLeftExitIcon,
   SquareArrowUpLeftIcon,
   SquareArrowUpRight,
+  SquareArrowUpRightEnter,
+  SquareArrowUpRightEnterIcon,
+  SquareArrowUpRightExit,
+  SquareArrowUpRightExitIcon,
   SquareArrowUpRightIcon,
   SquareAsterisk,
   SquareAsteriskIcon,
+  SquareAxisDashedHorizontal,
+  SquareAxisDashedHorizontalIcon,
+  SquareAxisDashedVertical,
+  SquareAxisDashedVerticalIcon,
+  SquareAxisHorizontal,
+  SquareAxisHorizontalIcon,
+  SquareAxisVertical,
+  SquareAxisVerticalIcon,
   SquareBookmark,
   SquareBookmarkIcon,
   SquareBottomDashedScissors,
@@ -92686,6 +97943,14 @@ export {
   SquareChevronRightIcon,
   SquareChevronUp,
   SquareChevronUpIcon,
+  SquareChevronsDown,
+  SquareChevronsDownIcon,
+  SquareChevronsLeft,
+  SquareChevronsLeftIcon,
+  SquareChevronsRight,
+  SquareChevronsRightIcon,
+  SquareChevronsUp,
+  SquareChevronsUpIcon,
   SquareCode,
   SquareCodeIcon,
   SquareDashed,
@@ -92700,6 +97965,8 @@ export {
   SquareDashedMousePointerIcon,
   SquareDashedPlus,
   SquareDashedPlusIcon,
+  SquareDashedSearch,
+  SquareDashedSearchIcon,
   SquareDashedText,
   SquareDashedTextIcon,
   SquareDashedTopSolid,
@@ -92725,8 +97992,66 @@ export {
   SquareIcon,
   SquareKanban,
   SquareKanbanIcon,
+  SquareKanbanPlus,
+  SquareKanbanPlusIcon,
+  SquareLetterA,
+  SquareLetterAIcon,
+  SquareLetterB,
+  SquareLetterBIcon,
+  SquareLetterC,
+  SquareLetterCIcon,
+  SquareLetterD,
+  SquareLetterDIcon,
+  SquareLetterE,
+  SquareLetterEIcon,
+  SquareLetterF,
+  SquareLetterFIcon,
+  SquareLetterG,
+  SquareLetterGIcon,
+  SquareLetterH,
+  SquareLetterHIcon,
+  SquareLetterI,
+  SquareLetterIIcon,
+  SquareLetterJ,
+  SquareLetterJIcon,
+  SquareLetterK,
+  SquareLetterKIcon,
+  SquareLetterL,
+  SquareLetterLIcon,
+  SquareLetterM,
+  SquareLetterMIcon,
+  SquareLetterN,
+  SquareLetterNIcon,
+  SquareLetterO,
+  SquareLetterOIcon,
+  SquareLetterP,
+  SquareLetterPIcon,
+  SquareLetterPOff,
+  SquareLetterPOffIcon,
+  SquareLetterQ,
+  SquareLetterQIcon,
+  SquareLetterR,
+  SquareLetterRIcon,
+  SquareLetterS,
+  SquareLetterSIcon,
+  SquareLetterT,
+  SquareLetterTIcon,
+  SquareLetterU,
+  SquareLetterUIcon,
+  SquareLetterV,
+  SquareLetterVIcon,
+  SquareLetterW,
+  SquareLetterWIcon,
+  SquareLetterX,
+  SquareLetterXIcon,
+  SquareLetterY,
+  SquareLetterYIcon,
+  SquareLetterZ,
+  SquareLetterZIcon,
   SquareLibrary,
   SquareLibraryIcon,
+  SquareList,
+  SquareListIcon,
   SquareM,
   SquareMIcon,
   SquareMenu,
@@ -92737,6 +98062,20 @@ export {
   SquareMousePointerIcon,
   SquareOff,
   SquareOffIcon,
+  SquarePadding,
+  SquarePaddingBottom,
+  SquarePaddingBottomIcon,
+  SquarePaddingHorizontal,
+  SquarePaddingHorizontalIcon,
+  SquarePaddingIcon,
+  SquarePaddingLeft,
+  SquarePaddingLeftIcon,
+  SquarePaddingRight,
+  SquarePaddingRightIcon,
+  SquarePaddingTop,
+  SquarePaddingTopIcon,
+  SquarePaddingVertical,
+  SquarePaddingVerticalIcon,
   SquareParking,
   SquareParkingIcon,
   SquareParkingOff,
@@ -92754,6 +98093,8 @@ export {
   SquarePlay,
   SquarePlayIcon,
   SquarePlus,
+  SquarePlusCorner,
+  SquarePlusCornerIcon,
   SquarePlusIcon,
   SquarePower,
   SquarePowerIcon,
@@ -92784,6 +98125,24 @@ export {
   SquareTerminal,
   SquareTerminalIcon,
   SquareText,
+  SquareTextAlignBottomCenter,
+  SquareTextAlignBottomCenterIcon,
+  SquareTextAlignBottomLeft,
+  SquareTextAlignBottomLeftIcon,
+  SquareTextAlignBottomRight,
+  SquareTextAlignBottomRightIcon,
+  SquareTextAlignMiddleCenter,
+  SquareTextAlignMiddleCenterIcon,
+  SquareTextAlignMiddleLeft,
+  SquareTextAlignMiddleLeftIcon,
+  SquareTextAlignMiddleRight,
+  SquareTextAlignMiddleRightIcon,
+  SquareTextAlignTopCenter,
+  SquareTextAlignTopCenterIcon,
+  SquareTextAlignTopLeft,
+  SquareTextAlignTopLeftIcon,
+  SquareTextAlignTopRight,
+  SquareTextAlignTopRightIcon,
   SquareTextIcon,
   SquareUser,
   SquareUserIcon,
@@ -92805,6 +98164,10 @@ export {
   SquircleIcon,
   Squirrel,
   SquirrelIcon,
+  StairsArrowDownLeft,
+  StairsArrowDownLeftIcon,
+  StairsArrowUpRight,
+  StairsArrowUpRightIcon,
   Stamp,
   StampIcon,
   Star,
@@ -92823,6 +98186,8 @@ export {
   StarXIcon,
   Stars,
   StarsIcon,
+  SteeringWheel,
+  SteeringWheelIcon,
   StepBack,
   StepBackIcon,
   StepForward,
@@ -92857,6 +98222,20 @@ export {
   StretchVerticalIcon,
   Strikethrough,
   StrikethroughIcon,
+  StrokeLineCapButt,
+  StrokeLineCapButtIcon,
+  StrokeLineCapRound,
+  StrokeLineCapRoundIcon,
+  StrokeLineCapSquare,
+  StrokeLineCapSquareIcon,
+  StrokeLineJoinBevel,
+  StrokeLineJoinBevelIcon,
+  StrokeLineJoinMiter,
+  StrokeLineJoinMiterIcon,
+  StrokeLineJoinRound,
+  StrokeLineJoinRoundIcon,
+  StrokeWidth,
+  StrokeWidthIcon,
   Subscript,
   SubscriptIcon,
   Subtitles,
@@ -92909,6 +98288,8 @@ export {
   TablePropertiesIcon,
   TableRowsSplit,
   TableRowsSplitIcon,
+  TableTennis,
+  TableTennisIcon,
   Tablet,
   TabletIcon,
   TabletSmartphone,
@@ -92939,6 +98320,8 @@ export {
   TargetIcon,
   Telescope,
   TelescopeIcon,
+  TennisBall,
+  TennisBallIcon,
   Tent,
   TentIcon,
   TentTree,
@@ -92977,6 +98360,8 @@ export {
   TextIcon,
   TextInitial,
   TextInitialIcon,
+  TextPen,
+  TextPenIcon,
   TextQuote,
   TextQuoteIcon,
   TextSearch,
@@ -93033,6 +98418,8 @@ export {
   ToggleRightIcon,
   Toilet,
   ToiletIcon,
+  Tombstone,
+  TombstoneIcon,
   ToolCase,
   ToolCaseIcon,
   Toolbox,
@@ -93066,6 +98453,8 @@ export {
   TrainFrontIcon,
   TrainFrontTunnel,
   TrainFrontTunnelIcon,
+  TrainHighSpeed,
+  TrainHighSpeedIcon,
   TrainIcon,
   TrainTrack,
   TrainTrackIcon,
@@ -93077,6 +98466,8 @@ export {
   Trash2,
   Trash2Icon,
   TrashIcon,
+  TrashLeaf,
+  TrashLeafIcon,
   TrashOff,
   TrashOffIcon,
   TreeDeciduous,
@@ -93098,6 +98489,8 @@ export {
   TriangleAlertIcon,
   TriangleDashed,
   TriangleDashedIcon,
+  TriangleExclamationPoint,
+  TriangleExclamationPointIcon,
   TriangleIcon,
   TriangleRight,
   TriangleRightIcon,
@@ -93188,6 +98581,8 @@ export {
   UserCog2,
   UserCog2Icon,
   UserCogIcon,
+  UserExclamationPoint,
+  UserExclamationPointIcon,
   UserGroup,
   UserGroupIcon,
   UserIcon,
@@ -93210,8 +98605,12 @@ export {
   UserRoundArrowLeftIcon,
   UserRoundCheck,
   UserRoundCheckIcon,
+  UserRoundClock,
+  UserRoundClockIcon,
   UserRoundCog,
   UserRoundCogIcon,
+  UserRoundExclamationPoint,
+  UserRoundExclamationPointIcon,
   UserRoundGroup,
   UserRoundGroupIcon,
   UserRoundIcon,
@@ -93225,8 +98624,12 @@ export {
   UserRoundPlusIcon,
   UserRoundSearch,
   UserRoundSearchIcon,
+  UserRoundShield,
+  UserRoundShieldIcon,
   UserRoundStar,
   UserRoundStarIcon,
+  UserRoundStethoscope,
+  UserRoundStethoscopeIcon,
   UserRoundX,
   UserRoundXIcon,
   UserSearch,
@@ -93246,8 +98649,12 @@ export {
   Users,
   Users2,
   Users2Icon,
+  UsersCollaboration,
+  UsersCollaborationIcon,
   UsersIcon,
   UsersRound,
+  UsersRoundCollaboration,
+  UsersRoundCollaborationIcon,
   UsersRoundIcon,
   Utensils,
   UtensilsCrossed,
@@ -93325,6 +98732,8 @@ export {
   WandSparklesIcon,
   Warehouse,
   WarehouseIcon,
+  WarehouseWaves,
+  WarehouseWavesIcon,
   WashingMachine,
   WashingMachineIcon,
   Watch,
