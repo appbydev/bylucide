@@ -42,7 +42,10 @@ export function createPhase(controls: LegacyAnimationControls[], names: string[]
         const motionValue = element.getValue(key, element.readValue(key) ?? (Array.isArray(value) ? value[0] : value));
         const options = { ...transition, ...(transition[key] ?? transition.default ?? {}) };
         const delay = offset + (options.delay ?? 0);
-        const animation = animate(motionValue, value as any, { ...options, delay: 0, repeat: options.repeat === Infinity ? 0 : options.repeat, autoplay: false, driver: update => ({ start: () => update(0), stop: () => {}, now: () => 0 }) });
+        // A animação roda num valor próprio e copia o resultado para o valor do elemento.
+        // No motion 15, animar o mesmo MotionValue em outra fase interrompe esta animação
+        // de vez, e o seek de volta para uma fase anterior deixaria de escrever no valor.
+        const animation = animate(motionValue.get() as any, value as any, { ...options, onUpdate: (latest: unknown) => motionValue.set(latest), delay: 0, repeat: options.repeat === Infinity ? 0 : options.repeat, autoplay: false, driver: update => ({ start: () => update(0), stop: () => {}, now: () => 0 }) });
         const duration = animation.duration * ((options.repeat ?? 0) === Infinity ? 1 : 1 + (options.repeat ?? 0)) + (options.repeatDelay ?? 0) * (Number.isFinite(options.repeat) ? options.repeat : 0);
         tracks.push({ animation, delay, duration });
       }

@@ -41,7 +41,7 @@ export default function IconSvg({ size, color, strokeWidth, register }: IconSvgP
  
  useControlsDriver(register, controls);
  return (<SvgRoot  style={{ color }} fill="none" height={size} stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth={strokeWidth} viewBox="0 0 24 24" width={size} xmlns="http://www.w3.org/2000/svg">
-        <motion.path animate={controls} d="M21.801 10A10 10 0 1 1 17 3.335" initial="normal" variants={CIRCLE_VARIANTS} style={{ pathLength: 1 }}/>
-        <motion.path animate={controls} d="m9 11 3 3L22 4" initial="normal" variants={CHECK_VARIANTS} style={{ pathLength: 1 }}/>
+        <motion.path animate={controls} d="M21.801 10A10 10 0 1 1 17 3.335" initial="normal" variants={CIRCLE_VARIANTS}/>
+        <motion.path animate={controls} d="m9 11 3 3L22 4" initial="normal" variants={CHECK_VARIANTS}/>
       </SvgRoot>);
 }
