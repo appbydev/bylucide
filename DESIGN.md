@@ -1,8 +1,46 @@
-# bylucide (demo Catálogo): contrato de design (Rodada 2)
+# Design do bylucide
 
-Complementa `../DESIGN-FAMILY.md` e `../DESIGN-ROUND2.md`. O produto é a tinta: o ícone é o herói.
+Segue o [contrato de design do ecossistema](https://github.com/appbydev/byui/blob/main/DESIGN.md). Aqui fica só o que este projeto muda.
+
+## Produto
+
+Ícones Lucide animados para React e o catálogo para achar e copiar o nome.
 
 ## Personalidade
+
+Editorial: o ícone é o herói.
+
+## Cor
+
+Tema `bylucide`: primário em tinta.
+
+## Tipografia
+
+Segue o ecossistema.
+
+## Momento e assinatura
+
+O cartão do hero com o ícone em loop e o código. A assinatura é o traço de pulso sob o título.
+
+## Landing
+
+O catálogo é a página inicial.
+
+## Movimento
+
+O ícone se mexe no hover e no foco; para com `prefers-reduced-motion`.
+
+## Texto
+
+Segue o contrato do ecossistema.
+
+## Histórico de decisões
+
+Registro das rodadas anteriores. Onde divergir do que está acima, vale o que está acima.
+
+./DESIGN-ROUND2.md`. O produto é a tinta: o ícone é o herói.
+
+### Personalidade
 
 Escopada por `[data-app="catalogo"]` em `demo/src/style.css`. A família de componentes é a mesma do bydesk (shadcn), mas o demo não usa `ui/*`: as classes são próprias do demo.
 
@@ -18,25 +56,25 @@ Escopada por `[data-app="catalogo"]` em `demo/src/style.css`. A família de comp
 
 Movimento: `prefers-reduced-motion` desliga o traço (`stroke-dashoffset: 0`) e a animação do pulso.
 
-## Imagens e ícones
+### Imagens e ícones
 
 - Ícones: `bylucide` (Lucide React), uma lib só, sem misturar.
 - Sem imagens externas. O pulso é SVG próprio.
 
-## Referências (origem e licença)
+### Referências (origem e licença)
 
 - **tweakcn** (temas `violet-bloom`, `ocean-breeze`, `amber-minimal`, mesma fonte do bydesk). Usado só como ponto de partida de raio e sombra. **Licença: Apache License 2.0** (LICENSE de `https://github.com/jnsahaj/tweakcn`, branch `main`, verificado em 2026-11-11).
 - Magic UI, Aceternity, Cult UI e shadcn blocks: não lidos nesta rodada. Nenhum código copiado.
 
-## Limitações conhecidas
+### Limitações conhecidas
 
 - O demo tem `dist/` versionado. O build desta rodada foi revertido com `git checkout -- demo/dist` e `git clean`, então o diff contém só `demo/index.html`, `demo/src/App.tsx` e `demo/src/style.css`.
 
-## Rodada 4 (unslop): auditoria e direção
+### Rodada 4 (unslop): auditoria e direção
 
 Leitura honesta: **slop leve**. A demo já tinha sido limpa na branch `feat/demo-unslop`. Modo polimento: corrigir só o que a auditoria achou, manter paleta, tipo, layout e a assinatura do pulso.
 
-### Auditoria (antes)
+#### Auditoria (antes)
 Auditor `.r2/r4/slop-audit.mjs` em `/`, claro/escuro, 1440/390: 1 erro e 2 avisos por combinação.
 - `demo/src/App.tsx:283` `©` no rodapé conta como emoji (erro do auditor) e é ruído; o crédito ao Lucide fica sem ele.
 - `byui` tabs `p-[3px]` herdado na lista de categorias (`demo/src/style.css:195`): padding fora da grade de 4px.
@@ -49,12 +87,12 @@ Auditor `.r2/r4/slop-audit.mjs` em `/`, claro/escuro, 1440/390: 1 erro e 2 aviso
 - `demo/src/style.css:96` `letter-spacing: -0.035em` no título, abaixo do limite de -0.03em.
 - `demo/src/App.tsx:268` título do vazio com `font-semibold` em 24px num lugar que não pede ênfase.
 
-### Direção
+#### Direção
 - **Produto.** Um catálogo para achar, ver mexer e copiar o nome de 1.698 ícones Lucide animados para React.
 - **Caráter.** Exato, tipográfico, um pouco vivo.
 - **Mundo.** Um mostruário de tipos móveis: folha clara, tinta preta, cada peça numa casa da gaveta.
 - **Momentos.** O cartão-amostra do hero (ícone grande em loop + o código que o gera) e o ícone que amplia e se mexe ao passar na casa da grade.
 - **Assinatura.** O traço de pulso desenhado uma vez sob o título. Só ali.
 
-### Depois (rodada 4)
+#### Depois (rodada 4)
 Auditor em `/`, claro/escuro, 1440/390: 0 erros, 0 avisos. Seleção (modo de animação, ícones do hero) é um degrau de superfície; títulos de display em peso 500; números num só formato; a caixa "Motion preview" virou uma linha da barra de ferramentas. Teste `e2e/visual-quality.e2e.ts` repete as checagens do auditor (o sufixo `.e2e.ts` é o que a config do Playwright coleta; `.spec.ts` seria pego pelo `bun test`).
