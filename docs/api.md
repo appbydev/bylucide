@@ -62,7 +62,7 @@ Sem `aria-label` ou `aria-labelledby`, o ícone é decorativo por padrão (`aria
 
 `src/icon-manifest.json` é exportado como `manifest`. `manifest.icons` é uma lista dos **1.698 nomes canônicos**; `manifest.aliases` mapeia grafias alternativas para nomes canônicos. A quantidade pode ser consultada com `manifest.icons.length`. Para consultar o catálogo completo, use [`src/icon-manifest.json`](../src/icon-manifest.json) e os exports em [`src/icon-exports.ts`](../src/icon-exports.ts).
 
-Todos os 6.411 exports de componentes do `lucide-react@1.55.0` são oferecidos pelo wrapper: `House`, `HouseIcon`, `LucideHouse` e aliases oficiais como `Home`, `Loader2`, `Code2` e `MoreHorizontal`. Os 14 ícones Lucide históricos removidos upstream (principalmente marcas) continuam disponíveis com suas animações locais. Não há aliases Iconoir.
+Todos os 7.515 exports de componentes do `lucide-react@1.91.0` são oferecidos pelo wrapper: `House`, `HouseIcon`, `LucideHouse` e aliases oficiais como `Home`, `Loader2`, `Code2` e `MoreHorizontal`. Os 14 ícones Lucide históricos removidos upstream (principalmente marcas) continuam disponíveis com suas animações locais. Não há aliases Iconoir.
 
 `normalizeName` aceita nomes oficiais PascalCase, variantes `Icon`/`Lucide` e suas grafias kebab-case; aliases apontam para a implementação animada local quando disponível. Nomes desconhecidos permanecem inalterados e `Icon` renderiza `null`. Não aceita sinônimos arbitrários como `airplane`, `attach-file` ou `key-circle`. `createIcon(name)` cria um componente com nome predefinido e `ref` para o `svg`; não adiciona um novo SVG ao catálogo.
 

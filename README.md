@@ -6,7 +6,7 @@ Biblioteca React interna da appby com os ícones Lucide animados: 1.698 implemen
 
 ## O que faz
 
-- Exporta componentes nomeados iguais aos do `lucide-react` (`ArrowDownIcon`, `ChevronDown`, `LucideHouse`, aliases como `Home` e `Loader2`), cobrindo os 6.411 exports do `lucide-react@1.55.0`.
+- Exporta componentes nomeados iguais aos do `lucide-react` (`ArrowDownIcon`, `ChevronDown`, `LucideHouse`, aliases como `Home` e `Loader2`), cobrindo os 7.515 exports do `lucide-react@1.91.0`.
 - Seleciona ícones por nome em tempo de execução com `<Icon name="..." />`, `normalizeName` e o `manifest` com nomes e aliases.
 - Anima o ícone no hover e no foco de teclado do controle pai (botão, link, item de menu, opção de select, aba), com `loop="hover" | "always" | false` e `trigger="parent" | "self"`.
 - Respeita `prefers-reduced-motion` por padrão (`reducedMotion="system"`) e troca para o ícone estático do `lucide-react`.
@@ -27,13 +27,13 @@ Prints em 1280 × 800 gerados com Playwright: `bun run screenshots` (spec `e2e/s
 
 ## Stack
 
-- Biblioteca: React 18 ou superior (peer), TypeScript, `motion` 14.1.0 e `lucide-react` 1.55.0 como dependências externas, para o bundler do app manter só os ícones importados.
+- Biblioteca: React 18 ou superior (peer), TypeScript, `motion` 15.0.2 e `lucide-react` 1.91.0 como dependências externas, para o bundler do app manter só os ícones importados.
 - Build: `tsup` (ESM + declarações em `dist/`), Bun para scripts e testes.
 - Demo: Vite 8, Tailwind CSS 4, ByUI com o tema `bylucide`, e os ícones do próprio `src/`.
 
 ## Rodar localmente
 
-Pré-requisitos: Bun (o CI usa 1.3.14). O demo instala o ByUI pelo git (`appbydev/byui`, privado), então é preciso acesso SSH ao GitHub.
+Pré-requisitos: Bun (o CI usa 1.4.5). O demo instala o ByUI pelo git (`appbydev/byui`, privado), então é preciso acesso SSH ao GitHub.
 
 ```sh
 bun install
@@ -48,7 +48,7 @@ Para usar em outro projeto, instale pelo git com a tag da versão:
 
 ```jsonc
 "dependencies": {
-  "bylucide": "git+https://github.com/appbydev/bylucide.git#v0.2.0"
+  "bylucide": "git+https://github.com/appbydev/bylucide.git#v0.2.4"
 }
 ```
 
@@ -98,3 +98,7 @@ Versionamento automático (`release.yml`): cada push na `main` gera versão, tag
 
 - [docs/api.md](docs/api.md): API, acessibilidade, catálogo e limites conhecidos
 - [DESIGN.md](DESIGN.md): contrato de design do demo
+
+## Material de terceiros
+
+Veja [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
