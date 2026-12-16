@@ -43,7 +43,7 @@ O elemento renderizado é o próprio `svg`, com as classes `lucide lucide-<nome>
 
 ## Animação e acessibilidade
 
-- `loop="hover"` (padrão): repete enquanto o controle pai estiver em hover (mouse ou caneta, nunca toque) ou com foco visível de teclado; ao sair, interrompe e retorna ao estado normal. Controles desabilitados não animam. Sem controle pai, reage ao ponteiro sobre o próprio ícone. `data-icon-trigger` em qualquer ancestral o torna o gatilho; `data-icon-trigger="self"` desliga o gatilho pelo pai naquele trecho.
+- `loop="hover"` (padrão): repete enquanto o controle pai estiver em hover (mouse ou caneta, nunca toque) ou com foco visível de teclado; ao sair, interrompe e volta animando do quadro atual até o estado normal (no máximo 350 ms). Controles desabilitados não animam. Sem controle pai, reage ao ponteiro sobre o próprio ícone. `data-icon-trigger` em qualquer ancestral o torna o gatilho; `data-icon-trigger="self"` desliga o gatilho pelo pai naquele trecho.
 - `loop="always"`: repete enquanto o ícone estiver montado, visível na tela e apto a animar.
 - `loop={false}`: não inicia a animação; exibe a geometria do ícone. Para ícones estáticos de fallback, `loop` não produz animação.
 

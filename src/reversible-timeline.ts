@@ -9,7 +9,7 @@ type Element = {
   variantChildren?: Set<Element>;
 };
 type Track = { animation: ReturnType<typeof animate>; delay: number; duration: number };
-export type TimelinePhase = { tracks: Track[]; duration: number };
+export type TimelinePhase = { tracks: Track[]; duration: number; time?: number };
 const subscribers = new WeakMap<LegacyAnimationControls, Set<Element>>();
 
 export function captureControls(control: LegacyAnimationControls) {
@@ -61,6 +61,7 @@ export function createPhase(controls: LegacyAnimationControls[], names: string[]
 }
 
 export function seekPhase(phase: TimelinePhase, time: number) {
+  phase.time = time;
   for (const track of phase.tracks) track.animation.time = Math.max(0, Math.min(track.duration, time - track.delay));
 }
 
@@ -74,6 +75,38 @@ export async function playPhase(phase: TimelinePhase, reverse: boolean, signal: 
     const abort = () => { clock?.stop(); finish(); };
     clock = animate(reverse ? phase.duration : 0, reverse ? 0 : phase.duration, {
       duration: phase.duration, ease: 'linear', onUpdate: time => seekPhase(phase, time), onComplete: finish,
+    });
+    signal.addEventListener('abort', abort, { once: true });
+    if (signal.aborted) abort();
+  });
+}
+
+const REWIND_MAX_SECONDS = 0.35;
+
+/** Retraces an interrupted timeline from the frame where it stopped, compressed so long sequences return quickly. */
+export async function rewindPhases(phases: TimelinePhase[], signal: AbortSignal) {
+  // Pure waits have nothing to draw, so the way back skips them.
+  const drawn = phases.filter(phase => phase.tracks.length);
+  let index = drawn.length - 1;
+  if (index < 0 || signal.aborted) return;
+  let start = drawn.slice(0, index).reduce((sum, phase) => sum + phase.duration, 0);
+  const from = start + (drawn[index]!.time ?? 0);
+  if (from <= 0) return;
+  await new Promise<void>(resolve => {
+    const finish = () => { signal.removeEventListener('abort', abort); resolve(); };
+    let clock: ReturnType<typeof animate> | undefined;
+    const abort = () => { clock?.stop(); finish(); };
+    clock = animate(from, 0, {
+      duration: Math.min(from, REWIND_MAX_SECONDS),
+      ease: 'easeOut',
+      onUpdate: position => {
+        while (index > 0 && position <= start) {
+          seekPhase(drawn[index]!, 0);
+          start -= drawn[--index]!.duration;
+        }
+        seekPhase(drawn[index]!, Math.max(0, position - start));
+      },
+      onComplete: finish,
     });
     signal.addEventListener('abort', abort, { once: true });
     if (signal.aborted) abort();

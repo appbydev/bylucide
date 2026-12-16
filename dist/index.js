@@ -8817,6 +8817,7 @@ function createPhase(controls, names) {
   return { tracks, duration: Math.max(0, ...tracks.map((track) => track.delay + track.duration)) };
 }
 function seekPhase(phase, time) {
+  phase.time = time;
   for (const track of phase.tracks) track.animation.time = Math.max(0, Math.min(track.duration, time - track.delay));
 }
 async function playPhase(phase, reverse, signal) {
@@ -8843,6 +8844,40 @@ async function playPhase(phase, reverse, signal) {
     if (signal.aborted) abort();
   });
 }
+var REWIND_MAX_SECONDS = 0.35;
+async function rewindPhases(phases, signal) {
+  const drawn = phases.filter((phase) => phase.tracks.length);
+  let index = drawn.length - 1;
+  if (index < 0 || signal.aborted) return;
+  let start = drawn.slice(0, index).reduce((sum, phase) => sum + phase.duration, 0);
+  const from = start + (drawn[index].time ?? 0);
+  if (from <= 0) return;
+  await new Promise((resolve) => {
+    const finish = () => {
+      signal.removeEventListener("abort", abort);
+      resolve();
+    };
+    let clock;
+    const abort = () => {
+      clock?.stop();
+      finish();
+    };
+    clock = animate(from, 0, {
+      duration: Math.min(from, REWIND_MAX_SECONDS),
+      ease: "easeOut",
+      onUpdate: (position) => {
+        while (index > 0 && position <= start) {
+          seekPhase(drawn[index], 0);
+          start -= drawn[--index].duration;
+        }
+        seekPhase(drawn[index], Math.max(0, position - start));
+      },
+      onComplete: finish
+    });
+    signal.addEventListener("abort", abort, { once: true });
+    if (signal.aborted) abort();
+  });
+}
 function disposePhases(phases) {
   phases.forEach((phase) => phase.tracks.forEach((track) => track.animation.stop()));
 }
@@ -8861,7 +8896,17 @@ function useSequenceDriver(register, phases, resting, ...controls) {
   currentResting.current = resting;
   const play = React2.useRef(null);
   const playback = React2.useRef(null);
+  const timelineRef = React2.useRef([]);
   React2.useLayoutEffect(() => {
+    const discard = () => {
+      disposePhases(timelineRef.current);
+      timelineRef.current = [];
+    };
+    const rest = () => current.current.forEach((control, index) => {
+      control.stop();
+      const resting2 = currentResting.current;
+      control.set(Array.isArray(resting2) ? resting2[index] : resting2);
+    });
     const driver = {
       async play(signal) {
         if (signal.aborted) return;
@@ -8873,7 +8918,8 @@ function useSequenceDriver(register, phases, resting, ...controls) {
         parentSignal.addEventListener("abort", cancel, { once: true });
         signal = token.signal;
         const completed = (async () => {
-          const timeline = [];
+          discard();
+          const timeline = timelineRef.current;
           try {
             for (const name of currentPhases.current) {
               if (signal.aborted) break;
@@ -8886,7 +8932,7 @@ function useSequenceDriver(register, phases, resting, ...controls) {
               await playPhase(phase, true, signal);
             }
           } finally {
-            disposePhases(timeline);
+            if (!signal.aborted && timelineRef.current === timeline) discard();
           }
         })();
         play.current = completed;
@@ -8908,16 +8954,23 @@ function useSequenceDriver(register, phases, resting, ...controls) {
       },
       reset() {
         playback.current?.abort();
-        current.current.forEach((control, index) => {
-          control.stop();
-          const resting2 = currentResting.current;
-          control.set(Array.isArray(resting2) ? resting2[index] : resting2);
-        });
+        discard();
+        rest();
+      },
+      async rewind(signal) {
+        playback.current?.abort();
+        const timeline = timelineRef.current;
+        current.current.forEach((control) => control.stop());
+        await rewindPhases(timeline, signal);
+        if (signal.aborted || timelineRef.current !== timeline) return;
+        discard();
+        rest();
       }
     };
     register(driver);
     return () => {
       playback.current?.abort();
+      discard();
       current.current.forEach((control) => control.stop());
       register(null);
     };
@@ -9052,9 +9105,16 @@ var IconShell = /* @__PURE__ */ React5.forwardRef(function IconShell2({ name, sv
     if (!driver || !visible || reduced || loop === false || loop === "hover" && !hovered) {
       controller.current?.abort();
       controller.current = null;
-      if (driver && presentDriver.current === driver && !reduced && (loop === false || loop === "hover" && !hovered)) driver.reset();
+      if (!driver || presentDriver.current !== driver || reduced) return;
+      if (visible && loop === "hover" && driver.rewind) {
+        const back = new AbortController();
+        void driver.rewind(back.signal);
+        return () => back.abort();
+      }
+      driver.reset();
       return;
     }
+    driver.reset();
     const token = new AbortController();
     controller.current = token;
     const run = async () => {
@@ -9083,7 +9143,6 @@ var IconShell = /* @__PURE__ */ React5.forwardRef(function IconShell2({ name, sv
     return () => {
       token.abort();
       if (controller.current === token) controller.current = null;
-      if (presentDriver.current === driver) driver.reset();
     };
   }, [driver, visible, reduced, loop, hovered]);
   const userDataIcon = rest["data-icon"];

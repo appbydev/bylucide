@@ -5325,6 +5325,8 @@ declare const export_default: {
 interface IconDriver {
     play(signal: AbortSignal): Promise<void>;
     reset(): void;
+    /** Animates from the current frame back to rest. Drivers without it are reset instantly. */
+    rewind?(signal: AbortSignal): Promise<void>;
 }
 interface IconSvgProps {
     size: number | string;

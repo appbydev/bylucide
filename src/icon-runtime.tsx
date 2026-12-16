@@ -54,9 +54,18 @@ export const IconShell = /*#__PURE__*/ React.forwardRef<
     if (!driver || !visible || reduced || loop === false || (loop === 'hover' && !hovered)) {
       controller.current?.abort();
       controller.current = null;
-      if (driver && presentDriver.current === driver && !reduced && (loop === false || (loop === 'hover' && !hovered))) driver.reset();
+      if (!driver || presentDriver.current !== driver || reduced) return;
+      // Pointer left: animate back to rest. Offscreen or loop={false}: nothing to watch, so jump.
+      if (visible && loop === 'hover' && driver.rewind) {
+        const back = new AbortController();
+        void driver.rewind(back.signal);
+        return () => back.abort();
+      }
+      driver.reset();
       return;
     }
+    // Every run starts from rest, including a re-entry halfway through a rewind.
+    driver.reset();
     const token = new AbortController();
     controller.current = token;
     const run = async () => {
@@ -73,7 +82,7 @@ export const IconShell = /*#__PURE__*/ React.forwardRef<
       }
     };
     void run();
-    return () => { token.abort(); if (controller.current === token) controller.current = null; if (presentDriver.current === driver) driver.reset(); };
+    return () => { token.abort(); if (controller.current === token) controller.current = null; };
   }, [driver, visible, reduced, loop, hovered]);
 
   // A caller's data-icon (shadcn uses inline-start / inline-end for button padding) wins;

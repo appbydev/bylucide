@@ -8,7 +8,7 @@ import { Icon, ArrowDownIcon, normalizeName, manifest } from './index';
 import { iconRegistry } from './icon-registry';
 import { IconShell, MotionSvgRoot, SvgRoot, useControlsDriver, useSequenceDriver, type IconDriver, type IconSvgProps } from './icon-runtime';
 import { createVolumeController } from './volume-cycle';
-import { motion, type LegacyAnimationControls } from 'motion/react';
+import { motion, motionValue, type LegacyAnimationControls } from 'motion/react';
 import { simpleMotion } from './simple-motion';
 
 beforeAll(() => {
@@ -506,4 +506,69 @@ describe('simple motion regressions', () => {
     expect(stops).toBe(stopped + 1);
     expect(driver).toBeNull();
   }, 3000);
+});
+
+describe('volta animada ao tirar o mouse', () => {
+  test('hover leave pede rewind (sem salto); loop={false} continua resetando', async () => {
+    const original = iconRegistry['arrow-down'];
+    const calls: string[] = [];
+    iconRegistry['arrow-down'] = ({ register }: IconSvgProps) => {
+      React.useLayoutEffect(() => {
+        register({
+          play: () => new Promise<void>(() => {}),
+          reset() { calls.push('reset'); },
+          rewind: async () => { calls.push('rewind'); },
+        });
+        return () => register(null);
+      }, [register]);
+      return <SvgRoot />;
+    };
+    try {
+      const view = render(<Icon name="arrow-down" />);
+      const svg = view.container.querySelector('svg')!;
+      await act(async () => fireEvent.mouseEnter(svg));
+      calls.length = 0;
+      await act(async () => fireEvent.mouseLeave(svg));
+      expect(calls).toEqual(['rewind']);
+      await act(async () => fireEvent.mouseEnter(svg));
+      calls.length = 0;
+      view.rerender(<Icon name="arrow-down" loop={false} />);
+      expect(calls).toEqual(['reset']);
+      view.unmount();
+    } finally { iconRegistry['arrow-down'] = original!; }
+  });
+
+  test('driver rebobina do ponto atual, passando por valores intermediários, até o repouso', async () => {
+    const x = motionValue(0);
+    const element = { getVariant: () => ({ x: 100, transition: { duration: 1, ease: 'linear' } }), getProps: () => ({}), values: new Map([['x', x]]), readValue: () => x.get(), getValue: () => x };
+    const sets: string[] = [];
+    const controls = {
+      subscribe(target: unknown) { void target; return () => {}; },
+      stop() {},
+      set(phase: string) { sets.push(phase); x.set(0); },
+    };
+    let driver: IconDriver | null = null;
+    const register = (next: IconDriver | null) => { driver = next; };
+    function Probe() {
+      useSequenceDriver(register, ['animate'], 'normal', controls as unknown as LegacyAnimationControls);
+      React.useLayoutEffect(() => { controls.subscribe(element); }, []);
+      return null;
+    }
+    const view = render(<Probe />);
+    const hover = new AbortController();
+    const playing = driver!.play(hover.signal);
+    await new Promise(resolve => setTimeout(resolve, 300));
+    hover.abort();
+    await playing;
+    const left = x.get();
+    expect(left).toBeGreaterThan(5);
+    const seen: number[] = [];
+    const off = x.on('change', value => seen.push(value));
+    await driver!.rewind!(new AbortController().signal);
+    off();
+    expect(seen.some(value => value > 0 && value < left)).toBe(true);
+    expect(x.get()).toBe(0);
+    expect(sets).toEqual(['normal']);
+    view.unmount();
+  }, 5000);
 });

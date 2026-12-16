@@ -4,6 +4,8 @@ import type { LucideProps as UpstreamLucideProps } from 'lucide-react';
 export interface IconDriver {
   play(signal: AbortSignal): Promise<void>;
   reset(): void;
+  /** Animates from the current frame back to rest. Drivers without it are reset instantly. */
+  rewind?(signal: AbortSignal): Promise<void>;
 }
 
 export interface IconSvgProps {
