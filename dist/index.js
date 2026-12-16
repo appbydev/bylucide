@@ -8844,7 +8844,8 @@ async function playPhase(phase, reverse, signal) {
     if (signal.aborted) abort();
   });
 }
-var REWIND_MAX_SECONDS = 0.35;
+var REWIND_MIN_SECONDS = 0.5;
+var REWIND_MAX_SECONDS = 0.8;
 async function rewindPhases(phases, signal) {
   const drawn = phases.filter((phase) => phase.tracks.length);
   let index = drawn.length - 1;
@@ -8863,8 +8864,8 @@ async function rewindPhases(phases, signal) {
       finish();
     };
     clock = animate(from, 0, {
-      duration: Math.min(from, REWIND_MAX_SECONDS),
-      ease: "easeOut",
+      duration: Math.min(REWIND_MAX_SECONDS, Math.max(REWIND_MIN_SECONDS, from)),
+      ease: "easeInOut",
       onUpdate: (position) => {
         while (index > 0 && position <= start) {
           seekPhase(drawn[index], 0);

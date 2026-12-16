@@ -81,9 +81,11 @@ export async function playPhase(phase: TimelinePhase, reverse: boolean, signal: 
   });
 }
 
-const REWIND_MAX_SECONDS = 0.35;
+// Long enough to read as a movement, short enough to feel like a response to leaving.
+const REWIND_MIN_SECONDS = 0.5;
+const REWIND_MAX_SECONDS = 0.8;
 
-/** Retraces an interrupted timeline from the frame where it stopped, compressed so long sequences return quickly. */
+/** Retraces an interrupted timeline from the frame where it stopped, at a readable pace. */
 export async function rewindPhases(phases: TimelinePhase[], signal: AbortSignal) {
   // Pure waits have nothing to draw, so the way back skips them.
   const drawn = phases.filter(phase => phase.tracks.length);
@@ -97,8 +99,8 @@ export async function rewindPhases(phases: TimelinePhase[], signal: AbortSignal)
     let clock: ReturnType<typeof animate> | undefined;
     const abort = () => { clock?.stop(); finish(); };
     clock = animate(from, 0, {
-      duration: Math.min(from, REWIND_MAX_SECONDS),
-      ease: 'easeOut',
+      duration: Math.min(REWIND_MAX_SECONDS, Math.max(REWIND_MIN_SECONDS, from)),
+      ease: 'easeInOut',
       onUpdate: position => {
         while (index > 0 && position <= start) {
           seekPhase(drawn[index]!, 0);
