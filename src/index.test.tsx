@@ -564,11 +564,39 @@ describe('volta animada ao tirar o mouse', () => {
     expect(left).toBeGreaterThan(5);
     const seen: number[] = [];
     const off = x.on('change', value => seen.push(value));
+    const started = performance.now();
     await driver!.rewind!(new AbortController().signal);
+    const took = performance.now() - started;
     off();
+    // A volta dura o mesmo que o hover deste ícone (1 s aqui).
+    expect(took).toBeGreaterThan(850);
+    expect(took).toBeLessThan(1400);
     expect(seen.some(value => value > 0 && value < left)).toBe(true);
     expect(x.get()).toBe(0);
     expect(sets).toEqual(['normal']);
+    view.unmount();
+  }, 5000);
+  test('a volta usa a duração do hover, mesmo curta', async () => {
+    const x = motionValue(0);
+    const element = { getVariant: () => ({ x: 100, transition: { duration: 0.3, ease: 'linear' } }), getProps: () => ({}), values: new Map([['x', x]]), readValue: () => x.get(), getValue: () => x };
+    const controls = { subscribe(node: unknown) { void node; return () => {}; }, stop() {}, set() {} };
+    let driver: IconDriver | null = null;
+    const register = (next: IconDriver | null) => { driver = next; };
+    function Probe() {
+      useSequenceDriver(register, ['animate'], 'normal', controls as unknown as LegacyAnimationControls);
+      React.useLayoutEffect(() => { controls.subscribe(element); }, []);
+      return null;
+    }
+    const view = render(<Probe />);
+    const hover = new AbortController();
+    const playing = driver!.play(hover.signal);
+    await new Promise(resolve => setTimeout(resolve, 150));
+    hover.abort();
+    await playing;
+    const started = performance.now();
+    await driver!.rewind!(new AbortController().signal);
+    expect(performance.now() - started).toBeLessThan(600);
+    expect(x.get()).toBe(0);
     view.unmount();
   }, 5000);
 });

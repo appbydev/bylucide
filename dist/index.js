@@ -8850,14 +8850,17 @@ function endsAtRest(phases) {
   for (const phase of phases) for (const { value, from, to } of phase.tracks) moves.set(value, { from: moves.get(value)?.from ?? from, to });
   return [...moves.values()].every(({ from, to }) => pose(from) === pose(to) || typeof from === "number" && typeof to === "number" && Math.abs(to - from) === 360);
 }
-var REWIND_SECONDS = 1;
 async function rewindPhases(phases, signal) {
   if (signal.aborted) return;
   disposePhases(phases);
   const origins = /* @__PURE__ */ new Map();
-  for (const phase of phases) for (const { value, from } of phase.tracks) if (!origins.has(value)) origins.set(value, from);
-  const moves = [...origins].filter(([value, from]) => value.get() !== from);
-  await Promise.all(moves.map(([value, from]) => new Promise((resolve) => {
+  for (const phase of phases) for (const { value, from, duration } of phase.tracks) {
+    const origin = origins.get(value);
+    if (origin) origin.duration += duration;
+    else origins.set(value, { from, duration });
+  }
+  const moves = [...origins].filter(([value, { from }]) => value.get() !== from);
+  await Promise.all(moves.map(([value, { from, duration }]) => new Promise((resolve) => {
     const finish = () => {
       signal.removeEventListener("abort", abort);
       resolve();
@@ -8867,7 +8870,7 @@ async function rewindPhases(phases, signal) {
       clock?.stop();
       finish();
     };
-    clock = animate(value.get(), from, { type: "tween", duration: REWIND_SECONDS, ease: "easeInOut", onUpdate: (latest) => value.set(latest), onComplete: finish });
+    clock = animate(value.get(), from, { type: "tween", duration, ease: "easeInOut", onUpdate: (latest) => value.set(latest), onComplete: finish });
     signal.addEventListener("abort", abort, { once: true });
     if (signal.aborted) abort();
   })));

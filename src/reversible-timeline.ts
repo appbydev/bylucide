@@ -92,24 +92,26 @@ export function endsAtRest(phases: TimelinePhase[]) {
   return [...moves.values()].every(({ from, to }) => pose(from) === pose(to) || (typeof from === 'number' && typeof to === 'number' && Math.abs(to - from) === 360));
 }
 
-const REWIND_SECONDS = 1;
-
 /**
  * Glides every animated value from the interrupted frame straight back to where it started.
- * Retracing the timeline instead would spend much of the time on spring tails that barely move.
+ * Each value takes as long to return as it takes to play on hover, so both move at the same pace.
  */
 export async function rewindPhases(phases: TimelinePhase[], signal: AbortSignal) {
   if (signal.aborted) return;
   // Stopping may write the paused frame once more, so do it before moving anything.
   disposePhases(phases);
-  const origins = new Map<MotionValue, unknown>();
-  for (const phase of phases) for (const { value, from } of phase.tracks) if (!origins.has(value)) origins.set(value, from);
-  const moves = [...origins].filter(([value, from]) => value.get() !== from);
-  await Promise.all(moves.map(([value, from]) => new Promise<void>(resolve => {
+  const origins = new Map<MotionValue, { from: unknown; duration: number }>();
+  for (const phase of phases) for (const { value, from, duration } of phase.tracks) {
+    const origin = origins.get(value);
+    if (origin) origin.duration += duration;
+    else origins.set(value, { from, duration });
+  }
+  const moves = [...origins].filter(([value, { from }]) => value.get() !== from);
+  await Promise.all(moves.map(([value, { from, duration }]) => new Promise<void>(resolve => {
     const finish = () => { signal.removeEventListener('abort', abort); resolve(); };
     let clock: ReturnType<typeof animate> | undefined;
     const abort = () => { clock?.stop(); finish(); };
-    clock = animate(value.get() as any, from as any, { type: 'tween', duration: REWIND_SECONDS, ease: 'easeInOut', onUpdate: (latest: unknown) => value.set(latest), onComplete: finish });
+    clock = animate(value.get() as any, from as any, { type: 'tween', duration, ease: 'easeInOut', onUpdate: (latest: unknown) => value.set(latest), onComplete: finish });
     signal.addEventListener('abort', abort, { once: true });
     if (signal.aborted) abort();
   })));
