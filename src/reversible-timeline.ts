@@ -8,7 +8,7 @@ type Element = {
   values: Map<string, MotionValue>;
   variantChildren?: Set<Element>;
 };
-type Track = { animation: ReturnType<typeof animate>; delay: number; duration: number; value: MotionValue; from: unknown };
+type Track = { animation: ReturnType<typeof animate>; delay: number; duration: number; value: MotionValue; from: unknown; to: unknown };
 export type TimelinePhase = { tracks: Track[]; duration: number };
 const subscribers = new WeakMap<LegacyAnimationControls, Set<Element>>();
 
@@ -45,9 +45,11 @@ export function createPhase(controls: LegacyAnimationControls[], names: string[]
         // A animação roda num valor próprio e copia o resultado para o valor do elemento.
         // No motion 15, animar o mesmo MotionValue em outra fase interrompe esta animação
         // de vez, e o seek de volta para uma fase anterior deixaria de escrever no valor.
-        const animation = animate(motionValue.get() as any, value as any, { ...options, onUpdate: (latest: unknown) => motionValue.set(latest), delay: 0, repeat: options.repeat === Infinity ? 0 : options.repeat, autoplay: false, driver: update => ({ start: () => update(0), stop: () => {}, now: () => 0 }) });
+        // Read before animate(): it may already write the first keyframe.
+        const from = motionValue.get();
+        const animation = animate(from as any, value as any, { ...options, onUpdate: (latest: unknown) => motionValue.set(latest), delay: 0, repeat: options.repeat === Infinity ? 0 : options.repeat, autoplay: false, driver: update => ({ start: () => update(0), stop: () => {}, now: () => 0 }) });
         const duration = animation.duration * ((options.repeat ?? 0) === Infinity ? 1 : 1 + (options.repeat ?? 0)) + (options.repeatDelay ?? 0) * (Number.isFinite(options.repeat) ? options.repeat : 0);
-        tracks.push({ animation, delay, duration, value: motionValue, from: motionValue.get() });
+        tracks.push({ animation, delay, duration, value: motionValue, from, to: Array.isArray(value) ? value[value.length - 1] : value });
       }
     }
     const children = [...(element.variantChildren ?? [])];
@@ -80,6 +82,16 @@ export async function playPhase(phase: TimelinePhase, reverse: boolean, signal: 
   });
 }
 
+// A full turn lands on the same drawing, so 360deg counts as rest.
+const pose = (value: unknown) => String(value).replace(/rotate\(\s*(-?[\d.]+)deg\)/g, (_, deg) => `rotate(${Number(deg) % 360}deg)`);
+
+/** Whether playing the phases forward leaves the icon drawn as it was before. */
+export function endsAtRest(phases: TimelinePhase[]) {
+  const moves = new Map<MotionValue, { from: unknown; to: unknown }>();
+  for (const phase of phases) for (const { value, from, to } of phase.tracks) moves.set(value, { from: moves.get(value)?.from ?? from, to });
+  return [...moves.values()].every(({ from, to }) => pose(from) === pose(to) || (typeof from === 'number' && typeof to === 'number' && Math.abs(to - from) === 360));
+}
+
 const REWIND_SECONDS = 1;
 
 /**
@@ -88,6 +100,8 @@ const REWIND_SECONDS = 1;
  */
 export async function rewindPhases(phases: TimelinePhase[], signal: AbortSignal) {
   if (signal.aborted) return;
+  // Stopping may write the paused frame once more, so do it before moving anything.
+  disposePhases(phases);
   const origins = new Map<MotionValue, unknown>();
   for (const phase of phases) for (const { value, from } of phase.tracks) if (!origins.has(value)) origins.set(value, from);
   const moves = [...origins].filter(([value, from]) => value.get() !== from);

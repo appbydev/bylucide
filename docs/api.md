@@ -36,7 +36,7 @@ No consumo por caminho local, sem instalar pelo git, importe o build direto (por
 | `strokeWidth` | `number \| string` | `2` | Espessura do traço. `absoluteStrokeWidth` mantém a espessura independente do `size`. |
 | `loop` | `'hover' \| 'always' \| false` | `'hover'` | Controla a repetição da animação, quando houver implementação animada. |
 | `reducedMotion` | `'system' \| 'ignore'` | `'system'` | Respeita `prefers-reduced-motion: reduce` por padrão; `'ignore'` força a animação (use só em demos). |
-| `animateOnMount` | `boolean` | `true` | Com `loop="hover"`, toca um ciclo na primeira vez que o ícone aparece na tela. |
+| `animateOnMount` | `boolean` | `true` | Com `loop="hover"`, na primeira vez que o ícone aparece na tela, faz um movimento em um só sentido que termina no desenho original. |
 | `trigger` | `'parent' \| 'self'` | `'parent'` | Com `loop="hover"`, quem dispara a animação: o controle interativo mais próximo (botão, link, item de menu, opção de select, aba, `[data-icon-trigger]`) no hover com mouse e no foco por teclado, ou só o próprio ícone. |
 | `ref` | `React.Ref<SVGSVGElement>` | não definido | Referência ao `svg` renderizado. |
 

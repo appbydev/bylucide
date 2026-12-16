@@ -600,3 +600,61 @@ describe('animação de entrada', () => {
     } finally { iconRegistry['arrow-down'] = original!; }
   });
 });
+
+describe('entrada em um só sentido', () => {
+  test('rewind de um desenho em keyframes volta ao valor de repouso, não ao primeiro quadro', async () => {
+    const length = motionValue(1);
+    const element = { getVariant: () => ({ length: [0, 1], transition: { duration: 1, ease: 'linear' } }), getProps: () => ({}), values: new Map([['length', length]]), readValue: () => length.get(), getValue: () => length };
+    const controls = { subscribe(node: unknown) { void node; return () => {}; }, stop() {}, set() {} };
+    let driver: IconDriver | null = null;
+    const register = (next: IconDriver | null) => { driver = next; };
+    function Probe() {
+      useSequenceDriver(register, ['animate'], 'normal', controls as unknown as LegacyAnimationControls);
+      React.useLayoutEffect(() => { controls.subscribe(element); }, []);
+      return null;
+    }
+    const view = render(<Probe />);
+    const hover = new AbortController();
+    const playing = driver!.play(hover.signal);
+    await new Promise(resolve => setTimeout(resolve, 300));
+    hover.abort();
+    await playing;
+    await driver!.rewind!(new AbortController().signal);
+    expect(length.get()).toBe(1);
+    view.unmount();
+  }, 5000);
+  const run = async (target: number) => {
+    const x = motionValue(0);
+    const element = { getVariant: () => ({ x: target === 0 ? [50, 0] : target, transition: { duration: 0.3, ease: 'linear' } }), getProps: () => ({}), values: new Map([['x', x]]), readValue: () => x.get(), getValue: () => x };
+    const controls = { subscribe(node: unknown) { void node; return () => {}; }, stop() {}, set() {} };
+    let driver: IconDriver | null = null;
+    const register = (next: IconDriver | null) => { driver = next; };
+    function Probe() {
+      useSequenceDriver(register, ['animate'], 'normal', controls as unknown as LegacyAnimationControls);
+      React.useLayoutEffect(() => { controls.subscribe(element); }, []);
+      return null;
+    }
+    const view = render(<Probe />);
+    const seen: number[] = [];
+    const off = x.on('change', value => seen.push(value));
+    await driver!.enter!(new AbortController().signal);
+    await new Promise(resolve => setTimeout(resolve, 50));
+    off();
+    view.unmount();
+    return seen;
+  };
+  const decreasing = (values: number[]) => values.every((value, index) => index === 0 || value <= values[index - 1]!);
+
+  test('animação que já termina no desenho original toca só para a frente', async () => {
+    const seen = await run(0);
+    expect(seen.length).toBeGreaterThan(2);
+    expect(decreasing(seen)).toBe(true);
+    expect(seen.at(-1)).toBe(0);
+  });
+  test('animação que termina deslocada entra da pose final até o original', async () => {
+    const seen = await run(100);
+    expect(seen[0]).toBeGreaterThan(90);
+    expect(decreasing(seen)).toBe(true);
+    expect(seen.at(-1)).toBe(0);
+  });
+});

@@ -1,7 +1,7 @@
 'use client';
 import * as React from 'react';
 import type { LegacyAnimationControls } from 'motion/react';
-import { captureControls, createPhase, disposePhases, playPhase, rewindPhases, type TimelinePhase } from './reversible-timeline';
+import { captureControls, createPhase, disposePhases, endsAtRest, playPhase, seekPhase, rewindPhases, type TimelinePhase } from './reversible-timeline';
 import type { IconDriver, IconSvgProps } from './types';
 
 export function useControlsDriver(register: IconSvgProps['register'], ...controls: LegacyAnimationControls[]) {
@@ -24,8 +24,9 @@ export function useSequenceDriver(register: IconSvgProps['register'], phases: (s
   React.useLayoutEffect(() => {
     const discard = () => { disposePhases(timelineRef.current); timelineRef.current = []; };
     const rest = () => current.current.forEach((control, index) => { control.stop(); const resting = currentResting.current; control.set(Array.isArray(resting) ? resting[index]! : resting); });
-    const driver: IconDriver = {
-      async play(signal) {
+    const build = (name: string | string[] | number): TimelinePhase => typeof name === 'number' ? { tracks: [], duration: name } : createPhase(current.current, Array.isArray(name) ? name : [name]);
+    // A hover cycle goes there and back. The entrance moves one way only and finishes on the resting drawing.
+    const run = async (signal: AbortSignal, entrance: boolean) => {
         if (signal.aborted) return;
         playback.current?.abort();
         const parentSignal = signal;
@@ -37,14 +38,27 @@ export function useSequenceDriver(register: IconSvgProps['register'], phases: (s
         const completed = (async () => {
           discard();
           const timeline = timelineRef.current;
+          let forward = true;
+          let backward = !entrance;
+          if (entrance) {
+            const preview = currentPhases.current.map(build);
+            // Poses that end elsewhere (a nudged arrow) enter from that pose instead.
+            if (!endsAtRest(preview)) { forward = false; backward = true; }
+            disposePhases(preview);
+          }
           try {
             for (const name of currentPhases.current) {
               if (signal.aborted) break;
-              const phase = typeof name === 'number' ? { tracks: [], duration: name } : createPhase(current.current, Array.isArray(name) ? name : [name]);
+              const phase = build(name);
               timeline.push(phase);
-              await playPhase(phase, false, signal);
+              if (forward) await playPhase(phase, false, signal);
+              else {
+                seekPhase(phase, phase.duration);
+                // The next phase reads the values this seek writes on the following frame.
+                await new Promise(resolve => requestAnimationFrame(resolve));
+              }
             }
-            for (const phase of [...timeline].reverse()) {
+            for (const phase of backward ? [...timeline].reverse() : []) {
               if (signal.aborted) break;
               await playPhase(phase, true, signal);
             }
@@ -58,7 +72,10 @@ export function useSequenceDriver(register: IconSvgProps['register'], phases: (s
             signal.addEventListener('abort', onAbort, { once: true });
           })]);
         } finally { parentSignal.removeEventListener('abort', cancel); if (playback.current === token) playback.current = null; if (onAbort) signal.removeEventListener('abort', onAbort); if (play.current === completed) play.current = null; }
-      },
+    };
+    const driver: IconDriver = {
+      play: signal => run(signal, false),
+      enter: signal => run(signal, true),
       reset() { playback.current?.abort(); discard(); rest(); },
       async rewind(signal) {
         playback.current?.abort();

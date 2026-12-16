@@ -77,7 +77,7 @@ export const IconShell = /*#__PURE__*/ React.forwardRef<
     controller.current = token;
     const run = async () => {
       while (!token.signal.aborted) {
-        try { await driver.play(token.signal); } catch { break; }
+        try { await (intro && driver.enter ? driver.enter(token.signal) : driver.play(token.signal)); } catch { break; }
         if (token.signal.aborted) break;
         driver.reset();
         if (intro) { introDone.current = true; break; }
