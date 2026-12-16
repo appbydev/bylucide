@@ -19,7 +19,7 @@ export function useSequenceDriver(register: IconSvgProps['register'], phases: (s
   currentResting.current = resting;
   const play = React.useRef<Promise<void> | null>(null);
   const playback = React.useRef<AbortController | null>(null);
-  // Kept after an abort so rewind() can retrace it from the interrupted frame.
+  // Kept after an abort so rewind() knows where every value started.
   const timelineRef = React.useRef<TimelinePhase[]>([]);
   React.useLayoutEffect(() => {
     const discard = () => { disposePhases(timelineRef.current); timelineRef.current = []; };

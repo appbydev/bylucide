@@ -13,6 +13,16 @@ const svgState = (target: Locator) =>
       return parts.join('\n');
     });
 
+async function settled(target: Locator) {
+  let previous = '';
+  await expect.poll(async () => {
+    const before = previous;
+    previous = await svgState(target);
+    return previous === before;
+  }, { intervals: [400], timeout: 10_000 }).toBe(true);
+  return previous;
+}
+
 async function expectAnimates(target: Locator, trigger: () => Promise<void>) {
   const before = await svgState(target);
   await trigger();
@@ -97,7 +107,8 @@ test('each tile animates its own icon on hover and keyboard focus', async ({ pag
     const tile = tiles.nth(index);
     const neighbour = tiles.nth(index + 1);
     await tile.scrollIntoViewIfNeeded();
-    const still = await svgState(neighbour);
+    // Each icon plays once when it first shows up; compare only after that has settled.
+    const still = await settled(neighbour);
     // Hover the tile corner, away from the glyph: the tile, as the parent control, drives the animation.
     await expectAnimates(tile, () => tile.hover({ position: { x: 6, y: 6 } }));
     expect(await svgState(neighbour)).toBe(still);

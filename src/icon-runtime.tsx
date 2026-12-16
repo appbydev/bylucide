@@ -16,13 +16,16 @@ export const IconShell = /*#__PURE__*/ React.forwardRef<
   SVGSVGElement,
   IconProps & { name: string; svg?: IconSvg; fallback?: LucideIcon }
 >(function IconShell(
-  { name, svg: Svg, fallback, size = 24, color = 'currentColor', strokeWidth = 2, absoluteStrokeWidth = false, className, children, loop = 'hover', reducedMotion = 'system', trigger = 'parent', onMouseEnter, onMouseLeave, style, ...rest },
+  { name, svg: Svg, fallback, size = 24, color = 'currentColor', strokeWidth = 2, absoluteStrokeWidth = false, className, children, loop = 'hover', animateOnMount = true, reducedMotion = 'system', trigger = 'parent', onMouseEnter, onMouseLeave, style, ...rest },
   ref,
 ) {
   const reduced = useReduced() && reducedMotion !== 'ignore';
   // Resolved by the caller (named export or <Icon name>), so a named import never pulls the full catalog.
   const staticIcon = fallback;
-  const [visible, setVisible] = React.useState(true);
+  // null until the observer reports, so the intro never starts on an offscreen icon.
+  const [onScreen, setOnScreen] = React.useState<boolean | null>(null);
+  const visible = onScreen !== false;
+  const introDone = React.useRef(false);
   const [element, setElement] = React.useState<SVGSVGElement | null>(null);
   const { hovered, setHovered, bound } = useHover(loop === 'hover' ? element : null, trigger);
 
@@ -44,14 +47,18 @@ export const IconShell = /*#__PURE__*/ React.forwardRef<
   const label = rest['aria-label'] || rest['aria-labelledby'];
 
   React.useEffect(() => {
-    if (!element || typeof IntersectionObserver === 'undefined') return;
-    const observer = new IntersectionObserver(([entry]) => setVisible(entry?.isIntersecting ?? false));
+    if (!element) return;
+    if (typeof IntersectionObserver === 'undefined') { setOnScreen(true); return; }
+    const observer = new IntersectionObserver(([entry]) => setOnScreen(entry?.isIntersecting ?? false));
     observer.observe(element);
     return () => observer.disconnect();
   }, [element]);
 
   React.useEffect(() => {
-    if (!driver || !visible || reduced || loop === false || (loop === 'hover' && !hovered)) {
+    // A hover takes the place of the intro.
+    if (hovered) introDone.current = true;
+    const intro = animateOnMount && loop === 'hover' && !hovered && !introDone.current && onScreen === true;
+    if (!driver || !visible || reduced || loop === false || (loop === 'hover' && !hovered && !intro)) {
       controller.current?.abort();
       controller.current = null;
       if (!driver || presentDriver.current !== driver || reduced) return;
@@ -73,6 +80,7 @@ export const IconShell = /*#__PURE__*/ React.forwardRef<
         try { await driver.play(token.signal); } catch { break; }
         if (token.signal.aborted) break;
         driver.reset();
+        if (intro) { introDone.current = true; break; }
         // Yield once so a zero-duration animation cannot starve the event loop.
         await new Promise<void>(resolve => {
           const onAbort = () => { clearTimeout(id); resolve(); };
@@ -83,7 +91,7 @@ export const IconShell = /*#__PURE__*/ React.forwardRef<
     };
     void run();
     return () => { token.abort(); if (controller.current === token) controller.current = null; };
-  }, [driver, visible, reduced, loop, hovered]);
+  }, [driver, visible, onScreen, reduced, loop, hovered, animateOnMount]);
 
   // A caller's data-icon (shadcn uses inline-start / inline-end for button padding) wins;
   // the glyph name is always available as data-icon-name and the lucide-<name> class.

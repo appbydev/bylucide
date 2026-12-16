@@ -8,8 +8,8 @@ type Element = {
   values: Map<string, MotionValue>;
   variantChildren?: Set<Element>;
 };
-type Track = { animation: ReturnType<typeof animate>; delay: number; duration: number };
-export type TimelinePhase = { tracks: Track[]; duration: number; time?: number };
+type Track = { animation: ReturnType<typeof animate>; delay: number; duration: number; value: MotionValue; from: unknown };
+export type TimelinePhase = { tracks: Track[]; duration: number };
 const subscribers = new WeakMap<LegacyAnimationControls, Set<Element>>();
 
 export function captureControls(control: LegacyAnimationControls) {
@@ -47,7 +47,7 @@ export function createPhase(controls: LegacyAnimationControls[], names: string[]
         // de vez, e o seek de volta para uma fase anterior deixaria de escrever no valor.
         const animation = animate(motionValue.get() as any, value as any, { ...options, onUpdate: (latest: unknown) => motionValue.set(latest), delay: 0, repeat: options.repeat === Infinity ? 0 : options.repeat, autoplay: false, driver: update => ({ start: () => update(0), stop: () => {}, now: () => 0 }) });
         const duration = animation.duration * ((options.repeat ?? 0) === Infinity ? 1 : 1 + (options.repeat ?? 0)) + (options.repeatDelay ?? 0) * (Number.isFinite(options.repeat) ? options.repeat : 0);
-        tracks.push({ animation, delay, duration });
+        tracks.push({ animation, delay, duration, value: motionValue, from: motionValue.get() });
       }
     }
     const children = [...(element.variantChildren ?? [])];
@@ -61,7 +61,6 @@ export function createPhase(controls: LegacyAnimationControls[], names: string[]
 }
 
 export function seekPhase(phase: TimelinePhase, time: number) {
-  phase.time = time;
   for (const track of phase.tracks) track.animation.time = Math.max(0, Math.min(track.duration, time - track.delay));
 }
 
@@ -81,38 +80,25 @@ export async function playPhase(phase: TimelinePhase, reverse: boolean, signal: 
   });
 }
 
-// Long enough to read as a movement, short enough to feel like a response to leaving.
-const REWIND_MIN_SECONDS = 0.5;
-const REWIND_MAX_SECONDS = 0.8;
+const REWIND_SECONDS = 1;
 
-/** Retraces an interrupted timeline from the frame where it stopped, at a readable pace. */
+/**
+ * Glides every animated value from the interrupted frame straight back to where it started.
+ * Retracing the timeline instead would spend much of the time on spring tails that barely move.
+ */
 export async function rewindPhases(phases: TimelinePhase[], signal: AbortSignal) {
-  // Pure waits have nothing to draw, so the way back skips them.
-  const drawn = phases.filter(phase => phase.tracks.length);
-  let index = drawn.length - 1;
-  if (index < 0 || signal.aborted) return;
-  let start = drawn.slice(0, index).reduce((sum, phase) => sum + phase.duration, 0);
-  const from = start + (drawn[index]!.time ?? 0);
-  if (from <= 0) return;
-  await new Promise<void>(resolve => {
+  if (signal.aborted) return;
+  const origins = new Map<MotionValue, unknown>();
+  for (const phase of phases) for (const { value, from } of phase.tracks) if (!origins.has(value)) origins.set(value, from);
+  const moves = [...origins].filter(([value, from]) => value.get() !== from);
+  await Promise.all(moves.map(([value, from]) => new Promise<void>(resolve => {
     const finish = () => { signal.removeEventListener('abort', abort); resolve(); };
     let clock: ReturnType<typeof animate> | undefined;
     const abort = () => { clock?.stop(); finish(); };
-    clock = animate(from, 0, {
-      duration: Math.min(REWIND_MAX_SECONDS, Math.max(REWIND_MIN_SECONDS, from)),
-      ease: 'easeInOut',
-      onUpdate: position => {
-        while (index > 0 && position <= start) {
-          seekPhase(drawn[index]!, 0);
-          start -= drawn[--index]!.duration;
-        }
-        seekPhase(drawn[index]!, Math.max(0, position - start));
-      },
-      onComplete: finish,
-    });
+    clock = animate(value.get() as any, from as any, { type: 'tween', duration: REWIND_SECONDS, ease: 'easeInOut', onUpdate: (latest: unknown) => value.set(latest), onComplete: finish });
     signal.addEventListener('abort', abort, { once: true });
     if (signal.aborted) abort();
-  });
+  })));
 }
 
 export function disposePhases(phases: TimelinePhase[]) {

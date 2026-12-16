@@ -8806,7 +8806,7 @@ function createPhase(controls, names) {
         const animation = animate(motionValue.get(), value, { ...options, onUpdate: (latest) => motionValue.set(latest), delay: 0, repeat: options.repeat === Infinity ? 0 : options.repeat, autoplay: false, driver: (update) => ({ start: () => update(0), stop: () => {
         }, now: () => 0 }) });
         const duration = animation.duration * ((options.repeat ?? 0) === Infinity ? 1 : 1 + (options.repeat ?? 0)) + (options.repeatDelay ?? 0) * (Number.isFinite(options.repeat) ? options.repeat : 0);
-        tracks.push({ animation, delay, duration });
+        tracks.push({ animation, delay, duration, value: motionValue, from: motionValue.get() });
       }
     }
     const children = [...element.variantChildren ?? []];
@@ -8817,7 +8817,6 @@ function createPhase(controls, names) {
   return { tracks, duration: Math.max(0, ...tracks.map((track) => track.delay + track.duration)) };
 }
 function seekPhase(phase, time) {
-  phase.time = time;
   for (const track of phase.tracks) track.animation.time = Math.max(0, Math.min(track.duration, time - track.delay));
 }
 async function playPhase(phase, reverse, signal) {
@@ -8844,16 +8843,13 @@ async function playPhase(phase, reverse, signal) {
     if (signal.aborted) abort();
   });
 }
-var REWIND_MIN_SECONDS = 0.5;
-var REWIND_MAX_SECONDS = 0.8;
+var REWIND_SECONDS = 1;
 async function rewindPhases(phases, signal) {
-  const drawn = phases.filter((phase) => phase.tracks.length);
-  let index = drawn.length - 1;
-  if (index < 0 || signal.aborted) return;
-  let start = drawn.slice(0, index).reduce((sum, phase) => sum + phase.duration, 0);
-  const from = start + (drawn[index].time ?? 0);
-  if (from <= 0) return;
-  await new Promise((resolve) => {
+  if (signal.aborted) return;
+  const origins = /* @__PURE__ */ new Map();
+  for (const phase of phases) for (const { value, from } of phase.tracks) if (!origins.has(value)) origins.set(value, from);
+  const moves = [...origins].filter(([value, from]) => value.get() !== from);
+  await Promise.all(moves.map(([value, from]) => new Promise((resolve) => {
     const finish = () => {
       signal.removeEventListener("abort", abort);
       resolve();
@@ -8863,21 +8859,10 @@ async function rewindPhases(phases, signal) {
       clock?.stop();
       finish();
     };
-    clock = animate(from, 0, {
-      duration: Math.min(REWIND_MAX_SECONDS, Math.max(REWIND_MIN_SECONDS, from)),
-      ease: "easeInOut",
-      onUpdate: (position) => {
-        while (index > 0 && position <= start) {
-          seekPhase(drawn[index], 0);
-          start -= drawn[--index].duration;
-        }
-        seekPhase(drawn[index], Math.max(0, position - start));
-      },
-      onComplete: finish
-    });
+    clock = animate(value.get(), from, { type: "tween", duration: REWIND_SECONDS, ease: "easeInOut", onUpdate: (latest) => value.set(latest), onComplete: finish });
     signal.addEventListener("abort", abort, { once: true });
     if (signal.aborted) abort();
-  });
+  })));
 }
 function disposePhases(phases) {
   phases.forEach((phase) => phase.tracks.forEach((track) => track.animation.stop()));
@@ -9072,10 +9057,12 @@ function useHover(element, trigger = "parent") {
 
 // src/icon-runtime.tsx
 import { jsx } from "react/jsx-runtime";
-var IconShell = /* @__PURE__ */ React5.forwardRef(function IconShell2({ name, svg: Svg, fallback, size = 24, color = "currentColor", strokeWidth = 2, absoluteStrokeWidth = false, className, children, loop = "hover", reducedMotion = "system", trigger = "parent", onMouseEnter, onMouseLeave, style, ...rest }, ref) {
+var IconShell = /* @__PURE__ */ React5.forwardRef(function IconShell2({ name, svg: Svg, fallback, size = 24, color = "currentColor", strokeWidth = 2, absoluteStrokeWidth = false, className, children, loop = "hover", animateOnMount = true, reducedMotion = "system", trigger = "parent", onMouseEnter, onMouseLeave, style, ...rest }, ref) {
   const reduced = useReduced() && reducedMotion !== "ignore";
   const staticIcon = fallback;
-  const [visible, setVisible] = React5.useState(true);
+  const [onScreen, setOnScreen] = React5.useState(null);
+  const visible = onScreen !== false;
+  const introDone = React5.useRef(false);
   const [element, setElement] = React5.useState(null);
   const { hovered, setHovered, bound } = useHover(loop === "hover" ? element : null, trigger);
   const rootRef = React5.useCallback((node) => {
@@ -9097,13 +9084,19 @@ var IconShell = /* @__PURE__ */ React5.forwardRef(function IconShell2({ name, sv
   const controller = React5.useRef(null);
   const label = rest["aria-label"] || rest["aria-labelledby"];
   React5.useEffect(() => {
-    if (!element || typeof IntersectionObserver === "undefined") return;
-    const observer = new IntersectionObserver(([entry]) => setVisible(entry?.isIntersecting ?? false));
+    if (!element) return;
+    if (typeof IntersectionObserver === "undefined") {
+      setOnScreen(true);
+      return;
+    }
+    const observer = new IntersectionObserver(([entry]) => setOnScreen(entry?.isIntersecting ?? false));
     observer.observe(element);
     return () => observer.disconnect();
   }, [element]);
   React5.useEffect(() => {
-    if (!driver || !visible || reduced || loop === false || loop === "hover" && !hovered) {
+    if (hovered) introDone.current = true;
+    const intro = animateOnMount && loop === "hover" && !hovered && !introDone.current && onScreen === true;
+    if (!driver || !visible || reduced || loop === false || loop === "hover" && !hovered && !intro) {
       controller.current?.abort();
       controller.current = null;
       if (!driver || presentDriver.current !== driver || reduced) return;
@@ -9127,6 +9120,10 @@ var IconShell = /* @__PURE__ */ React5.forwardRef(function IconShell2({ name, sv
         }
         if (token.signal.aborted) break;
         driver.reset();
+        if (intro) {
+          introDone.current = true;
+          break;
+        }
         await new Promise((resolve) => {
           const onAbort = () => {
             clearTimeout(id);
@@ -9145,7 +9142,7 @@ var IconShell = /* @__PURE__ */ React5.forwardRef(function IconShell2({ name, sv
       token.abort();
       if (controller.current === token) controller.current = null;
     };
-  }, [driver, visible, reduced, loop, hovered]);
+  }, [driver, visible, onScreen, reduced, loop, hovered, animateOnMount]);
   const userDataIcon = rest["data-icon"];
   const rootProps = {
     ...rest,
@@ -71950,7 +71947,7 @@ var MailX = LucideMailX;
 var MailXIcon = LucideMailX;
 var Mango = LucideMango;
 var MangoIcon = LucideMango;
-var Map = LucideMap;
+var Map2 = LucideMap;
 var MapIcon = LucideMap;
 var MapMinus = LucideMapMinus;
 var MapMinusIcon = LucideMapMinus;
@@ -96803,7 +96800,7 @@ export {
   MailsIcon,
   Mango,
   MangoIcon,
-  Map,
+  Map2 as Map,
   MapIcon,
   MapMinus,
   MapMinusIcon,

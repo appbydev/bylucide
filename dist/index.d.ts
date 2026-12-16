@@ -5343,6 +5343,8 @@ type LucideProps = NamedIconProps;
 interface IconProps extends Omit<LucideProps$1, 'ref'> {
     name?: string;
     loop?: 'hover' | 'always' | false;
+    /** With `loop="hover"`, plays one cycle the first time the icon is on screen. Defaults to true. */
+    animateOnMount?: boolean;
     /** Defaults to 'system' (follows prefers-reduced-motion); 'ignore' forces animations. */
     reducedMotion?: 'system' | 'ignore';
     /**

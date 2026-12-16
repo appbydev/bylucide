@@ -227,7 +227,7 @@ describe('lifecycle único', () => {
     };
     const wait = () => new Promise(resolve => setTimeout(resolve, 10));
     try {
-      const view = render(<Icon name="arrow-down" />);
+      const view = render(<Icon name="arrow-down" animateOnMount={false} />);
       const span = view.container.querySelector('svg')!;
       expect(plays).toBe(0);
       await act(async () => fireEvent.mouseEnter(span));
@@ -321,7 +321,7 @@ describe('lifecycle único', () => {
       matches: query === '(hover: hover)', media: query, addEventListener() {}, removeEventListener() {},
     }) });
     try {
-      const view = render(<button type="button">Baixar <span><Icon name="arrow-down" /></span></button>);
+      const view = render(<button type="button">Baixar <span><Icon name="arrow-down" animateOnMount={false} /></span></button>);
       await wait();
       expect(plays).toBe(0);
       const button = view.container.querySelector('button')!;
@@ -336,7 +336,7 @@ describe('lifecycle único', () => {
       view.unmount();
 
       plays = 0;
-      const self = render(<button type="button" data-icon-trigger="self">Baixar <Icon name="arrow-down" /></button>);
+      const self = render(<button type="button" data-icon-trigger="self">Baixar <Icon name="arrow-down" animateOnMount={false} /></button>);
       await wait();
       fireEvent.pointerEnter(self.container.querySelector('button')!, { pointerType: 'mouse' });
       await wait();
@@ -344,7 +344,7 @@ describe('lifecycle único', () => {
       self.unmount();
 
       plays = 0;
-      const disabled = render(<button type="button" disabled>Baixar <Icon name="arrow-down" /></button>);
+      const disabled = render(<button type="button" disabled>Baixar <Icon name="arrow-down" animateOnMount={false} /></button>);
       await wait();
       fireEvent.pointerEnter(disabled.container.querySelector('button')!, { pointerType: 'mouse' });
       await wait();
@@ -571,4 +571,32 @@ describe('volta animada ao tirar o mouse', () => {
     expect(sets).toEqual(['normal']);
     view.unmount();
   }, 5000);
+});
+
+describe('animação de entrada', () => {
+  test('toca um ciclo ao montar, uma única vez; animateOnMount={false} não toca', async () => {
+    const original = iconRegistry['arrow-down'];
+    let plays = 0;
+    iconRegistry['arrow-down'] = ({ register }: IconSvgProps) => {
+      React.useLayoutEffect(() => {
+        register({ play: async () => { plays++; }, reset() {} });
+        return () => register(null);
+      }, [register]);
+      return <SvgRoot />;
+    };
+    const settle = () => act(async () => { await new Promise(resolve => setTimeout(resolve, 30)); });
+    try {
+      const view = render(<Icon name="arrow-down" />);
+      await settle();
+      expect(plays).toBe(1);
+      view.rerender(<Icon name="arrow-down" size={32} />);
+      await settle();
+      expect(plays).toBe(1);
+      view.unmount();
+      plays = 0;
+      render(<Icon name="arrow-down" animateOnMount={false} />);
+      await settle();
+      expect(plays).toBe(0);
+    } finally { iconRegistry['arrow-down'] = original!; }
+  });
 });
