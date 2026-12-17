@@ -274,7 +274,12 @@ function App() {
       </main>
       <footer className="border-t">
         <div className="shell flex flex-wrap justify-between gap-x-6 gap-y-2 py-6 text-sm text-muted-foreground">
-          <span>ByLucide, animated icons for React</span>
+          <span>
+            ByLucide, animated icons for React by{' '}
+            <a className="text-foreground underline underline-offset-4" href="https://appby.dev">
+              AppBy
+            </a>
+          </span>
           <span>Icon artwork by the Lucide project</span>
         </div>
       </footer>

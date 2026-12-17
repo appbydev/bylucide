@@ -1,4 +1,31 @@
 <!doctype html>
-<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="theme-color" content="#f5f4ef"/><title>ByLucide — Icon Atlas</title>  <script type="module" crossorigin src="/assets/index-BA9wii8k.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-Bmee-swc.css">
-</head><body><div id="root"></div></body></html>
+<html lang="en" data-app="catalogo">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ByLucide: animated Lucide icons for React</title>
+  <meta name="description" content="Search 1,698 animated Lucide icons, preview each animation and copy the icon name. A React icon library by AppBy." />
+  <link rel="canonical" href="https://appbydev.github.io/bylucide/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ByLucide" />
+  <meta property="og:url" content="https://appbydev.github.io/bylucide/" />
+  <meta property="og:title" content="ByLucide: animated Lucide icons for React" />
+  <meta property="og:description" content="Search 1,698 animated Lucide icons, preview each animation and copy the icon name." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#fcfcfd" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0a0b10" media="(prefers-color-scheme: dark)" />
+  <script>
+    // Same rule as the byui ThemeProvider, applied before paint so dark mode does not flash.
+    try {
+      const saved = localStorage.getItem('bylucide-theme');
+      const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.classList.add(dark ? 'dark' : 'light');
+    } catch {}
+  </script>
+  <script type="module" crossorigin src="/assets/index-DbwFDSEq.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-9XqDSeEC.css">
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>
